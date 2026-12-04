@@ -377,6 +377,8 @@
       Einschränkungen (z.B. auf Normdaten-IDs) kommen als fq.
     - Leerer Suchtext: q.alt, also alle Datensätze.
     - Wortanfänge (searchName_prefix_mv, display_prefix_mv) schwächer gewichtet als ganze Wörter.
+    - IDs und Signaturen (statt der Expertensuche): Genaue Treffer im jeweiligen Feld stehen oben, z.B. bei
+      "Hb.4/6:Fon" die Bücher mit dieser Präsenzsignatur vor solchen, die die Wörter nur irgendwo enthalten.
   -->
   <requestHandler name="/instant" class="solr.SearchHandler">
     <lst name="defaults">
@@ -403,7 +405,7 @@
       <str name="q.alt">*:*</str>
       <str name="uf">-*</str>
       <str name="df">default</str>
-      <str name="qf">searchName_mv^15 display^10 displayAddition1^5 displayAddition2^5 searchName_prefix_mv^3 display_prefix_mv^2 default^1</str>
+      <str name="qf">id^50 callNumberReadingRoom^50 item_callNumberReadingRoom_mv^50 callNumberBibliographic_mv^20 callNumberCollection_mv^20 item_callNumberCollection_mv^20 searchName_mv^15 display^10 displayAddition1^5 displayAddition2^5 searchName_prefix_mv^3 display_prefix_mv^2 default^1</str>
       <str name="boost">field(searchBoost)</str>
     </lst>
   </requestHandler>

@@ -252,7 +252,10 @@ Gegenüber der Konfiguration für Solr 9:
   Platzhalter-Abfragen.
 * **Request-Handler `/instant`**: Relevanzranking (`qf`, `boost`) fest auf dem Server, Suchtext ohne Feldsyntax
   (`uf=-*`), leere Suche liefert alle Datensätze (`q.alt=*:*`). TYPO3 übergibt nur Suchtext, Filter, Facetten,
-  Sortierung und Paging. `/select` bleibt unverändert für den bisherigen Katalog.
+  Sortierung und Paging. `/select` bleibt unverändert für den bisherigen Katalog. ID und Signaturfelder
+  (`callNumberReadingRoom`, `item_callNumberReadingRoom_mv`, `callNumberBibliographic_mv`, `callNumberCollection_mv`,
+  `item_callNumberCollection_mv`) stehen im `qf`, damit genaue Treffer bei der Suche nach einer Signatur oben stehen
+  (ersetzt die Expertensuche mit den Feldern „ID“ und „Bestandssignatur“).
 * **Synonyme** (`config/solr/synonyms.txt`, nur bei der Suche): Schreibvarianten wie Porträt/Portrait, Teil/Theil,
   Köln/Cöln, die die Normalisierung nicht abdeckt. Änderungen wirken nach dem Einspielen mit der nächsten Indexierung
   (`RELOAD`), ohne dass sich der Index ändert. Hinweise zur Pflege im Kopf der Datei.
