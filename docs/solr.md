@@ -167,13 +167,17 @@ curl -s 'http://localhost:8983/solr/admin/cores?action=STATUS&wt=json' | grep -o
 ### 10. Zugriff beschränken
 
 Solr läuft ohne Authentifizierung. Den Port 8983 per Firewall nur für den TYPO3-Server, die ETL-VM und das
-Entwicklungsnetz (VPN) öffnen, z.B. mit firewalld:
+Entwicklungsnetz (VPN) öffnen, z.B. mit firewalld. Die Regeln gehören in die Zone der Netzwerkschnittstelle; Regeln in
+der Standardzone greifen nicht, wenn die Schnittstelle in einer anderen Zone liegt:
 
 ```sh
-sudo firewall-cmd --permanent --add-rich-rule='rule family="ipv4" source address="<TYPO3-IP>/32" port port="8983" protocol="tcp" accept'
-sudo firewall-cmd --permanent --add-rich-rule='rule family="ipv4" source address="<ETL-IP>/32" port port="8983" protocol="tcp" accept'
-sudo firewall-cmd --permanent --add-rich-rule='rule family="ipv4" source address="<VPN-Netz>/24" port port="8983" protocol="tcp" accept'
+sudo firewall-cmd --get-active-zones     # Zone der Schnittstelle (z.B. eth0) ermitteln
+ZONE=<Zone>
+sudo firewall-cmd --permanent --zone=$ZONE --add-rich-rule='rule family="ipv4" source address="<TYPO3-IP>/32" port port="8983" protocol="tcp" accept'
+sudo firewall-cmd --permanent --zone=$ZONE --add-rich-rule='rule family="ipv4" source address="<ETL-IP>/32" port port="8983" protocol="tcp" accept'
+sudo firewall-cmd --permanent --zone=$ZONE --add-rich-rule='rule family="ipv4" source address="<VPN-Netz>/24" port port="8983" protocol="tcp" accept'
 sudo firewall-cmd --reload
+sudo firewall-cmd --zone=$ZONE --list-rich-rules
 ```
 
 ## Solr aktualisieren
