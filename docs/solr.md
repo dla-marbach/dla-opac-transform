@@ -147,11 +147,12 @@ Dateien wie oben erneut kopieren und Solr neu starten (`sudo systemctl restart s
 ### 8. Cores anlegen
 
 ```sh
-cd /server/data/solr/data
-sudo -u solr ln -s /server/conf/solr/configsets configsets
+DATA=/server/data/solr/data
+sudo -u solr ln -s /server/conf/solr/configsets "$DATA/configsets"
 for core in internformat indexing; do
-  sudo -u solr mkdir $core
-  printf 'name=%s\nconfigSet=internformat\n' $core | sudo -u solr tee $core/core.properties > /dev/null
+  sudo -u solr mkdir "$DATA/$core"
+  printf 'name=%s\nconfigSet=internformat\n' "$core" \
+    | sudo -u solr tee "$DATA/$core/core.properties" > /dev/null
 done
 ```
 
