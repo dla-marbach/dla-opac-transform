@@ -16,7 +16,12 @@ MAX_ABWEICHUNGEN="${MAX_ABWEICHUNGEN:-100}"
 CONFIG="$(cd "$(dirname "$0")/.." && pwd)/config/solr"
 
 # Anfrage an Solr; Antwort nach stderr, Abbruch bei HTTP-Status ungleich 200
-solr() { local code; code=$(curl --silent --show-error -o /dev/stderr -w '%{http_code}' "$@"); echo >&2; [ "$code" -eq 200 ]; }
+solr() {
+  local out code; out=$(mktemp)
+  code=$(curl --silent --show-error -o "$out" -w '%{http_code}' "$@") || { rm -f "$out"; return 1; }
+  cat "$out" >&2; rm -f "$out"; echo >&2
+  [ "$code" -eq 200 ]
+}
 
 echo "1. Core indexing neu laden (aktuelle Konfiguration des Servers)" >&2
 solr "$SOLR/admin/cores?action=RELOAD&core=indexing"
