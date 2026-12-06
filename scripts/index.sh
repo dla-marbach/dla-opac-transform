@@ -46,7 +46,8 @@ for f in "$OUTPUT"/*.jsonl; do
 done
 
 echo "5. Commit und Optimize" >&2
-solr "$SOLR/indexing/update?commit=true&optimize=true"
+# maxSegments=1: ohne die Angabe fasst Solr keine Segmente über 5 GB zusammen (maxMergedSegmentMB), siehe docs/solr.md
+solr "$SOLR/indexing/update?commit=true&optimize=true&maxSegments=1"
 
 echo "6. Suggester aufbauen" >&2
 solr "$SOLR/indexing/suggest?suggest=true&suggest.build=true&suggest.dictionary=text"

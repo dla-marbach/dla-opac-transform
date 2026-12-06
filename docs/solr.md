@@ -230,7 +230,9 @@ dann unverändert. Die Schritte:
 4. **Daten laden**: Datensätze mit ungültigen Werten (z.B. Datumsbereich `2011 TO 2010`) überspringt Solr
    (`TolerantUpdateProcessorFactory`, bis zu 100 Fehler pro Datei) und meldet sie unter `errors`. Mehr Fehler in einer
    Datei führen zum Abbruch.
-5. **Commit und Optimize**: `optimize` fasst den Index zu einem Segment zusammen. Für einen Index, der komplett neu
+5. **Commit und Optimize**: `optimize=true&maxSegments=1` fasst den Index zu einem Segment zusammen. Ohne
+   `maxSegments` lässt Solr Segmente über 5 GB (`maxMergedSegmentMB`) unverändert und das Optimize bleibt bei einem
+   Index dieser Größe wirkungslos. Für einen Index, der komplett neu
    aufgebaut und bis zum nächsten Import nicht verändert wird, ist das sinnvoll, braucht aber vorübergehend
    zusätzlichen Plattenplatz: auf dem Server mindestens das Dreifache der Indexgröße frei halten (Live-Core, neuer
    Core, Zusammenführung).
