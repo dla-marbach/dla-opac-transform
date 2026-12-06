@@ -457,22 +457,9 @@
     <processor class="solr.RunUpdateProcessorFactory"/>
   </updateRequestProcessorChain>
 
-  <!-- Suggester für Autovervollständigung im Suchschlitz -->
+  <!-- Suggester für die Wortergänzung im Suchschlitz (Ghost Text) -->
   <searchComponent name="suggest" class="solr.SuggestComponent">
-    <!-- Normdaten-Autovervollständigung -->
-    <lst name="suggester">
-      <str name="name">mySuggester</str>
-      <str name="storeDir">suggester_mySuggester</str>
-      <str name="lookupImpl">AnalyzingInfixLookupFactory</str>
-      <str name="dictionaryImpl">DocumentDictionaryFactory</str>
-      <str name="field">searchSuggestTerm_mv</str>
-      <str name="payloadField">searchSuggestPayload</str>
-      <str name="suggestAnalyzerFieldType">text</str>
-      <str name="buildOnStartup">false</str>
-      <str name="weightField">searchEntityScore</str>
-      <str name="highlight">false</str>
-    </lst>
-    <!-- Titel-Autovervollständigung -->
+    <!-- Wörter und Wortfolgen aus den Titeln (display) -->
     <lst name="suggester">
       <str name="name">text</str>
       <str name="storeDir">suggester_text</str>
@@ -487,7 +474,7 @@
     </lst>
   </searchComponent>
 
-  <!-- requestHandler für Autovervollständigung im Suchschlitz -->
+  <!-- requestHandler für die Wortergänzung im Suchschlitz -->
   <requestHandler name="/suggest" class="solr.SearchHandler" startup="lazy">
     <lst name="defaults">
       <str name="suggest">true</str>

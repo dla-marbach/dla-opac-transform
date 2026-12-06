@@ -234,8 +234,7 @@ dann unverändert. Die Schritte:
    aufgebaut und bis zum nächsten Import nicht verändert wird, ist das sinnvoll, braucht aber vorübergehend
    zusätzlichen Plattenplatz: auf dem Server mindestens das Dreifache der Indexgröße frei halten (Live-Core, neuer
    Core, Zusammenführung).
-6. **Suggester aufbauen** (`buildOnCommit` ist aus). Bei `mySuggester` protokolliert Solr `Store Lookup build failed`;
-   das ist ohne Folgen, `AnalyzingInfixLookupFactory` speichert seinen Index selbst.
+6. **Suggester aufbauen** (`buildOnCommit` ist aus): Wörterbuch `text` für die Wortergänzung im Suchschlitz.
 7. **Vollständigkeit prüfen**: IDs der JSONL-Dateien gegen die IDs in `indexing`. Bis zu `MAX_ABWEICHUNGEN`
    (Standard 100, übersprungene Datensätze aus Schritt 4) wird nur protokolliert, darüber Abbruch vor dem `SWAP`.
 8. **`SWAP`**: `internformat` ist danach der neue Index, `indexing` der alte.

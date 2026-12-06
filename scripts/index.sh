@@ -49,7 +49,6 @@ echo "5. Commit und Optimize" >&2
 solr "$SOLR/indexing/update?commit=true&optimize=true"
 
 echo "6. Suggester aufbauen" >&2
-solr "$SOLR/indexing/suggest?suggest=true&suggest.build=true&suggest.dictionary=mySuggester"
 solr "$SOLR/indexing/suggest?suggest=true&suggest.build=true&suggest.dictionary=text"
 
 echo "7. Vollständigkeit prüfen (vor dem Live-Schalten)" >&2
