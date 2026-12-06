@@ -193,8 +193,6 @@ AK,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" fü
 AK,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",119915,7 %,209426,14306,"['Wolfskehl, Karl', 'Schocken, Salman', 'Schockenbibliothek']"
 AK,searchNameBy_mv,texts,"Personen/Körperschaften mit Relation ""Von"" für erweiterte Suche",1499442,83 %,2065339,304286,"['Kracauer, Siegfried']"
 AK,searchNameTo_mv,texts,"Personen/Körperschaften mit Relation ""An"" für erweiterte Suche",33378,2 %,40130,14266,"['Jünger, Ernst']"
-AK,searchSuggestPayload,string,ID und Anzeigetitel für Suggester (Trennzeichen: ␝),74193,4 %,74193,74193,"AK00089193␝Lichnowsky, Mechtilde (1879-1958). Litanei zur hl. Nicotiana (Lyrik)"
-AK,searchSuggestTerm_mv,strings,Suchbegriffe für Suggester,74193,4 %,134295,132899,"['Kracauer, Siegfried (1889-1966). Ginster (1928)']"
 AK,searchVariant_mv,texts,"Verweisungsformen verknüpfter Personen, Körperschaften und Werke",1137700,63 %,14784137,327851,"['Goethe, Johann Wolfgang', 'Gete, Iogann W.', 'Goethe, Johann W.', 'Gëte, Iogann V.', 'Goethe, Wolfgang von', 'Goethius, ...', 'Goethe, Volfgango', 'Goethe, Johan Wolphgang', 'Gete, Johan Volfgang', 'Goethe, Johann Wolfgang', 'Göthe, J. W.', 'Goethe, Johann W. von']"
 AK,source,string,,1813981,100 %,1813981,1,AK
 AK,statusCataloging,string,,855550,47 %,855550,10,"f-fertig, i-fertig"
@@ -780,8 +778,6 @@ KS,searchBoost,float,Gewichtung Relevanzranking,132272,100 %,132272,1,0.5
 KS,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,16809,13 %,30810,10709,['2012']
 KS,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,132272,100 %,132272,132272,KS00146530
 KS,searchEntityScore,int,Anzahl der Verweise auf den Normdatensatz,132272,100 %,132272,597,2
-KS,searchSuggestPayload,string,ID und Anzeigetitel für Suggester (Trennzeichen: ␝),132272,100 %,132272,132272,"KS00063268␝Ausstellung Raffael und die Folgen - Das Kunstwerk in Zeitaltern Seiner Graphischen Reduzierbarkeit <2001, Stuttgart>"
-KS,searchSuggestTerm_mv,strings,Suchbegriffe für Suggester,132272,100 %,356986,296820,"['Stadtarchiv', 'Stadtarchiv']"
 KS,seeAlso_display_mv,texts,aus KS display,90,0 %,121,91,['S. Fischer-Verlag']
 KS,seeAlso_id_mv,strings,,90,0 %,121,91,['KS00131373']
 KS,source,string,,132272,100 %,132272,1,KS
@@ -873,8 +869,6 @@ PE,searchBoost,float,Gewichtung Relevanzranking,587330,100 %,587330,1,0.5
 PE,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,192706,33 %,409180,129736,['1964']
 PE,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,222150,38 %,222150,222150,PE00632969
 PE,searchEntityScore,int,Anzahl der Verweise auf diesen Normdatensatz,222150,38 %,222150,1179,2
-PE,searchSuggestPayload,string,ID und Anzeigetitel für Suggester (Trennzeichen: ␝),222150,38 %,222150,222150,"PE00159005␝Neumann-Strela, Karl (1828-1920)"
-PE,searchSuggestTerm_mv,strings,Suchbegriffe für Suggester,222150,38 %,537062,524252,"['Müller, Wilhelm']"
 PE,seeAlso_display_mv,texts,aus PE display,165,0 %,165,165,"Schreinert, Kurt (1901-1967)"
 PE,seeAlso_id_mv,strings,,165,0 %,165,165,PE00145235
 PE,source,string,,587330,100 %,587330,1,PE
