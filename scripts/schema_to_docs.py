@@ -1,7 +1,7 @@
 import csv
 import xml.etree.ElementTree as ET
 
-SCHEMA_PATH = 'config/solr/schema.xml'
+SCHEMA_PATH = 'config/solr/configset/schema.xml'
 CSV_PATH = 'docs/internformat.csv'
 
 def read_schema_types(schema_path):

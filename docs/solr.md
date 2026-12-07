@@ -4,11 +4,11 @@ Einrichtung und Betrieb des Solr-Servers für den Online-Katalog und Indexierung
 
 | Pfad | Inhalt |
 |---|---|
-| [config/solr](../config/solr) | `schema.xml`, `solrconfig.xml` und `synonyms.txt` (Configset des Katalogs) |
-| [config/solr-server/solr.in.sh](../config/solr-server/solr.in.sh) | DLA-Einstellungen, eingebunden in `/etc/default/solr.in.sh` |
-| [config/solr-server/log4j2.xml](../config/solr-server/log4j2.xml) | Logging (Solr-Vorlage, ohne Protokollierung einzelner Suchanfragen) |
-| [config/solr-server/solr.service.d/user-managed.conf](../config/solr-server/solr.service.d/user-managed.conf) | systemd-Drop-in: Start im Standalone-Modus |
-| [config/solr-server/sysctl-solr.conf](../config/solr-server/sysctl-solr.conf) | Kernel-Einstellungen (`/etc/sysctl.d/90-solr.conf`) |
+| [config/solr/configset](../config/solr/configset) | `schema.xml`, `solrconfig.xml` und `synonyms.txt` (Configset des Katalogs) |
+| [config/solr/server/solr.in.sh](../config/solr/server/solr.in.sh) | DLA-Einstellungen, eingebunden in `/etc/default/solr.in.sh` |
+| [config/solr/server/log4j2.xml](../config/solr/server/log4j2.xml) | Logging (Solr-Vorlage, ohne Protokollierung einzelner Suchanfragen) |
+| [config/solr/server/solr.service.d/user-managed.conf](../config/solr/server/solr.service.d/user-managed.conf) | systemd-Drop-in: Start im Standalone-Modus |
+| [config/solr/server/sysctl-solr.conf](../config/solr/server/sysctl-solr.conf) | Kernel-Einstellungen (`/etc/sysctl.d/90-solr.conf`) |
 | [scripts/index.sh](../scripts/index.sh) | Indexierung (lokal per `task solr`, auf der ETL-VM per Rundeck oder manuell) |
 
 ## Versionen
@@ -19,14 +19,14 @@ Einrichtung und Betrieb des Solr-Servers für den Online-Katalog und Indexierung
 
 ## Cores und Konfiguration
 
-Zwei Cores mit gemeinsamem Configset `internformat` (alle Dateien aus `config/solr`):
+Zwei Cores mit gemeinsamem Configset `internformat` (alle Dateien aus `config/solr/configset`):
 
 * `internformat`: live, wird von TYPO3 abgefragt
 * `indexing`: wird beim Import neu befüllt und danach per `SWAP` mit `internformat` getauscht
 
 Die Konfiguration wird bei Bedarf auf dem Solr-Server aktualisiert (siehe [Konfiguration
 aktualisieren](#konfiguration-aktualisieren)) und wirkt mit der nächsten Indexierung: `scripts/index.sh` lädt
-`indexing` neu, prüft, ob die Konfiguration des Servers mit `config/solr` des Checkouts auf der ETL-VM übereinstimmt,
+`indexing` neu, prüft, ob die Konfiguration des Servers mit `config/solr/configset` des Checkouts auf der ETL-VM übereinstimmt,
 und bricht sonst ab, bevor etwas gelöscht wird. Daten und Konfiguration gehen so immer gemeinsam per `SWAP` live.
 
 Nach jedem Commit wärmt Solr die Caches mit den typischen Katalogabfragen vor (`newSearcher`), beim Start ebenso
@@ -39,7 +39,7 @@ Nach DLA-Konvention:
 | Verzeichnis | Inhalt |
 |---|---|
 | `/server/service/solr` | Solr-Installation (Symlink auf `/server/service/solr-10.1.0-slim`) |
-| `/server/conf/solr` | `solr.in.sh` und `log4j2.xml` aus `config/solr-server`, Configset in `configsets/internformat/conf` aus `config/solr` |
+| `/server/conf/solr` | `solr.in.sh` und `log4j2.xml` aus `config/solr/server`, Configset in `configsets/internformat/conf` aus `config/solr/configset` |
 | `/server/data/solr` | Daten: `data/` (`SOLR_HOME` mit `solr.xml` und den Cores `internformat`, `indexing`), PID-Datei |
 | `/server/data/solr/data/configsets` | Symlink auf `/server/conf/solr/configsets` |
 | `/server/logs/solr` | `solr.log`, `solr_slow_requests.log`, `solr_gc.log` |
@@ -94,7 +94,7 @@ Aus diesem Checkout kommen die Server-Einstellungen und die Konfiguration der Co
 ### 5. Kernel-Einstellungen
 
 ```sh
-sudo install -m 0644 /server/src/dla-opac-transform/config/solr-server/sysctl-solr.conf /etc/sysctl.d/90-solr.conf
+sudo install -m 0644 /server/src/dla-opac-transform/config/solr/server/sysctl-solr.conf /etc/sysctl.d/90-solr.conf
 sudo sysctl --system
 ```
 
@@ -108,7 +108,7 @@ Einstellung in `solr.in.sh` wirkt nicht). Ein systemd-Drop-in startet Solr statt
 (`--user-managed`):
 
 ```sh
-sudo install -D -m 0644 /server/src/dla-opac-transform/config/solr-server/solr.service.d/user-managed.conf /etc/systemd/system/solr.service.d/user-managed.conf
+sudo install -D -m 0644 /server/src/dla-opac-transform/config/solr/server/solr.service.d/user-managed.conf /etc/systemd/system/solr.service.d/user-managed.conf
 sudo systemctl daemon-reload
 ```
 
@@ -116,13 +116,13 @@ sudo systemctl daemon-reload
 
 ```sh
 sudo install -d /server/conf/solr/configsets/internformat/conf
-sudo install -m 0644 /server/src/dla-opac-transform/config/solr-server/solr.in.sh /server/src/dla-opac-transform/config/solr-server/log4j2.xml /server/conf/solr/
-sudo install -m 0644 /server/src/dla-opac-transform/config/solr/* /server/conf/solr/configsets/internformat/conf/
+sudo install -m 0644 /server/src/dla-opac-transform/config/solr/server/solr.in.sh /server/src/dla-opac-transform/config/solr/server/log4j2.xml /server/conf/solr/
+sudo install -m 0644 /server/src/dla-opac-transform/config/solr/configset/* /server/conf/solr/configsets/internformat/conf/
 echo '. /server/conf/solr/solr.in.sh' | sudo tee -a /etc/default/solr.in.sh > /dev/null
 sudo install -d -o solr -g solr /server/logs/solr
 ```
 
-Die Einstellungen stehen mit Begründung in [config/solr-server/solr.in.sh](../config/solr-server/solr.in.sh):
+Die Einstellungen stehen mit Begründung in [config/solr/server/solr.in.sh](../config/solr/server/solr.in.sh):
 
 | Variable | Wert | |
 |---|---|---|
@@ -136,7 +136,7 @@ Die Einstellungen stehen mit Begründung in [config/solr-server/solr.in.sh](../c
 | `SOLR_OPTS` | `-Dsolr.jetty.request.header.size=24576` | lange GET-Anfragen von TYPO3; ersetzt die frühere Änderung an `server/etc/jetty.xml`, die bei jedem Update verloren ginge |
 | `SOLR_TIMEZONE` | `Europe/Berlin` | Datumsrundung `NOW/DAY` in den Facetten |
 
-Das Logging ([config/solr-server/log4j2.xml](../config/solr-server/log4j2.xml)) entspricht der Vorlage von Solr 10,
+Das Logging ([config/solr/server/log4j2.xml](../config/solr/server/log4j2.xml)) entspricht der Vorlage von Solr 10,
 protokolliert aber keine einzelnen Suchanfragen. Langsame Anfragen (über 500 ms, `slowQueryThresholdMillis` in der
 `solrconfig.xml`) stehen in `/server/logs/solr/solr_slow_requests.log`, Fehler und Warnungen in
 `/server/logs/solr/solr.log`.
@@ -195,11 +195,11 @@ die Daten bleiben erhalten. Vorher die Upgrade-Hinweise von Solr lesen und `luce
 
 ## Konfiguration aktualisieren
 
-Nach Änderungen an `config/solr` (Schema, `solrconfig.xml`, Synonyme) auf dem Solr-Server, manuell oder als eigener Rundeck-Job:
+Nach Änderungen an `config/solr/configset` (Schema, `solrconfig.xml`, Synonyme) auf dem Solr-Server, manuell oder als eigener Rundeck-Job:
 
 ```sh
 sudo git -C /server/src/dla-opac-transform pull
-sudo install -m 0644 /server/src/dla-opac-transform/config/solr/* /server/conf/solr/configsets/internformat/conf/
+sudo install -m 0644 /server/src/dla-opac-transform/config/solr/configset/* /server/conf/solr/configsets/internformat/conf/
 ```
 
 Die neue Konfiguration wirkt mit der nächsten Indexierung (`RELOAD` von `indexing`, dann `SWAP`). Der Live-Core
@@ -223,7 +223,7 @@ export OUTPUT=<dla-opac-transform>/data/output
 dann unverändert. Die Schritte:
 
 1. **`RELOAD`** von `indexing`: lädt die aktuelle Konfiguration des Servers.
-2. **Konfiguration vergleichen**: Die Dateien des Configsets auf dem Server müssen mit `config/solr` des
+2. **Konfiguration vergleichen**: Die Dateien des Configsets auf dem Server müssen mit `config/solr/configset` des
    Checkouts auf der ETL-VM übereinstimmen, aus dem auch die Daten stammen. Sonst Abbruch, bevor etwas gelöscht wird.
 3. **Leeren**: Nach dem letzten `SWAP` enthält `indexing` den vorherigen Live-Index. `*:*` statt `id:*`: Solr erkennt
    die Abfrage auf alle Dokumente und verwirft die Segmente direkt.
@@ -263,7 +263,7 @@ Gegenüber der Konfiguration für Solr 9:
   (`callNumberReadingRoom`, `item_callNumberReadingRoom_mv`, `callNumberBibliographic_mv`, `callNumberCollection_mv`,
   `item_callNumberCollection_mv`) stehen im `qf`, damit genaue Treffer bei der Suche nach einer Signatur oben stehen
   (ersetzt die Expertensuche mit den Feldern „ID“ und „Bestandssignatur“).
-* **Synonyme** (`config/solr/synonyms.txt`, nur bei der Suche): Schreibvarianten wie Porträt/Portrait, Teil/Theil,
+* **Synonyme** (`config/solr/configset/synonyms.txt`, nur bei der Suche): Schreibvarianten wie Porträt/Portrait, Teil/Theil,
   Köln/Cöln, die die Normalisierung nicht abdeckt. Änderungen wirken nach dem Einspielen mit der nächsten Indexierung
   (`RELOAD`), ohne dass sich der Index ändert. Hinweise zur Pflege im Kopf der Datei.
 * **Suchfeld `default` ohne Exportformate**: Statt `copyField source="*"` kopiert der Update-Prozessor

@@ -62,7 +62,7 @@ task yaml
 
 ## Vorgehen bei Erweiterungen
 
-1. Solr [Schema](config/solr/schema.xml) erweitern
+1. Solr [Schema](config/solr/configset/schema.xml) erweitern
 2. Beispieldaten ergänzen in [example/input](example/input)
 3. OpenRefine Transformationsregeln ergänzen in [config/main](config/main).
     * Dazu ggf. orcli im interaktiven Modus starten mit `task dev`
@@ -81,7 +81,7 @@ task yaml
    task validate
    ```
 7. Dokumentation in [docs/internformat.csv](docs/internformat.csv)
-8. Solr [Konfiguration](config/solr/solrconfig.xml): Standardwert für Feldliste (fl) anpassen
+8. Solr [Konfiguration](config/solr/configset/solrconfig.xml): Standardwert für Feldliste (fl) anpassen
    ```sh
    tail -n +2 docs/internformat.csv | cut -d , -f 2 | sort | uniq | grep -v 'export' | grep -v 'confidential' | head -c -1 | tr '\n' , | sed 's/,/, /g'
    ```

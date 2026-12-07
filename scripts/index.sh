@@ -3,7 +3,7 @@
 # Der Core "internformat" bleibt bis zum SWAP unverändert; schlägt ein Schritt fehl, bricht das Skript mit
 # Exit-Code ungleich 0 ab und der Katalog arbeitet mit dem bisherigen Index weiter.
 #
-# Voraussetzung: Die Solr-Konfiguration aus config/solr dieses Checkouts ist auf dem Solr-Server eingespielt
+# Voraussetzung: Die Solr-Konfiguration aus config/solr/configset dieses Checkouts ist auf dem Solr-Server eingespielt
 # (siehe docs/solr.md, Abschnitt "Konfiguration aktualisieren"). Das Skript prüft das in Schritt 2.
 #
 # Aufruf:
@@ -13,7 +13,7 @@ set -euo pipefail
 SOLR="${SOLR:?SOLR setzen, z.B. http://<solr-host>:8983/solr}"
 OUTPUT="${OUTPUT:?OUTPUT setzen: Verzeichnis mit den JSONL-Dateien}"
 MAX_ABWEICHUNGEN="${MAX_ABWEICHUNGEN:-100}"
-CONFIG="$(cd "$(dirname "$0")/.." && pwd)/config/solr"
+CONFIG="$(cd "$(dirname "$0")/.." && pwd)/config/solr/configset"
 
 # Anfrage an Solr; Antwort nach stderr, Abbruch bei HTTP-Status ungleich 200
 solr() {
