@@ -8,7 +8,7 @@ siehe [Dokumentation Internformat](docs/README.md)
 
 ## Voraussetzungen
 
-* GNU/Linux mit Bash 4+
+* GNU/Linux mit Bash 4+ (für `scripts/index.sh` Bash 4.3+)
 * [go-task](https://taskfile.dev)
 * [curl](https://curl.se)
 * [jq](https://stedolan.github.io/jq)
@@ -46,11 +46,13 @@ orcli im interaktiven Modus starten (vgl. http://localhost:3333):
 task dev
 ```
 
-Indexierung in Solr testen (vgl. http://localhost:8983):
+Indexierung in Solr testen (vgl. http://localhost:8983, benötigt Java 21):
 
 ```sh
 task solr
 ```
+
+Einrichtung des Solr-Servers und Indexierung im Produktivbetrieb: siehe [docs/solr.md](docs/solr.md).
 
 Konvertierung der JSONL-Daten in YAML:
 
@@ -60,7 +62,7 @@ task yaml
 
 ## Vorgehen bei Erweiterungen
 
-1. Solr [Schema](config/solr/schema.xml) erweitern
+1. Solr [Schema](config/solr/configset/schema.xml) erweitern
 2. Beispieldaten ergänzen in [example/input](example/input)
 3. OpenRefine Transformationsregeln ergänzen in [config/main](config/main).
     * Dazu ggf. orcli im interaktiven Modus starten mit `task dev`
@@ -79,7 +81,7 @@ task yaml
    task validate
    ```
 7. Dokumentation in [docs/internformat.csv](docs/internformat.csv)
-8. Solr [Konfiguration](config/solr/solrconfig.xml): Standardwert für Feldliste (fl) anpassen
+8. Solr [Konfiguration](config/solr/configset/solrconfig.xml): Standardwert für Feldliste (fl) anpassen
    ```sh
    tail -n +2 docs/internformat.csv | cut -d , -f 2 | sort | uniq | grep -v 'export' | grep -v 'confidential' | head -c -1 | tr '\n' , | sed 's/,/, /g'
    ```
@@ -91,4 +93,4 @@ task yaml
     ```
 12. Erneut Git commit und push
 13. GitHub [Release Notes](https://github.com/dla-marbach/dla-opac-transform/releases)
-14. Konfiguration des Solr auf Produktivsystem aktualisieren
+14. Solr-Konfiguration auf dem Server aktualisieren, wirkt mit der nächsten Indexierung (siehe [docs/solr.md](docs/solr.md#konfiguration-aktualisieren))

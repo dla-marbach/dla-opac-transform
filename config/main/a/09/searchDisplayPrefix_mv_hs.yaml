@@ -1,0 +1,12 @@
+# Wortanfänge für die Instant Search (Solr-Feldtyp texts_prefix): Kopie von display
+# (ohne displayAddition1/2: deren Bezeichnungen wie "Inventarnummer:" passten sonst beim Tippen auf sehr viele Datensätze)
+- op: core/column-addition
+  engineConfig:
+    facets: []
+    mode: row-based
+  baseColumnName: display
+  expression: |
+    grel:
+    value
+  newColumnName: searchDisplayPrefix_mv
+  columnInsertIndex: 2

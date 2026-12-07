@@ -550,7 +550,7 @@ photoNegativeNumber_mv:
 place_mv:
   - Entstehungsort 1
   - Entstehungsort 2
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
 searchCollectionCreator_display_mv:
   - Person 3 (1982-2001)
@@ -571,6 +571,26 @@ searchDate_mv:
   - "1982-05-22"
   - 01.01.2001
   - "2001-01-01"
+searchDisplayPrefix_mv: Handschrift 1
+searchEntityName_id_mv:
+  - KS00000003
+  - KS00000004
+  - KS99999999
+  - KS00000001
+  - KS00000002
+  - KS00000007
+  - KS00000008
+  - PE00000005
+  - PE00000006
+  - PE99999999
+  - PE00000001
+  - PE00000002
+  - PE00000003
+  - PE00000004
+searchEntityWork_id_mv:
+  - AK00000021
+  - AK99999999
+  - AK00000022
 searchEntity_id_mv:
   - KS00000003
   - KS00000004
@@ -603,6 +623,21 @@ searchNameBy_mv:
   - Körperschaft 1
   - Körperschaft 2
   - KS99999999
+searchNamePrefix_mv:
+  - Person 1
+  - Person 2
+  - PE99999999
+  - Körperschaft 1
+  - Körperschaft 2
+  - KS99999999
+  - Person 3
+  - Person 4
+  - Körperschaft 7
+  - Körperschaft 8
+  - Person 5
+  - Person 6
+  - Körperschaft 3
+  - Körperschaft 4
 searchNameTo_mv:
   - Person 3
   - Person 4
@@ -738,8 +773,9 @@ filterSource: Handschriften Einzelnachweise
 filterType_mv: Handschriften
 genreOther_mv:
   - Kompositionen
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
+searchDisplayPrefix_mv: Handschrift 2 Noten
 source: HS
 title: Handschrift 2 Noten
 url: https://www.dla-marbach.de/find/opac/id/HS00000002
@@ -783,8 +819,9 @@ exportRIS: |-
   ER  -
 filterSource: Handschriften Einzelnachweise
 filterType_mv: Handschriften
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
+searchDisplayPrefix_mv: Vertraulicher Datensatz
 source: HS
 title: Vertraulicher Datensatz
 url: https://www.dla-marbach.de/find/opac/id/HS00000003
@@ -835,8 +872,9 @@ filterFormContent_mv:
 filterSource: Handschriften Einzelnachweise
 filterType_mv: Handschriften
 genre: Hauptgattung
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
+searchDisplayPrefix_mv: Brief [Hauptgattung]
 source: HS
 title: Brief
 url: https://www.dla-marbach.de/find/opac/id/HS00000004
@@ -1084,8 +1122,18 @@ personTo_id_mv:
 personTo_role_mv:
   - '[Adressat/in]'
   - ␣
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
+searchDisplayPrefix_mv: Facette Personen und Körperschaften
+searchEntityName_id_mv:
+  - KS00000001
+  - KS00000006
+  - KS00000002
+  - KS00000003
+  - PE00000001
+  - PE00000006
+  - PE00000002
+  - PE00000003
 searchEntity_id_mv:
   - KS00000001
   - KS00000006
@@ -1105,6 +1153,15 @@ searchNameBy_mv:
   - Person 6
   - Körperschaft 2
   - Körperschaft 6
+searchNamePrefix_mv:
+  - Person 2
+  - Person 6
+  - Körperschaft 2
+  - Körperschaft 6
+  - Person 3
+  - Körperschaft 3
+  - Person 1
+  - Körperschaft 1
 searchNameTo_mv:
   - Person 3
   - Person 6
@@ -1191,8 +1248,9 @@ exportRIS: |-
 filterDigital: true
 filterSource: Handschriften Einzelnachweise
 filterType_mv: Handschriften
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
+searchDisplayPrefix_mv: Verknüpfte Digitale Objekte
 source: HS
 title: Verknüpfte Digitale Objekte
 usageRestrictionNote: |-
@@ -1241,8 +1299,9 @@ filterMedium_mv:
   - Elektronisches Dokument
 filterSource: Handschriften Einzelnachweise
 filterType_mv: Handschriften
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
+searchDisplayPrefix_mv: Filter Digital true
 source: HS
 title: Filter Digital true
 usageRestrictionNote: |-

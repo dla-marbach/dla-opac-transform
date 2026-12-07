@@ -142,7 +142,7 @@ relation_type_mv:
   - Relation
   - Relation
   - Relation
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
 searchDate_mv:
   - 22.05.1982
@@ -153,15 +153,10 @@ searchDate_mv:
   - "1982-05-23"
   - 01.01.2001
   - "2001-01-01"
+searchDisplayPrefix_mv: Körperschaft 1 (1982-2001)
+searchEntityName_id_mv: KS00000001
 searchEntityScore: 17
 searchEntity_id_mv: KS00000001
-searchSuggestPayload: KS00000001␝Körperschaft 1 (1982-2001)
-searchSuggestTerm_mv:
-  - Körperschaft 1 (1982-2001)
-  - Verweisungsform 1
-  - Verweisungsform 2
-  - Vorlageform 1
-  - Vorlageform 2
 seeAlso_display_mv:
   - Körperschaft 3
   - Körperschaft 4
@@ -195,8 +190,9 @@ display: Körperschaft 2
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 2
 source: KS
 title: Körperschaft 2
 url: https://www.dla-marbach.de/find/opac/id/KS00000002
@@ -206,8 +202,9 @@ display: Körperschaft 3
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 3
 source: KS
 title: Körperschaft 3
 url: https://www.dla-marbach.de/find/opac/id/KS00000003
@@ -217,8 +214,9 @@ display: Körperschaft 4
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 4
 source: KS
 title: Körperschaft 4
 url: https://www.dla-marbach.de/find/opac/id/KS00000004
@@ -228,8 +226,9 @@ display: Körperschaft 5
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 5
 source: KS
 title: Körperschaft 5
 url: https://www.dla-marbach.de/find/opac/id/KS00000005
@@ -239,8 +238,9 @@ display: Körperschaft 6
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 6
 source: KS
 title: Körperschaft 6
 url: https://www.dla-marbach.de/find/opac/id/KS00000006
@@ -250,8 +250,9 @@ display: Körperschaft 7
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 7
 source: KS
 title: Körperschaft 7
 url: https://www.dla-marbach.de/find/opac/id/KS00000007
@@ -261,8 +262,9 @@ display: Körperschaft 8
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 8
 source: KS
 title: Körperschaft 8
 url: https://www.dla-marbach.de/find/opac/id/KS00000008
@@ -272,8 +274,9 @@ display: Verlag 1
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Verlag 1
 source: KS
 title: Verlag 1
 url: https://www.dla-marbach.de/find/opac/id/KS00000011
@@ -283,8 +286,9 @@ display: Verlag 2
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Verlag 2
 source: KS
 title: Verlag 2
 url: https://www.dla-marbach.de/find/opac/id/KS00000012
@@ -294,8 +298,9 @@ display: Konferenz 1
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Konferenz 1
 source: KS
 title: Konferenz 1
 url: https://www.dla-marbach.de/find/opac/id/KS00000021
@@ -305,8 +310,9 @@ display: Konferenz 2
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Konferenz 2
 source: KS
 title: Konferenz 2
 url: https://www.dla-marbach.de/find/opac/id/KS00000022
@@ -319,8 +325,9 @@ confidential: true
 displayAddition2: Lieferant
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Vertraulicher Lieferant
 source: KS
 title: Vertraulicher Lieferant
 url: https://www.dla-marbach.de/find/opac/id/KS00000031
@@ -333,8 +340,9 @@ confidential: true
 displayAddition2: Bibliothek
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Vertraulicher Lieferant Bibliothek
 source: KS
 title: Vertraulicher Lieferant Bibliothek
 url: https://www.dla-marbach.de/find/opac/id/KS00000032
@@ -344,8 +352,9 @@ display: Körperschaft 41 früher
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 41 früher
 source: KS
 title: Körperschaft 41 früher
 url: https://www.dla-marbach.de/find/opac/id/KS00000041
@@ -355,8 +364,9 @@ display: Körperschaft 42 früher
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 42 früher
 source: KS
 title: Körperschaft 42 früher
 url: https://www.dla-marbach.de/find/opac/id/KS00000042
@@ -366,8 +376,9 @@ display: Körperschaft 43 zeitweise
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 43 zeitweise
 source: KS
 title: Körperschaft 43 zeitweise
 url: https://www.dla-marbach.de/find/opac/id/KS00000043
@@ -377,8 +388,9 @@ display: Körperschaft 44 zeitweise
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 44 zeitweise
 source: KS
 title: Körperschaft 44 zeitweise
 url: https://www.dla-marbach.de/find/opac/id/KS00000044
@@ -388,8 +400,9 @@ display: Körperschaft 45 später
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 45 später
 source: KS
 title: Körperschaft 45 später
 url: https://www.dla-marbach.de/find/opac/id/KS00000045
@@ -399,8 +412,9 @@ display: Körperschaft 46 später
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 46 später
 source: KS
 title: Körperschaft 46 später
 url: https://www.dla-marbach.de/find/opac/id/KS00000046
@@ -410,8 +424,9 @@ display: Körperschaft 47 früher oder später
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 47 früher oder später
 source: KS
 title: Körperschaft 47 früher oder später
 url: https://www.dla-marbach.de/find/opac/id/KS00000047
@@ -421,8 +436,9 @@ display: Körperschaft 48 früher oder später
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft 48 früher oder später
 source: KS
 title: Körperschaft 48 früher oder später
 url: https://www.dla-marbach.de/find/opac/id/KS00000048
@@ -437,8 +453,9 @@ relation_text_mv:
   - Berlin [u.a.]
 relation_type_mv:
   - Veranstaltungsort
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: 'Facette Ort: Berlin␝Veranstaltungsort'
 source: KS
 title: 'Facette Ort: Berlin␝Veranstaltungsort'
 ---
@@ -451,8 +468,9 @@ gnd_id_mv:
   - 2113186-7
 linkWikidata: Q130756332
 linkWikipedia: St%C3%A4dtische_Galerie_Delmenhorst
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Wikidata Q130756332
 source: KS
 title: Wikidata Q130756332
 ---
@@ -473,8 +491,9 @@ linkWikidataWebsite_mv:
   - https://www.dla-marbach.de/
   - https://www.dla-marbach.de/en/
 linkWikipedia: Deutsches_Literaturarchiv_Marbach
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Deutsches Literaturarchiv Marbach
 source: KS
 title: Deutsches Literaturarchiv Marbach
 ---
@@ -493,8 +512,9 @@ linkWikidata: Q617244
 linkWikidataWebsite_mv:
   - http://www.volksbuehne-berlin.de
 linkWikipedia: Volksb%C3%BChne_am_Rosa-Luxemburg-Platz
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Volksbüne
 source: KS
 title: Volksbüne
 ---
@@ -503,8 +523,9 @@ display: Koerperschaft Systematik Alpha
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Koerperschaft Systematik Alpha
 source: KS
 statusCataloging: Ansetzungsstatus
 title: Koerperschaft Systematik Alpha
@@ -514,8 +535,9 @@ display: Koerperschaft Systematik Beta
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Koerperschaft Systematik Beta
 source: KS
 statusCataloging: Ansetzungsstatus
 title: Koerperschaft Systematik Beta
@@ -525,8 +547,9 @@ display: Körperschaft Tektonik Alpha
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft Tektonik Alpha
 source: KS
 statusCataloging: Ansetzungsstatus
 title: Körperschaft Tektonik Alpha
@@ -536,8 +559,9 @@ display: Körperschaft Tektonik Beta
 confidential: false
 filterSource: Körperschaften
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Körperschaft Tektonik Beta
 source: KS
 statusCataloging: Ansetzungsstatus
 title: Körperschaft Tektonik Beta

@@ -651,7 +651,7 @@ photoNegativeNumber_mv:
   - Foto-Negativ 1
   - Foto-Negativ 2
 reference_text_mv: Quellenangabe
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
 searchCollectionCreator_display_mv:
   - Person 3 (1982-2001)
@@ -667,6 +667,30 @@ searchCollectionCreator_id_mv:
   - KS00000005
   - KS00000006
   - KS99999999
+searchDisplayPrefix_mv: Bild 1 [Objektart Unterkategorie]
+searchEntityName_id_mv:
+  - KS00000003
+  - KS00000004
+  - KS99999999
+  - KS00000005
+  - KS00000006
+  - KS00000001
+  - KS00000002
+  - KS00000007
+  - KS00000008
+  - PE00000005
+  - PE00000006
+  - PE99999999
+  - PE00000007
+  - PE00000008
+  - PE00000001
+  - PE00000002
+  - PE00000003
+  - PE00000004
+searchEntityWork_id_mv:
+  - AK00000021
+  - AK00000022
+  - AK99999999
 searchEntity_id_mv:
   - KS00000003
   - KS00000004
@@ -710,6 +734,25 @@ searchNameBy_mv:
   - Körperschaft 1
   - Körperschaft 2
   - KS99999999
+searchNamePrefix_mv:
+  - Person 1
+  - Person 2
+  - PE99999999
+  - Körperschaft 1
+  - Körperschaft 2
+  - KS99999999
+  - Person 3
+  - Person 4
+  - Körperschaft 7
+  - Körperschaft 8
+  - Person 5
+  - Person 6
+  - Körperschaft 3
+  - Körperschaft 4
+  - Person 7
+  - Person 8
+  - Körperschaft 5
+  - Körperschaft 6
 searchNameTo_mv:
   - Person 3
   - Person 4
@@ -837,7 +880,7 @@ filterMedium_mv: Sonstiger Datenträger
 filterSource: Bilder und Objekte
 filterType_mv: Bilder und Objekte
 noteObjectType: Datenträger
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
 searchCollectionCreator_display_mv:
   - Person 3 (1982-2001)
@@ -853,6 +896,7 @@ searchCollectionCreator_id_mv:
   - KS00000005
   - KS00000006
   - KS99999999
+searchDisplayPrefix_mv: 'Wertetabelle Workaround: Plakat bleibt Plakat [Plakat]'
 source: BI
 title: 'Wertetabelle Workaround: Plakat bleibt Plakat'
 url: https://www.dla-marbach.de/find/opac/id/BI00000002
@@ -888,8 +932,9 @@ exportRIS: |-
   ER  -
 filterSource: Bilder und Objekte
 filterType_mv: Bilder und Objekte
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
+searchDisplayPrefix_mv: Vertraulicher Datensatz
 source: BI
 title: Vertraulicher Datensatz
 url: https://www.dla-marbach.de/find/opac/id/BI00000003
@@ -1133,8 +1178,21 @@ personTo_display_mv:
   - Person 4
 personTo_id_mv:
   - PE00000004
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
+searchDisplayPrefix_mv: Facette Personen und Körperschaften
+searchEntityName_id_mv:
+  - KS00000001
+  - KS00000006
+  - KS00000002
+  - KS00000003
+  - KS00000004
+  - PE00000001
+  - PE00000006
+  - PE00000002
+  - PE00000003
+  - PE00000005
+  - PE00000004
 searchEntity_id_mv:
   - KS00000001
   - KS00000006
@@ -1160,6 +1218,18 @@ searchNameBy_mv:
   - Person 5
   - Person 6
   - Körperschaft 3
+searchNamePrefix_mv:
+  - Person 3
+  - Person 5
+  - Person 6
+  - Körperschaft 3
+  - Person 4
+  - Körperschaft 4
+  - Person 1
+  - Körperschaft 1
+  - Körperschaft 6
+  - Person 2
+  - Körperschaft 2
 searchNameTo_mv:
   - Person 4
   - Körperschaft 4
@@ -1238,8 +1308,9 @@ exportRIS: |-
 filterDigital: true
 filterSource: Bilder und Objekte
 filterType_mv: Bilder und Objekte
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
+searchDisplayPrefix_mv: Verknüpfte Digitale Objekte
 source: BI
 title: Verknüpfte Digitale Objekte
 ---
@@ -1275,8 +1346,9 @@ exportRIS: |-
 filterMultipart: true
 filterSource: Bilder und Objekte
 filterType_mv: Bilder und Objekte
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
+searchDisplayPrefix_mv: Konvolut
 source: BI
 title: Konvolut
 ---
@@ -1417,11 +1489,15 @@ personBy_id_mv:
   - PE00276308
 personBy_role_mv:
   - Urheber/in
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
 searchDate_mv:
   - "1848"
   - "1852"
+searchDisplayPrefix_mv: Hall. Michaelskirche [Druckgraphik]
+searchEntityName_id_mv:
+  - PE00074121
+  - PE00276308
 searchEntity_id_mv:
   - PE00074121
   - PE00276308
@@ -1429,6 +1505,9 @@ searchNameAt_mv:
   - PE00074121
 searchNameBy_mv:
   - PE00276308
+searchNamePrefix_mv:
+  - PE00276308
+  - PE00074121
 searchName_mv:
   - PE00276308
   - PE00074121
@@ -1526,7 +1605,7 @@ personAt_display_mv:
   - Person Tektonik Alpha
 personAt_id_mv:
   - PE92000001
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
 searchCollectionCreator_display_mv:
   - Person Tektonik Alpha
@@ -1534,10 +1613,17 @@ searchCollectionCreator_display_mv:
 searchCollectionCreator_id_mv:
   - PE92000001
   - KS92000001
+searchDisplayPrefix_mv: Tektonik Objekt Alpha
+searchEntityName_id_mv:
+  - KS92000001
+  - PE92000001
 searchEntity_id_mv:
   - KS92000001
   - PE92000001
 searchNameAt_mv:
+  - Person Tektonik Alpha
+  - Körperschaft Tektonik Alpha
+searchNamePrefix_mv:
   - Person Tektonik Alpha
   - Körperschaft Tektonik Alpha
 searchName_mv:
@@ -1606,15 +1692,20 @@ personAt_display_mv:
   - Person Tektonik Beta
 personAt_id_mv:
   - PE92000002
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
 searchCollectionCreator_display_mv:
   - Person Tektonik Alpha
 searchCollectionCreator_id_mv:
   - PE92000001
+searchDisplayPrefix_mv: Tektonik Objekt Beta
+searchEntityName_id_mv:
+  - PE92000002
 searchEntity_id_mv:
   - PE92000002
 searchNameAt_mv:
+  - Person Tektonik Beta
+searchNamePrefix_mv:
   - Person Tektonik Beta
 searchName_mv:
   - Person Tektonik Beta
@@ -1696,7 +1787,7 @@ personAt_display_mv:
   - Person Tektonik Alpha
 personAt_id_mv:
   - PE92000001
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 1
 searchCollectionCreator_display_mv:
   - Person Tektonik Alpha
@@ -1704,10 +1795,17 @@ searchCollectionCreator_display_mv:
 searchCollectionCreator_id_mv:
   - PE92000001
   - KS92000001
+searchDisplayPrefix_mv: Tektonik Objekt Vertraulich (soll rausfallen)
+searchEntityName_id_mv:
+  - KS92000001
+  - PE92000001
 searchEntity_id_mv:
   - KS92000001
   - PE92000001
 searchNameAt_mv:
+  - Person Tektonik Alpha
+  - Körperschaft Tektonik Alpha
+searchNamePrefix_mv:
   - Person Tektonik Alpha
   - Körperschaft Tektonik Alpha
 searchName_mv:

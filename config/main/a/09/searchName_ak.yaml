@@ -142,3 +142,14 @@
     )
   newColumnName: searchNameTo_mv
   columnInsertIndex: 2
+# Wortanfänge für die Instant Search (Solr-Feldtyp texts_prefix): Kopie von searchName_mv
+- op: core/column-addition
+  engineConfig:
+    facets: []
+    mode: row-based
+  baseColumnName: searchName_mv
+  expression: |
+    grel:
+    value
+  newColumnName: searchNamePrefix_mv
+  columnInsertIndex: 2

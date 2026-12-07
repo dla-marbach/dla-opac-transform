@@ -186,15 +186,17 @@ AK,searchClassification_id_mv,strings,Suche nach Systematik (Identnummer) in erw
 AK,searchCollectionCreator_display_mv,texts,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),129401,7 %,189262,385,"['Jünger, Ernst (1895-1998)']"
 AK,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),129401,7 %,189262,385,['PE00001233']
 AK,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,1710369,94 %,1917177,39548,['1988']
+AK,searchDisplayPrefix_mv,texts_prefix,Wortanfänge aus display für Instant Search,???,???,???,???,???
 AK,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,1577059,87 %,3611664,460002,['PE00003977']
+AK,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 AK,searchEntityScore,int,Anzahl der Verweise auf den Normdatensatz,74294,4 %,74294,256,3
+AK,searchEntityWork_id_mv,strings,IDs der Werke aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 AK,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,1538494,85 %,2744779,332146,"['Kracauer, Siegfried']"
 AK,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",467448,26 %,554269,49460,"['Goethe, Johann Wolfgang von']"
 AK,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",120036,7 %,209602,14327,"['Wolfskehl, Karl', 'Schocken, Salman', 'Schockenbibliothek']"
 AK,searchNameBy_mv,texts,"Personen/Körperschaften mit Relation ""Von"" für erweiterte Suche",1500432,83 %,2067787,304508,"['Kracauer, Siegfried']"
+AK,searchNamePrefix_mv,texts_prefix,Wortanfänge aus searchName_mv für Instant Search,???,???,???,???,???
 AK,searchNameTo_mv,texts,"Personen/Körperschaften mit Relation ""An"" für erweiterte Suche",33406,2 %,40165,14274,"['Jünger, Ernst']"
-AK,searchSuggestPayload,string,ID und Anzeigetitel für Suggester (Trennzeichen: ␝),74294,4 %,74294,74294,"AK01883153␝Ibsen, Henrik (1828-1906). Bergmanden (Lyrik)"
-AK,searchSuggestTerm_mv,strings,Suchbegriffe für Suggester,74294,4 %,134615,133217,"['Kracauer, Siegfried (1889-1966). Ginster (1928)']"
 AK,searchVariant_mv,texts,"Verweisungsformen verknüpfter Personen, Körperschaften und Werke",1139069,63 %,14808650,328770,"['Goethe, Johann Wolfgang', 'Gete, Iogann W.', 'Goethe, Johann W.', 'Gëte, Iogann V.', 'Goethe, Wolfgang von', 'Goethius, ...', 'Goethe, Volfgango', 'Goethe, Johan Wolphgang', 'Gete, Johan Volfgang', 'Goethe, Johann Wolfgang', 'Göthe, J. W.', 'Goethe, Johann W. von']"
 AK,source,string,,1815182,100 %,1815182,1,AK
 AK,statusCataloging,string,,856602,47 %,856602,10,"f-fertig, i-fertig"
@@ -269,6 +271,7 @@ AU,personAt_id_mv,strings,,120604,12 %,151929,3678,['PE00001233']
 AU,provenance,boolean,,140158,14 %,140158,1,True
 AU,schemaVersion,string,,997376,100 %,997376,1,1.0.0
 AU,searchBoost,float,Gewichtung Relevanzranking,997376,100 %,997376,1,0.1
+AU,searchDisplayPrefix_mv,texts_prefix,Wortanfänge aus display für Instant Search,???,???,???,???,???
 AU,source,string,,997376,100 %,997376,1,AU
 AU,statusItem,string,,997376,100 %,997376,4,Verfügbar
 AU,statusLoan,string,,997376,100 %,997376,7,Am Standort
@@ -286,6 +289,7 @@ BE,personAt_display_mv,texts,aus PE display,339,5 %,383,329,"['Adler, Hans Günt
 BE,personAt_id_mv,strings,,339,5 %,383,329,['PE00004473']
 BE,schemaVersion,string,,6590,100 %,6590,1,1.0.0
 BE,searchBoost,float,Gewichtung Relevanzranking,6590,100 %,6590,1,0.1
+BE,searchDisplayPrefix_mv,texts_prefix,Wortanfänge aus display für Instant Search,???,???,???,???,???
 BE,source,string,,6590,100 %,6590,1,BE
 BE,statusLoan,string,,6540,99 %,6540,7,Am Standort
 BE,title,text,,6590,100 %,6590,6517,Unbekannt
@@ -370,11 +374,14 @@ BF,searchBoost,float,Gewichtung Relevanzranking,50075,100 %,50075,584,1
 BF,searchCollectionCreator_display_mv,texts,Personen/Körperschaften mit Relation „Über“,46579,93 %,48666,28810,"['Suhrkamp-Verlag <Frankfurt, Main> (1950-)']"
 BF,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation „Über“,46579,93 %,48666,28813,['KS00001261']
 BF,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,22350,45 %,27229,384,['1976']
+BF,searchDisplayPrefix_mv,texts_prefix,Wortanfänge aus display für Instant Search,???,???,???,???,???
 BF,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,46579,93 %,50517,29564,['PE00017920']
+BF,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 BF,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,46579,93 %,50508,29337,"['Grimm, Hans']"
 BF,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",1834,4 %,2016,1736,"['Schmidt, Arno']"
 BF,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",46579,93 %,48641,28601,"['Suhrkamp-Verlag <Frankfurt, Main>']"
 BF,searchNameBy_mv,texts,"Personen/Körperschaften mit Relation ""Von"" für erweiterte Suche",???,???,???,???,???
+BF,searchNamePrefix_mv,texts_prefix,Wortanfänge aus searchName_mv für Instant Search,???,???,???,???,???
 BF,searchNameTo_mv,texts,"Personen/Körperschaften mit Relation ""An"" für erweiterte Suche",???,???,???,???,???
 BF,searchVariant_mv,texts,"Verweisungsformen verknüpfter Personen, Körperschaften und Werke",28111,56 %,159895,55036,"['Suhrkamp-Theaterverlag <Frankfurt, Main>', 'Suhrkamp-Verlag <Berlin und Frankfurt, Main>']"
 BF,source,string,,50075,100 %,50075,1,BF
@@ -497,11 +504,15 @@ BI,searchBoost,float,Gewichtung Relevanzranking,32083,100 %,32083,1,1
 BI,searchCollectionCreator_display_mv,texts,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),16258,51 %,18250,611,"['Kunz-Hutterstrasser, Hermine (1873-1948)']"
 BI,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),16258,51 %,18250,611,['PE00324458']
 BI,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,26722,83 %,38444,295,['1999']
+BI,searchDisplayPrefix_mv,texts_prefix,Wortanfänge aus display für Instant Search,???,???,???,???,???
 BI,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,31772,99 %,90825,18770,"['PE00030955', 'PE00250583']"
+BI,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
+BI,searchEntityWork_id_mv,strings,IDs der Werke aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 BI,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,31771,99 %,89602,17647,"['Unbekannt', 'Pinthus, Kurt']"
 BI,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",27738,86 %,44904,11769,"['Hesse, Hermann']"
 BI,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",19853,62 %,22038,1346,"['Kunz-Hutterstrasser, Hermine']"
 BI,searchNameBy_mv,texts,"Personen/Körperschaften mit Relation ""Von"" für erweiterte Suche",26808,84 %,32941,6790,['Unbekannt']
+BI,searchNamePrefix_mv,texts_prefix,Wortanfänge aus searchName_mv für Instant Search,???,???,???,???,???
 BI,searchNameTo_mv,texts,"Personen/Körperschaften mit Relation ""An"" für erweiterte Suche",1152,4 %,1209,514,['Unbekannt']
 BI,searchVariant_mv,texts,"Verweisungsformen verknüpfter Personen, Körperschaften und Werke",29106,91 %,344492,37267,"['Potter, Paulus']"
 BI,source,string,,32083,100 %,32083,1,BI
@@ -684,11 +695,15 @@ HS,searchBoost,float,Gewichtung Relevanzranking,1161064,100 %,1161064,1,1
 HS,searchCollectionCreator_display_mv,texts,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),1152888,99 %,1393804,5870,"['Suhrkamp-Verlag <Frankfurt, Main> (1950-)']"
 HS,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),1152888,99 %,1393804,5870,['KS00001261']
 HS,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,921217,79 %,1704332,153625,['1960']
+HS,searchDisplayPrefix_mv,texts_prefix,Wortanfänge aus display für Instant Search,???,???,???,???,???
 HS,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,1161060,100 %,2755345,405848,['PE00000144']
+HS,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
+HS,searchEntityWork_id_mv,strings,IDs der Werke aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 HS,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,1161060,100 %,2701994,364185,"['Koselleck, Reinhart']"
 HS,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",108065,9 %,150434,33958,"['Brecht, Bertolt']"
 HS,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",???,???,???,???,???
 HS,searchNameBy_mv,texts,"Personen/Körperschaften mit Relation ""Von"" für erweiterte Suche",1142483,98 %,1633706,325060,"[""J.-G.-Cotta'sche Buchhandlung <Stuttgart>""]"
+HS,searchNamePrefix_mv,texts_prefix,Wortanfänge aus searchName_mv für Instant Search,???,???,???,???,???
 HS,searchNameTo_mv,texts,"Personen/Körperschaften mit Relation ""An"" für erweiterte Suche",945842,81 %,1345803,204671,"['Jünger, Ernst']"
 HS,searchVariant_mv,texts,"Verweisungsformen verknüpfter Personen, Körperschaften und Werke",1083306,93 %,10677587,297199,"['Suhrkamp-Theaterverlag <Frankfurt, Main>', 'Suhrkamp-Verlag <Berlin und Frankfurt, Main>']"
 HS,sortingKey,string,,1161058,100 %,1161058,249175,"SUHRKAMPVERLAG FRANKFURT, MAIN"
@@ -778,10 +793,10 @@ KS,relation_type_mv,strings,,42753,32 %,168088,48,"['Sitz, Ort']"
 KS,schemaVersion,string,,132343,100 %,132343,1,1.0.0
 KS,searchBoost,float,Gewichtung Relevanzranking,132343,100 %,132343,1,0.5
 KS,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,16833,13 %,30857,10717,['2012']
+KS,searchDisplayPrefix_mv,texts_prefix,Wortanfänge aus display für Instant Search,???,???,???,???,???
 KS,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,132342,100 %,132342,132342,KS00106077
+KS,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 KS,searchEntityScore,int,Anzahl der Verweise auf den Normdatensatz,132342,100 %,132342,592,2
-KS,searchSuggestPayload,string,ID und Anzeigetitel für Suggester (Trennzeichen: ␝),132342,100 %,132342,132342,"KS00065883␝Izdat. ""Mysl'"""
-KS,searchSuggestTerm_mv,strings,Suchbegriffe für Suggester,132342,100 %,357295,297049,"['Stadtarchiv', 'Stadtarchiv']"
 KS,seeAlso_display_mv,texts,aus KS display,90,0 %,121,91,['S. Fischer-Verlag']
 KS,seeAlso_id_mv,strings,,90,0 %,121,91,['KS00131373']
 KS,source,string,,132343,100 %,132343,1,KS
@@ -806,6 +821,7 @@ MM,license,string,,3106,2 %,3106,3,CC0
 MM,licenseNote,text,,1197,1 %,1197,115,LiN - Rechte uneingeschränkt erteilt
 MM,schemaVersion,string,,147164,100 %,147164,1,1.0.0
 MM,searchBoost,float,Gewichtung Relevanzranking,147164,100 %,147164,1,0.1
+MM,searchDisplayPrefix_mv,texts_prefix,Wortanfänge aus display für Instant Search,???,???,???,???,???
 MM,source,string,,147164,100 %,147164,1,MM
 MM,storageArea,string,,23593,16 %,23593,16,DBST03
 MM,thumbnail,string,Link zum Vorschaubild,120060,82 %,120060,120036,https://digital.dla-marbach.de/files/accesscopy/audio/public/tts-axd-00001-00100/tts-axd-00009-m01-s01-t01-v01-thumbnail.png
@@ -871,10 +887,10 @@ PE,relation_type_mv,strings,,189870,32 %,731409,53,['Charakt. Beruf']
 PE,schemaVersion,string,,587723,100 %,587723,1,1.0.0
 PE,searchBoost,float,Gewichtung Relevanzranking,587723,100 %,587723,1,0.5
 PE,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,193047,33 %,410026,129858,['1964']
+PE,searchDisplayPrefix_mv,texts_prefix,Wortanfänge aus display für Instant Search,???,???,???,???,???
 PE,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,222520,38 %,222520,222520,PE00417625
+PE,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 PE,searchEntityScore,int,Anzahl der Verweise auf diesen Normdatensatz,222520,38 %,222520,1178,2
-PE,searchSuggestPayload,string,ID und Anzeigetitel für Suggester (Trennzeichen: ␝),222520,38 %,222520,222520,"PE00612675␝Baron, Konstanze"
-PE,searchSuggestTerm_mv,strings,Suchbegriffe für Suggester,222520,38 %,538415,525516,"['Müller, Wilhelm']"
 PE,seeAlso_display_mv,texts,aus PE display,164,0 %,164,164,"Rüthel, Else (1899-1938)"
 PE,seeAlso_id_mv,strings,,164,0 %,164,164,PE00103880
 PE,source,string,,587723,100 %,587723,1,PE
@@ -908,7 +924,10 @@ SE,person_display_mv,texts,aus PE display,175991,75 %,184958,46833,"['Döblin, A
 SE,person_id_mv,strings,,175991,75 %,184958,46847,['PE00006675']
 SE,schemaVersion,string,,234277,100 %,234277,1,1.0.0
 SE,searchBoost,float,Gewichtung Relevanzranking,234277,100 %,234277,1,0.3
+SE,searchDisplayPrefix_mv,texts_prefix,Wortanfänge aus display für Instant Search,???,???,???,???,???
 SE,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,195234,83 %,253642,99605,['PE00001233']
+SE,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
+SE,searchEntityWork_id_mv,strings,IDs der Werke aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 SE,sequence_mv,strings,,234264,100 %,604052,8,"['Person', 'Autorenschema']"
 SE,source,string,,234277,100 %,234277,1,SE
 SE,subject_display_mv,texts,aus TH display,88218,38 %,149009,23699,['Autogramm']
@@ -932,6 +951,7 @@ SY,parent_display_mv,texts,aus SY display,7573,100 %,7573,1552,S8.6. Deutsche Li
 SY,parent_id_mv,strings,,7573,100 %,7573,1552,SY00004531
 SY,schemaVersion,string,,7587,100 %,7587,1,1.0.0
 SY,searchBoost,float,Gewichtung Relevanzranking,7587,100 %,7587,1,0.2
+SY,searchDisplayPrefix_mv,texts_prefix,Wortanfänge aus display für Instant Search,???,???,???,???,???
 SY,seeAlso_display_mv,texts,aus SY display,76,1 %,82,74,['S8.6.6. Geistliche Literatur']
 SY,seeAlso_id_mv,strings,,76,1 %,82,76,['SY00005895']
 SY,source,string,,7587,100 %,7587,1,SY
@@ -972,6 +992,7 @@ TH,relation_type_mv,strings,,33064,45 %,516840,70,['Relation']
 TH,schemaVersion,string,,73457,100 %,73457,1,1.0.0
 TH,searchBoost,float,Gewichtung Relevanzranking,73457,100 %,73457,1,0.4
 TH,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,2744,4 %,4120,1183,['1945']
+TH,searchDisplayPrefix_mv,texts_prefix,Wortanfänge aus display für Instant Search,???,???,???,???,???
 TH,seeAlso_display_mv,texts,aus TH display,57,0 %,82,57,['Nummer']
 TH,seeAlso_id_mv,strings,,57,0 %,82,57,['TH00039104']
 TH,source,string,,73457,100 %,73457,1,TH

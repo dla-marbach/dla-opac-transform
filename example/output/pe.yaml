@@ -124,7 +124,7 @@ relation_type_mv:
   - Relation
   - Relation
   - Relation
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
 searchDate_mv:
   - 22.05.1982
@@ -135,6 +135,7 @@ searchDate_mv:
   - "1982-05-23"
   - 01.01.2001
   - "2001-01-01"
+searchDisplayPrefix_mv: Person 1 (1982-2001)
 seeAlso_display_mv:
   - Person 3 (1982-2001)
   - Person 4
@@ -168,17 +169,17 @@ filterDateRange_mv:
   - '[1982-05 TO 2001-01]'
 filterSource: Personen
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
 searchDate_mv:
   - "05.1982"
   - 1982-05
   - "01.2001"
   - 2001-01
+searchDisplayPrefix_mv: Person 2 (1982-2001)
+searchEntityName_id_mv: PE00000002
 searchEntityScore: 19
 searchEntity_id_mv: PE00000002
-searchSuggestPayload: PE00000002␝Person 2 (1982-2001)
-searchSuggestTerm_mv: Person 2 (1982-2001)
 source: PE
 statusEditing: individualisiert
 title: Person 2
@@ -195,15 +196,15 @@ filterDateRange_mv:
   - '[1982 TO 2001]'
 filterSource: Personen
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
 searchDate_mv:
   - "1982"
   - "2001"
+searchDisplayPrefix_mv: Person 3 (1982-2001)
+searchEntityName_id_mv: PE00000003
 searchEntityScore: 11
 searchEntity_id_mv: PE00000003
-searchSuggestPayload: PE00000003␝Person 3 (1982-2001)
-searchSuggestTerm_mv: Person 3 (1982-2001)
 source: PE
 statusEditing: individualisiert
 title: Person 3
@@ -216,12 +217,12 @@ country_mv:
   - Deutschland
 filterSource: Personen
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Person 4
+searchEntityName_id_mv: PE00000004
 searchEntityScore: 8
 searchEntity_id_mv: PE00000004
-searchSuggestPayload: PE00000004␝Person 4
-searchSuggestTerm_mv: Person 4
 source: PE
 statusEditing: individualisiert
 title: Person 4
@@ -231,12 +232,12 @@ id: PE00000005
 display: Person 5
 filterSource: Personen
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Person 5
+searchEntityName_id_mv: PE00000005
 searchEntityScore: 5
 searchEntity_id_mv: PE00000005
-searchSuggestPayload: PE00000005␝Person 5
-searchSuggestTerm_mv: Person 5
 source: PE
 statusEditing: individualisiert
 title: Person 5
@@ -246,12 +247,12 @@ id: PE00000006
 display: Person 6
 filterSource: Personen
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Person 6
+searchEntityName_id_mv: PE00000006
 searchEntityScore: 6
 searchEntity_id_mv: PE00000006
-searchSuggestPayload: PE00000006␝Person 6
-searchSuggestTerm_mv: Person 6
 source: PE
 statusEditing: individualisiert
 title: Person 6
@@ -261,12 +262,12 @@ id: PE00000007
 display: Person 7
 filterSource: Personen
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Person 7
+searchEntityName_id_mv: PE00000007
 searchEntityScore: 3
 searchEntity_id_mv: PE00000007
-searchSuggestPayload: PE00000007␝Person 7
-searchSuggestTerm_mv: Person 7
 source: PE
 statusEditing: individualisiert
 title: Person 7
@@ -276,12 +277,12 @@ id: PE00000008
 display: Person 8
 filterSource: Personen
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Person 8
+searchEntityName_id_mv: PE00000008
 searchEntityScore: 2
 searchEntity_id_mv: PE00000008
-searchSuggestPayload: PE00000008␝Person 8
-searchSuggestTerm_mv: Person 8
 source: PE
 statusEditing: individualisiert
 title: Person 8
@@ -299,13 +300,13 @@ filterDateRange_mv:
   - '[-0500 TO -0446]'
 filterSource: Personen
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
 searchDate_mv: []
+searchDisplayPrefix_mv: Pindar v. Chr. (-0518--0446)
+searchEntityName_id_mv: PE00000009
 searchEntityScore: 1
 searchEntity_id_mv: PE00000009
-searchSuggestPayload: PE00000009␝Pindar v. Chr. (-0518--0446)
-searchSuggestTerm_mv: Pindar v. Chr. (-0518--0446)
 source: PE
 statusEditing: individualisiert
 title: Pindar v. Chr.
@@ -321,8 +322,9 @@ relation_text_mv:
   - Berlin [u.a.]
 relation_type_mv:
   - Sterbeort
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: 'Facette Ort: Berlin␝Sterbeort'
 source: PE
 title: 'Facette Ort: Berlin␝Sterbeort'
 ---
@@ -337,8 +339,9 @@ linkDeutscheBiographie_mv:
   - pnd100838995.html#adbcontent
 linkWikidata: Q19370742
 linkWikipedia: Traugott_M%C3%A4rcker
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Wikidata Q19370742
 source: PE
 title: Wikidata Q19370742
 ---
@@ -358,8 +361,9 @@ linkDeutscheBiographie_mv:
 linkFilmportal_mv: 76dc042c1c20404eb780b3ba8a3b1ba7
 linkWikidata: Q22670
 linkWikipedia: Friedrich_Schiller
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Schiller, Friedrich von
 source: PE
 title: Schiller, Friedrich von
 ---
@@ -377,8 +381,9 @@ linkFilmportal_mv: 1387aec205b0467592df48ccca26073d
 linkWikidata: Q55767
 linkWikidataWebsite_mv: https://www.astridlindgren.com
 linkWikipedia: Astrid_Lindgren
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Lindgren, Astrid
 source: PE
 title: Lindgren, Astrid
 ---
@@ -423,11 +428,12 @@ relation_type_mv:
   - Beziehung familiär
   - Beziehung familiär
   - Geburtsort
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
 searchDate_mv:
   - "1864"
   - "1947"
+searchDisplayPrefix_mv: Huch, Ricarda (1864-1947)
 source: PE
 title: Huch, Ricarda
 ---
@@ -449,8 +455,9 @@ relation_text_mv:
 relation_type_mv:
   - Beziehung familiär
   - Beziehung familiär
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Huch, Ilona
 source: PE
 title: Huch, Ilona
 ---
@@ -476,11 +483,12 @@ relation_text_mv:
   - Huch, Ricarda (1864-1947)
 relation_type_mv:
   - Beziehung familiär
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
 searchDate_mv:
   - "1850"
   - "1914"
+searchDisplayPrefix_mv: Huch, Richard (1850-1914)
 source: PE
 title: Huch, Richard
 ---
@@ -488,12 +496,12 @@ id: PE91000001
 display: Person Systematik Alpha
 filterSource: Personen
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Person Systematik Alpha
+searchEntityName_id_mv: PE91000001
 searchEntityScore: 4
 searchEntity_id_mv: PE91000001
-searchSuggestPayload: PE91000001␝Person Systematik Alpha
-searchSuggestTerm_mv: Person Systematik Alpha
 source: PE
 statusEditing: individualisiert
 title: Person Systematik Alpha
@@ -502,12 +510,12 @@ id: PE91000002
 display: Person Systematik Beta
 filterSource: Personen
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Person Systematik Beta
+searchEntityName_id_mv: PE91000002
 searchEntityScore: 4
 searchEntity_id_mv: PE91000002
-searchSuggestPayload: PE91000002␝Person Systematik Beta
-searchSuggestTerm_mv: Person Systematik Beta
 source: PE
 statusEditing: individualisiert
 title: Person Systematik Beta
@@ -516,12 +524,12 @@ id: PE92000001
 display: Person Tektonik Alpha
 filterSource: Personen
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Person Tektonik Alpha
+searchEntityName_id_mv: PE92000001
 searchEntityScore: 5
 searchEntity_id_mv: PE92000001
-searchSuggestPayload: PE92000001␝Person Tektonik Alpha
-searchSuggestTerm_mv: Person Tektonik Alpha
 source: PE
 statusEditing: individualisiert
 title: Person Tektonik Alpha
@@ -530,12 +538,12 @@ id: PE92000002
 display: Person Tektonik Beta
 filterSource: Personen
 filterType_mv: Normdaten
-schemaVersion: 1.0.0
+schemaVersion: 1.1.0
 searchBoost: 0.5
+searchDisplayPrefix_mv: Person Tektonik Beta
+searchEntityName_id_mv: PE92000002
 searchEntityScore: 4
 searchEntity_id_mv: PE92000002
-searchSuggestPayload: PE92000002␝Person Tektonik Beta
-searchSuggestTerm_mv: Person Tektonik Beta
 source: PE
 statusEditing: individualisiert
 title: Person Tektonik Beta
