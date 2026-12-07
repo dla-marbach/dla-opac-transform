@@ -8,7 +8,7 @@ siehe [Dokumentation Internformat](docs/README.md)
 
 ## Voraussetzungen
 
-* GNU/Linux mit Bash 4+
+* GNU/Linux mit Bash 4+ (für `scripts/index.sh` Bash 4.3+)
 * [go-task](https://taskfile.dev)
 * [curl](https://curl.se)
 * [jq](https://stedolan.github.io/jq)

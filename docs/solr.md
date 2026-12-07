@@ -229,7 +229,9 @@ dann unverändert. Die Schritte:
    die Abfrage auf alle Dokumente und verwirft die Segmente direkt.
 4. **Daten laden**: Datensätze mit ungültigen Werten (z.B. Datumsbereich `2011 TO 2010`) überspringt Solr
    (`TolerantUpdateProcessorFactory`, bis zu 100 Fehler pro Datei) und meldet sie unter `errors`. Mehr Fehler in einer
-   Datei führen zum Abbruch.
+   Datei führen zum Abbruch. Es laufen `PARALLEL` Dateien gleichzeitig (Standard 4, die größten zuerst); Solr
+   verarbeitet jede in einem eigenen Thread. Ein Upload, der 10 Minuten lang nichts überträgt, bricht ab. Bei einem
+   Fehler oder Abbruch des Skripts (auch per `kill` oder Strg+C) beendet es die übrigen Uploads.
 5. **Commit und Optimize**: `optimize=true&maxSegments=1` fasst den Index zu einem Segment zusammen. Ohne
    `maxSegments` lässt Solr Segmente über 5 GB (`maxMergedSegmentMB`) unverändert und das Optimize bleibt bei einem
    Index dieser Größe wirkungslos. Für einen Index, der komplett neu

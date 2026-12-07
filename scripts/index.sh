@@ -8,19 +8,59 @@
 #
 # Aufruf:
 #   SOLR=http://<solr-host>:8983/solr OUTPUT=<Verzeichnis mit *.jsonl> scripts/index.sh
-# Optional: MAX_ABWEICHUNGEN (Standard 100), siehe Schritt 7.
+# Optional: PARALLEL (Standard 4), siehe Schritt 4; MAX_ABWEICHUNGEN (Standard 100), siehe Schritt 7.
 set -euo pipefail
+if (( BASH_VERSINFO[0] * 100 + BASH_VERSINFO[1] < 403 )); then
+  echo "Bash 4.3 oder neuer erforderlich (wait -n in Schritt 4)" >&2
+  exit 1
+fi
 SOLR="${SOLR:?SOLR setzen, z.B. http://<solr-host>:8983/solr}"
 OUTPUT="${OUTPUT:?OUTPUT setzen: Verzeichnis mit den JSONL-Dateien}"
+PARALLEL="${PARALLEL:-4}"
 MAX_ABWEICHUNGEN="${MAX_ABWEICHUNGEN:-100}"
 CONFIG="$(cd "$(dirname "$0")/.." && pwd)/config/solr/configset"
 
+# Bei Abbruch (Fehler, Strg+C, kill) laufende Uploads aus Schritt 4 beenden, dann temporäre Dateien entfernen
+tmp=$(mktemp -d)
+aufraeumen() {
+  kill $(jobs -p) 2> /dev/null || true
+  wait 2> /dev/null || true
+  rm -rf "$tmp"
+}
+trap aufraeumen EXIT
+trap 'exit 129' HUP
+trap 'exit 130' INT
+trap 'exit 143' TERM
+
 # Anfrage an Solr; Antwort nach stderr, Abbruch bei HTTP-Status ungleich 200
 solr() {
-  local out code; out=$(mktemp)
-  code=$(curl --silent --show-error -o "$out" -w '%{http_code}' "$@") || { rm -f "$out"; return 1; }
-  cat "$out" >&2; rm -f "$out"; echo >&2
+  local code
+  code=$(curl --silent --show-error -o "$tmp/antwort" -w '%{http_code}' "$@")
+  cat "$tmp/antwort" >&2; echo >&2
   [ "$code" -eq 200 ]
+}
+
+# Nächsten fertigen Upload abwarten. curl schreibt den HTTP-Status (bei Verbindungsfehlern 000) erst am Ende in
+# <Datei>.status, daran sind fertige Uploads zu erkennen: Antwort ausgeben, Abbruch bei Status ungleich 200.
+# Wurde curl selbst beendet (kein HTTP-Status), meldet das wait.
+upload_fertig() {
+  local status=0 s f code
+  wait -n || status=$?
+  laufend=$((laufend - 1))
+  for s in "$tmp"/*.status; do
+    [ -s "$s" ] || continue
+    f=$(basename "$s" .status); code=$(cat "$s"); rm "$s"
+    echo "   $f" >&2
+    cat "$tmp/$f.antwort" >&2 2> /dev/null || true; echo >&2
+    if [ "$code" != 200 ]; then
+      echo "   Abbruch: $f nicht geladen (HTTP-Status $code)" >&2
+      exit 1
+    fi
+  done
+  if [ "$status" -ne 0 ]; then
+    echo "   Abbruch: Upload fehlgeschlagen (curl-Status $status)" >&2
+    exit 1
+  fi
 }
 
 echo "1. Core indexing neu laden (aktuelle Konfiguration des Servers)" >&2
@@ -39,10 +79,23 @@ done
 echo "3. Core indexing leeren" >&2
 solr "$SOLR/indexing/update?commit=true" -H 'Content-Type: application/json' --data-binary '{"delete":{"query":"*:*"}}'
 
-echo "4. Daten laden" >&2
-for f in "$OUTPUT"/*.jsonl; do
-  echo "   $f" >&2
-  solr "$SOLR/indexing/update/json/docs" -X POST -H 'Content-Type: application/json' --upload-file "$f"
+echo "4. Daten laden ($PARALLEL Dateien gleichzeitig)" >&2
+# Solr verarbeitet jede Anfrage in einem eigenen Thread. Die größten Dateien zuerst, damit sie nicht am Ende allein
+# laufen. Ein Upload, der 10 Minuten lang nichts überträgt (Solr hängt), bricht ab.
+mapfile -t dateien < <(ls -S "$OUTPUT"/*.jsonl)
+laufend=0
+for f in "${dateien[@]}"; do
+  if [ "$laufend" -ge "$PARALLEL" ]; then
+    upload_fertig
+  fi
+  curl --silent --show-error --connect-timeout 60 --speed-limit 1 --speed-time 600 \
+    -o "$tmp/$(basename "$f").antwort" -w '%{http_code}' \
+    -X POST -H 'Content-Type: application/json' --upload-file "$f" "$SOLR/indexing/update/json/docs" \
+    > "$tmp/$(basename "$f").status" &
+  laufend=$((laufend + 1))
+done
+while [ "$laufend" -gt 0 ]; do
+  upload_fertig
 done
 
 echo "5. Commit und Optimize" >&2
@@ -54,7 +107,7 @@ solr "$SOLR/indexing/suggest?suggest=true&suggest.build=true&suggest.dictionary=
 
 echo "7. Vollständigkeit prüfen (vor dem Live-Schalten)" >&2
 # Beide ID-Listen in Dateien, damit Fehler beim Lesen oder bei der Übertragung zum Abbruch führen (set -e, pipefail)
-ids_jsonl=$(mktemp); ids_solr=$(mktemp); ids_diff=$(mktemp); trap 'rm -f "$ids_jsonl" "$ids_solr" "$ids_diff"' EXIT
+ids_jsonl="$tmp/ids_jsonl"; ids_solr="$tmp/ids_solr"; ids_diff="$tmp/ids_diff"
 perl -lne 'print $1 if /"id":\s*"([^"]+)"/' "$OUTPUT"/*.jsonl | LC_ALL=C sort > "$ids_jsonl"
 curl --silent --show-error --fail "$SOLR/indexing/query?q=*:*&fl=id&rows=100000000&wt=csv&csv.header=false" | LC_ALL=C sort > "$ids_solr"
 # diff: Status 0 = gleich, 1 = Unterschiede (tolerierbar bis MAX_ABWEICHUNGEN), größer 1 = Fehler
