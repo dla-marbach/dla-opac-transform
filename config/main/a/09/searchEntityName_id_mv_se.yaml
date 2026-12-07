@@ -1,0 +1,29 @@
+# Facette "Relevante Namen & Werke" im Katalog: IDs der Personen und Körperschaften (PE, KS) aus searchEntity_id_mv
+# (Teilmenge von searchEntity_id_mv, damit Solr nicht für jede Art alle IDs lesen muss)
+- op: core/column-addition
+  engineConfig:
+    facets: []
+    mode: row-based
+  baseColumnName: searchEntity_id_mv
+  expression: |
+    grel:
+    forNonBlank(
+      value,
+      x,
+      forNonBlank(
+        filter(
+          x.split('␟'),
+          v,
+          or(
+            v.startsWith('PE'),
+            v.startsWith('KS')
+          )
+        ).join('␟'),
+        y,
+        y,
+        null
+      ),
+      null
+    )
+  newColumnName: searchEntityName_id_mv
+  columnInsertIndex: 2

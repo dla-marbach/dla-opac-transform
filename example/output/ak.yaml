@@ -929,6 +929,25 @@ searchDisplayPrefix_mv:
   - 'Bibliotheksdokument 1 - Ausgabebezeichnung Vorlageform : [Veröffentlichungsart 1]'
   - 'Verlagsort 1 : Verlag Vorlageform 1, Jahr/Datum 1 - Umfang'
   - Bibliographie 1, Bibliographie 2
+searchEntityName_id_mv:
+  - KS00000003
+  - KS00000004
+  - KS99999999
+  - KS00000001
+  - KS00000002
+  - KS00000021
+  - KS00000022
+  - PE00000001
+  - PE00000002
+  - PE99999999
+  - PE00000003
+  - PE00000004
+  - KS00000011
+  - KS00000012
+searchEntityWork_id_mv:
+  - AK00000023
+  - AK00000021
+  - AK00000022
 searchEntity_id_mv:
   - KS00000003
   - KS00000004
@@ -1210,7 +1229,12 @@ searchDate_mv:
   - "2000"
 searchDisplayPrefix_mv:
   - 'Person 1 (1982-2001). Werk 1 (genre : 2000)'
+searchEntityName_id_mv:
+  - PE00000001
+  - KS00000001
 searchEntityScore: 4
+searchEntityWork_id_mv:
+  - AK00000021
 searchEntity_id_mv:
   - PE00000001
   - KS00000001
@@ -1257,7 +1281,11 @@ schemaVersion: 1.0.0
 searchBoost: 0.6
 searchDisplayPrefix_mv:
   - Person 2 (1982-2001). Werk 2 (genre)
+searchEntityName_id_mv:
+  - PE00000002
 searchEntityScore: 4
+searchEntityWork_id_mv:
+  - AK00000022
 searchEntity_id_mv:
   - PE00000002
   - AK00000022
@@ -1298,7 +1326,11 @@ searchDate_mv:
   - 2000-01
 searchDisplayPrefix_mv:
   - Person 3 (1982-2001). Werk 3 (2000-01)
+searchEntityName_id_mv:
+  - PE00000003
 searchEntityScore: 2
+searchEntityWork_id_mv:
+  - AK00000023
 searchEntity_id_mv:
   - PE00000003
   - AK00000023
@@ -1897,6 +1929,11 @@ schemaVersion: 1.0.0
 searchBoost: 1
 searchDisplayPrefix_mv:
   - Facette Personen und Körperschaften
+searchEntityName_id_mv:
+  - KS00000001
+  - KS00000007
+  - PE00000007
+  - PE00000001
 searchEntity_id_mv:
   - KS00000001
   - KS00000007
@@ -2027,6 +2064,11 @@ schemaVersion: 1.0.0
 searchBoost: 1
 searchDisplayPrefix_mv:
   - Facette Personen und Körperschaften
+searchEntityName_id_mv:
+  - KS00000001
+  - KS00000002
+  - PE00000001
+  - PE00000002
 searchEntity_id_mv:
   - KS00000001
   - KS00000002
@@ -2890,6 +2932,8 @@ searchBoost: 0.6
 searchDisplayPrefix_mv:
   - ohne Titel
 searchEntityScore: 1
+searchEntityWork_id_mv:
+  - AK00000093
 searchEntity_id_mv:
   - AK00000093
 source: AK
@@ -3276,6 +3320,15 @@ schemaVersion: 1.0.0
 searchBoost: 1
 searchDisplayPrefix_mv:
   - Teil eines mehrbändigen Werks
+searchEntityName_id_mv:
+  - KS00000001
+  - KS00000002
+  - KS99999999
+  - KS00000021
+  - KS00000022
+  - PE00000001
+  - PE00000002
+  - PE99999999
 searchEntity_id_mv:
   - KS00000001
   - KS00000002
@@ -3732,6 +3785,9 @@ schemaVersion: 1.0.0
 searchBoost: 1
 searchDisplayPrefix_mv:
   - Zwei verknüpfte Personen mit Indexloch in der Mitte
+searchEntityName_id_mv:
+  - PE00000001
+  - PE00000002
 searchEntity_id_mv:
   - PE00000001
   - PE00000002
@@ -3809,6 +3865,8 @@ schemaVersion: 1.0.0
 searchBoost: 1
 searchDisplayPrefix_mv:
   - Eine verknüpfte Person mit Indexloch am Anfang
+searchEntityName_id_mv:
+  - PE00000001
 searchEntity_id_mv:
   - PE00000001
 searchNameBy_mv:
@@ -3906,6 +3964,10 @@ schemaVersion: 1.0.0
 searchBoost: 1
 searchDisplayPrefix_mv:
   - Drei verknüpfte Personen mit nur einer Funktion
+searchEntityName_id_mv:
+  - PE00000001
+  - PE00000002
+  - PE00000003
 searchEntity_id_mv:
   - PE00000001
   - PE00000002
@@ -4000,6 +4062,9 @@ schemaVersion: 1.0.0
 searchBoost: 1
 searchDisplayPrefix_mv:
   - Zwei verknüpfte Personen mit vier Funktionen (Funktion 3 und 4 sowie Indexloch überschüssig)
+searchEntityName_id_mv:
+  - PE00000001
+  - PE00000002
 searchEntity_id_mv:
   - PE00000001
   - PE00000002
@@ -4903,6 +4968,11 @@ schemaVersion: 1.0.0
 searchBoost: 1
 searchDisplayPrefix_mv:
   - 'Fehlende Angabe in SUCHEF/GFUPER: Zwei Personen (1: beteiligt, 2: -) und zwei Körperschaften (1: urheber, 2: beteiligt)'
+searchEntityName_id_mv:
+  - KS00000001
+  - KS00000002
+  - PE00000001
+  - PE00000002
 searchEntity_id_mv:
   - KS00000001
   - KS00000002
@@ -5034,6 +5104,11 @@ schemaVersion: 1.0.0
 searchBoost: 1
 searchDisplayPrefix_mv:
   - 'Zusätzliche Angabe in SUCHEF/GFUPER: Zwei Personen (1: beteiligt, 2: urheber) und zwei Körperschaften (1: urheber, 2: beteiligt)'
+searchEntityName_id_mv:
+  - KS00000001
+  - KS00000002
+  - PE00000001
+  - PE00000002
 searchEntity_id_mv:
   - KS00000001
   - KS00000002

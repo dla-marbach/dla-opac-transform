@@ -188,7 +188,9 @@ AK,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation �
 AK,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,1710369,94 %,1917177,39548,['1988']
 AK,searchDisplayPrefix_mv,texts_prefix,"Wortanfänge aus display, displayAddition1 und displayAddition2 für Instant Search",???,???,???,???,???
 AK,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,1577059,87 %,3611664,460002,['PE00003977']
+AK,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 AK,searchEntityScore,int,Anzahl der Verweise auf den Normdatensatz,74294,4 %,74294,256,3
+AK,searchEntityWork_id_mv,strings,IDs der Werke aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 AK,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,1538494,85 %,2744779,332146,"['Kracauer, Siegfried']"
 AK,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",467448,26 %,554269,49460,"['Goethe, Johann Wolfgang von']"
 AK,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",120036,7 %,209602,14327,"['Wolfskehl, Karl', 'Schocken, Salman', 'Schockenbibliothek']"
@@ -374,6 +376,7 @@ BF,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation �
 BF,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,22350,45 %,27229,384,['1976']
 BF,searchDisplayPrefix_mv,texts_prefix,"Wortanfänge aus display, displayAddition1 und displayAddition2 für Instant Search",???,???,???,???,???
 BF,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,46579,93 %,50517,29564,['PE00017920']
+BF,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 BF,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,46579,93 %,50508,29337,"['Grimm, Hans']"
 BF,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",1834,4 %,2016,1736,"['Schmidt, Arno']"
 BF,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",46579,93 %,48641,28601,"['Suhrkamp-Verlag <Frankfurt, Main>']"
@@ -503,6 +506,8 @@ BI,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation �
 BI,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,26722,83 %,38444,295,['1999']
 BI,searchDisplayPrefix_mv,texts_prefix,"Wortanfänge aus display, displayAddition1 und displayAddition2 für Instant Search",???,???,???,???,???
 BI,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,31772,99 %,90825,18770,"['PE00030955', 'PE00250583']"
+BI,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
+BI,searchEntityWork_id_mv,strings,IDs der Werke aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 BI,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,31771,99 %,89602,17647,"['Unbekannt', 'Pinthus, Kurt']"
 BI,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",27738,86 %,44904,11769,"['Hesse, Hermann']"
 BI,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",19853,62 %,22038,1346,"['Kunz-Hutterstrasser, Hermine']"
@@ -692,6 +697,8 @@ HS,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation �
 HS,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,921217,79 %,1704332,153625,['1960']
 HS,searchDisplayPrefix_mv,texts_prefix,"Wortanfänge aus display, displayAddition1 und displayAddition2 für Instant Search",???,???,???,???,???
 HS,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,1161060,100 %,2755345,405848,['PE00000144']
+HS,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
+HS,searchEntityWork_id_mv,strings,IDs der Werke aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 HS,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,1161060,100 %,2701994,364185,"['Koselleck, Reinhart']"
 HS,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",108065,9 %,150434,33958,"['Brecht, Bertolt']"
 HS,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",???,???,???,???,???
@@ -788,6 +795,7 @@ KS,searchBoost,float,Gewichtung Relevanzranking,132343,100 %,132343,1,0.5
 KS,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,16833,13 %,30857,10717,['2012']
 KS,searchDisplayPrefix_mv,texts_prefix,"Wortanfänge aus display, displayAddition1 und displayAddition2 für Instant Search",???,???,???,???,???
 KS,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,132342,100 %,132342,132342,KS00106077
+KS,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 KS,searchEntityScore,int,Anzahl der Verweise auf den Normdatensatz,132342,100 %,132342,592,2
 KS,seeAlso_display_mv,texts,aus KS display,90,0 %,121,91,['S. Fischer-Verlag']
 KS,seeAlso_id_mv,strings,,90,0 %,121,91,['KS00131373']
@@ -881,6 +889,7 @@ PE,searchBoost,float,Gewichtung Relevanzranking,587723,100 %,587723,1,0.5
 PE,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,193047,33 %,410026,129858,['1964']
 PE,searchDisplayPrefix_mv,texts_prefix,"Wortanfänge aus display, displayAddition1 und displayAddition2 für Instant Search",???,???,???,???,???
 PE,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,222520,38 %,222520,222520,PE00417625
+PE,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 PE,searchEntityScore,int,Anzahl der Verweise auf diesen Normdatensatz,222520,38 %,222520,1178,2
 PE,seeAlso_display_mv,texts,aus PE display,164,0 %,164,164,"Rüthel, Else (1899-1938)"
 PE,seeAlso_id_mv,strings,,164,0 %,164,164,PE00103880
@@ -917,6 +926,8 @@ SE,schemaVersion,string,,234277,100 %,234277,1,1.0.0
 SE,searchBoost,float,Gewichtung Relevanzranking,234277,100 %,234277,1,0.3
 SE,searchDisplayPrefix_mv,texts_prefix,"Wortanfänge aus display, displayAddition1 und displayAddition2 für Instant Search",???,???,???,???,???
 SE,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,195234,83 %,253642,99605,['PE00001233']
+SE,searchEntityName_id_mv,strings,IDs der Personen/Körperschaften aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
+SE,searchEntityWork_id_mv,strings,IDs der Werke aus searchEntity_id_mv für Relevante Namen & Werke,???,???,???,???,???
 SE,sequence_mv,strings,,234264,100 %,604052,8,"['Person', 'Autorenschema']"
 SE,source,string,,234277,100 %,234277,1,SE
 SE,subject_display_mv,texts,aus TH display,88218,38 %,149009,23699,['Autogramm']

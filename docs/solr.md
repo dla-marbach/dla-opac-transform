@@ -251,6 +251,11 @@ Gegenüber der Konfiguration für Solr 9:
   `text_normalized`) und die Felder `searchNamePrefix_mv` (Kopie von `searchName_mv`) und `searchDisplayPrefix_mv`
   (aus `display`, `displayAddition1`, `displayAddition2`). So findet „Hyperio“ bereits „Hyperion“, ohne
   Platzhalter-Abfragen. Beide Felder befüllt die Transformation (`config/main/a/09`), nicht `copyField`.
+* **Relevante Namen & Werke**: Felder `searchEntityName_id_mv` (PE, KS) und `searchEntityWork_id_mv` (AK), Teilmengen
+  von `searchEntity_id_mv` aus der Transformation (`config/main/a/09`), nur docValues. Der Katalog zählt sie als
+  Facetten ohne `facet.prefix`: Jede Präfix-Facette auf `searchEntity_id_mv` las alle IDs der Treffermenge, mit eigenen
+  Feldern nur die IDs der jeweiligen Art (in einer Simulation 15–27 % weniger Rechenzeit für die Facetten ab 55.000
+  Treffern). Nicht im Suchfeld `default` (Kopien), `searchEntity_id_mv` bleibt unverändert.
 * **Request-Handler `/instant`**: Relevanzranking (`qf`, `boost`) fest auf dem Server, Suchtext ohne Feldsyntax
   (`uf=-*`), leere Suche liefert alle Datensätze (`q.alt=*:*`). TYPO3 übergibt nur Suchtext, Filter, Facetten,
   Sortierung und Paging. `/select` bleibt unverändert für den bisherigen Katalog. ID und Signaturfelder

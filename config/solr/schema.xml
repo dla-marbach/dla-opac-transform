@@ -2,8 +2,8 @@
 <schema name="default-config" version="1.7">
   <field name="_version_" type="long" indexed="false" stored="false"/>
   <!-- Das Suchfeld "default" befüllt der Update-Prozessor CloneFieldUpdateProcessorFactory in der solrconfig.xml
-       (alle Felder außer export* und den Wortanfang-Feldern search*Prefix_mv), nicht copyField source="*": copyField
-       kann keine Felder ausschließen. -->
+       (alle Felder außer export*, den Wortanfang-Feldern search*Prefix_mv und searchEntityName_id_mv,
+       searchEntityWork_id_mv), nicht copyField source="*": copyField kann keine Felder ausschließen. -->
   <uniqueKey>id</uniqueKey>
   <!-- Mehrfache Funde in einem Feld werden mit k1=0.1 nur geringfügig positiv gewichtet -->
   <similarity class="solr.BM25SimilarityFactory">
@@ -458,6 +458,9 @@
   <field name="searchCollectionCreator_id_mv" type="strings"/>
   <field name="searchDate_mv" type="strings"/>
   <field name="searchEntity_id_mv" type="strings"/>
+  <!-- Teilmengen von searchEntity_id_mv nur für die Facetten "Relevante Namen & Werke" im Katalog (docValues) -->
+  <field name="searchEntityName_id_mv" type="strings" indexed="false" stored="false" useDocValuesAsStored="false"/>
+  <field name="searchEntityWork_id_mv" type="strings" indexed="false" stored="false" useDocValuesAsStored="false"/>
   <field name="searchEntityScore" type="int"/>
   <field name="searchName_mv" type="texts"/>
   <field name="searchNameAbout_mv" type="texts"/>

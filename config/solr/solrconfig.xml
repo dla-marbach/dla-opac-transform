@@ -122,7 +122,8 @@
             <str>filterBibliography_mv</str>
             <str>filterAuthorityRole_mv</str>
             <str>filterAuthorityRelation_mv</str>
-            <str>searchEntity_id_mv</str>
+            <str>searchEntityName_id_mv</str>
+            <str>searchEntityWork_id_mv</str>
           </arr>
 
           <!-- Facetten-Queries (NeuImKatalog) -->
@@ -192,9 +193,12 @@
           <str name="f.filterAuthorityRelation_mv.facet.limit">50</str>
           <str name="f.filterAuthorityRelation_mv.facet.mincount">1</str>
           <str name="f.filterAuthorityRelation_mv.facet.sort">count</str>
-          <str name="f.searchEntity_id_mv.facet.limit">2</str>
-          <str name="f.searchEntity_id_mv.facet.mincount">1</str>
-          <str name="f.searchEntity_id_mv.facet.sort">count</str>
+          <str name="f.searchEntityName_id_mv.facet.limit">2</str>
+          <str name="f.searchEntityName_id_mv.facet.mincount">1</str>
+          <str name="f.searchEntityName_id_mv.facet.sort">count</str>
+          <str name="f.searchEntityWork_id_mv.facet.limit">2</str>
+          <str name="f.searchEntityWork_id_mv.facet.mincount">1</str>
+          <str name="f.searchEntityWork_id_mv.facet.sort">count</str>
         </lst>
       </arr>
     </listener>
@@ -251,7 +255,8 @@
             <str>filterBibliography_mv</str>
             <str>filterAuthorityRole_mv</str>
             <str>filterAuthorityRelation_mv</str>
-            <str>searchEntity_id_mv</str>
+            <str>searchEntityName_id_mv</str>
+            <str>searchEntityWork_id_mv</str>
           </arr>
 
           <!-- Facetten-Queries (NeuImKatalog) -->
@@ -321,9 +326,12 @@
           <str name="f.filterAuthorityRelation_mv.facet.limit">50</str>
           <str name="f.filterAuthorityRelation_mv.facet.mincount">1</str>
           <str name="f.filterAuthorityRelation_mv.facet.sort">count</str>
-          <str name="f.searchEntity_id_mv.facet.limit">2</str>
-          <str name="f.searchEntity_id_mv.facet.mincount">1</str>
-          <str name="f.searchEntity_id_mv.facet.sort">count</str>
+          <str name="f.searchEntityName_id_mv.facet.limit">2</str>
+          <str name="f.searchEntityName_id_mv.facet.mincount">1</str>
+          <str name="f.searchEntityName_id_mv.facet.sort">count</str>
+          <str name="f.searchEntityWork_id_mv.facet.limit">2</str>
+          <str name="f.searchEntityWork_id_mv.facet.mincount">1</str>
+          <str name="f.searchEntityWork_id_mv.facet.sort">count</str>
         </lst>
       </arr>
     </listener>
@@ -441,13 +449,14 @@
       Suchfeld "default" mit dem Inhalt aller Felder befüllen, außer den Exportformaten (exportDC, exportMODS, exportRIS):
       deren XML- bzw. RIS-Auszeichnung (z.B. typeOfResource manuscript="yes") machte sonst Wörter wie "mods" oder
       "manuscript" in Millionen Datensätzen auffindbar. Die Wortanfang-Felder (searchNamePrefix_mv,
-      searchDisplayPrefix_mv) sind Kopien anderer Felder und stünden sonst doppelt in "default".
+      searchDisplayPrefix_mv) und searchEntityName_id_mv, searchEntityWork_id_mv sind Kopien anderer Felder und stünden
+      sonst doppelt in "default".
     -->
     <processor class="solr.CloneFieldUpdateProcessorFactory">
       <lst name="source">
         <str name="fieldRegex">.*</str>
         <lst name="exclude">
-          <str name="fieldRegex">export.*|search.*Prefix_mv</str>
+          <str name="fieldRegex">export.*|search.*Prefix_mv|searchEntity(Name|Work)_id_mv</str>
         </lst>
       </lst>
       <str name="dest">default</str>
