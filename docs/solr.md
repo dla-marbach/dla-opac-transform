@@ -249,7 +249,8 @@ Gegenüber der Konfiguration für Solr 9:
 
 * **Wortanfänge**: Feldtyp `texts_prefix` (EdgeNGram 2–20 Zeichen beim Indexieren, Normalisierung wie
   `text_normalized`) und die Felder `searchNamePrefix_mv` (Kopie von `searchName_mv`) und `searchDisplayPrefix_mv`
-  (aus `display`, `displayAddition1`, `displayAddition2`). So findet „Hyperio“ bereits „Hyperion“, ohne
+  (Kopie von `display`, ohne die Zusätze: deren Bezeichnungen wie „Inventarnummer:“ passten beim Tippen auf sehr
+  viele Datensätze; ganze Wörter daraus findet die Suche weiterhin). So findet „Hyperio“ bereits „Hyperion“, ohne
   Platzhalter-Abfragen. Beide Felder befüllt die Transformation (`config/main/a/09`), nicht `copyField`.
 * **Relevante Namen & Werke**: Felder `searchEntityName_id_mv` (PE, KS) und `searchEntityWork_id_mv` (AK), Teilmengen
   von `searchEntity_id_mv` aus der Transformation (`config/main/a/09`), nur docValues. Der Katalog zählt sie als

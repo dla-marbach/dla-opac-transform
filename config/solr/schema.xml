@@ -130,7 +130,7 @@
     </analyzer>
   </fieldType>
   <!-- Wortanfang-Felder (Instant Search), befüllt per Transformation (searchNamePrefix_mv: searchName_mv,
-       searchDisplayPrefix_mv: display, displayAddition1 und displayAddition2); verwendet im qf des Handlers /instant -->
+       searchDisplayPrefix_mv: display); verwendet im qf des Handlers /instant -->
   <field name="searchNamePrefix_mv" type="texts_prefix" indexed="true" stored="false" docValues="false"/>
   <field name="searchDisplayPrefix_mv" type="texts_prefix" indexed="true" stored="false" docValues="false"/>
   <field name="accession_display" type="text"/>

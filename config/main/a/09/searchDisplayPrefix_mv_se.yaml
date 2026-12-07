@@ -1,5 +1,5 @@
-# Wortanfänge für die Instant Search (Solr-Feldtyp texts_prefix): Hauptbezeichnung und Zusätze
-# (display, displayAddition1), nur nicht-leere Werte
+# Wortanfänge für die Instant Search (Solr-Feldtyp texts_prefix): Kopie von display
+# (ohne displayAddition1/2: deren Bezeichnungen wie "Inventarnummer:" passten sonst beim Tippen auf sehr viele Datensätze)
 - op: core/column-addition
   engineConfig:
     facets: []
@@ -7,18 +7,6 @@
   baseColumnName: display
   expression: |
     grel:
-    forNonBlank(
-      filter(
-        [
-          cells['display'].value,
-          cells['displayAddition1'].value
-        ],
-        v,
-        isNonBlank(v)
-      ).join('␟'),
-      x,
-      x,
-      null
-    )
+    value
   newColumnName: searchDisplayPrefix_mv
   columnInsertIndex: 2
