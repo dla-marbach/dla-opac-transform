@@ -383,6 +383,9 @@ searchDate_mv:
   - "1982-05-22"
   - 01.01.2001
   - "2001-01-01"
+searchDisplayPrefix_mv:
+  - Z:Öffentlicher Bestand 1 - [Bestandstyp, Bestandsart, Unterbestandsart]
+  - Umfang
 searchEntity_id_mv:
   - KS00000003
   - KS00000004
@@ -410,6 +413,17 @@ searchNameAt_mv:
   - Körperschaft 5
   - Körperschaft 6
   - KS99999999
+searchNamePrefix_mv:
+  - Person 1
+  - Person 2
+  - PE99999999
+  - Körperschaft 3
+  - Körperschaft 4
+  - KS99999999
+  - Person 3
+  - Person 4
+  - Körperschaft 5
+  - Körperschaft 6
 searchName_mv:
   - Person 1
   - Person 2
@@ -496,6 +510,8 @@ filterSource: Nachlässe und Spezialsammlungen
 filterType_mv: Sonstiges
 schemaVersion: 1.0.0
 searchBoost: 1
+searchDisplayPrefix_mv:
+  - Z:Öffentlicher Bestand 2
 source: BF
 title: Z:Öffentlicher Bestand 2
 url: https://www.dla-marbach.de/find/opac/id/BF00000002
@@ -542,6 +558,8 @@ filterSource: Nachlässe und Spezialsammlungen
 filterType_mv: Sonstiges
 schemaVersion: 1.0.0
 searchBoost: 1
+searchDisplayPrefix_mv:
+  - Z:Vertraulicher Bestand
 source: BF
 title: Z:Vertraulicher Bestand
 url: https://www.dla-marbach.de/find/opac/id/BF00000003
@@ -672,6 +690,8 @@ searchCollectionCreator_display_mv:
 searchCollectionCreator_id_mv:
   - PE00000002
   - KS00000002
+searchDisplayPrefix_mv:
+  - Facette Personen und Körperschaften
 searchEntity_id_mv:
   - KS00000001
   - KS00000002
@@ -681,6 +701,11 @@ searchNameAbout_mv:
   - Person 1
   - Körperschaft 1
 searchNameAt_mv:
+  - Person 2
+  - Körperschaft 2
+searchNamePrefix_mv:
+  - Person 1
+  - Körperschaft 1
   - Person 2
   - Körperschaft 2
 searchName_mv:
@@ -779,10 +804,15 @@ searchCollectionCreator_display_mv:
 searchCollectionCreator_id_mv:
   - PE92000001
   - KS92000001
+searchDisplayPrefix_mv:
+  - Z:Tektonik Testbestand Alpha - [Kryptobestand]
 searchEntity_id_mv:
   - KS92000001
   - PE92000001
 searchNameAt_mv:
+  - Person Tektonik Alpha
+  - Körperschaft Tektonik Alpha
+searchNamePrefix_mv:
   - Person Tektonik Alpha
   - Körperschaft Tektonik Alpha
 searchName_mv:
@@ -866,9 +896,13 @@ searchCollectionCreator_display_mv:
   - Person Tektonik Alpha
 searchCollectionCreator_id_mv:
   - PE92000001
+searchDisplayPrefix_mv:
+  - Z:Tektonik Unterbestand Alpha - [Kryptobestand]
 searchEntity_id_mv:
   - PE92000001
 searchNameAt_mv:
+  - Person Tektonik Alpha
+searchNamePrefix_mv:
   - Person Tektonik Alpha
 searchName_mv:
   - Person Tektonik Alpha
@@ -942,9 +976,13 @@ searchCollectionCreator_display_mv:
   - Person Tektonik Beta
 searchCollectionCreator_id_mv:
   - PE92000002
+searchDisplayPrefix_mv:
+  - Z:Tektonik Bestand ohne Krypto-Parent - [Bestandstyp]
 searchEntity_id_mv:
   - PE92000002
 searchNameAt_mv:
+  - Person Tektonik Beta
+searchNamePrefix_mv:
   - Person Tektonik Beta
 searchName_mv:
   - Person Tektonik Beta
@@ -1035,10 +1073,15 @@ searchCollectionCreator_display_mv:
 searchCollectionCreator_id_mv:
   - PE92000002
   - KS92000002
+searchDisplayPrefix_mv:
+  - Z:Tektonik Vertraulich (soll rausfallen) - [Bestandstyp]
 searchEntity_id_mv:
   - KS92000002
   - PE92000002
 searchNameAt_mv:
+  - Person Tektonik Beta
+  - Körperschaft Tektonik Beta
+searchNamePrefix_mv:
   - Person Tektonik Beta
   - Körperschaft Tektonik Beta
 searchName_mv:
@@ -1091,6 +1134,8 @@ filterSource: Nachlässe und Spezialsammlungen
 filterType_mv: Sonstiges
 schemaVersion: 1.0.0
 searchBoost: 1
+searchDisplayPrefix_mv:
+  - Z:Tektonik Ohne Authority (soll rausfallen) - [Bestandstyp]
 source: BF
 title: Z:Tektonik Ohne Authority (soll rausfallen)
 url: https://www.dla-marbach.de/find/opac/id/BF99000005

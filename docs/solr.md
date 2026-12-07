@@ -248,9 +248,9 @@ Lokal (z.B. im Codespace) indexiert `task solr` die Daten aus `DIR/output` in ei
 Gegenüber der Konfiguration für Solr 9:
 
 * **Wortanfänge**: Feldtyp `texts_prefix` (EdgeNGram 2–20 Zeichen beim Indexieren, Normalisierung wie
-  `text_normalized`) und die Felder `searchName_prefix_mv` (aus `searchName_mv`) und `display_prefix_mv` (aus
-  `display`, `displayAddition1`, `displayAddition2`). So findet „Hyperio“ bereits „Hyperion“, ohne
-  Platzhalter-Abfragen.
+  `text_normalized`) und die Felder `searchNamePrefix_mv` (Kopie von `searchName_mv`) und `searchDisplayPrefix_mv`
+  (aus `display`, `displayAddition1`, `displayAddition2`). So findet „Hyperio“ bereits „Hyperion“, ohne
+  Platzhalter-Abfragen. Beide Felder befüllt die Transformation (`config/main/a/09`), nicht `copyField`.
 * **Request-Handler `/instant`**: Relevanzranking (`qf`, `boost`) fest auf dem Server, Suchtext ohne Feldsyntax
   (`uf=-*`), leere Suche liefert alle Datensätze (`q.alt=*:*`). TYPO3 übergibt nur Suchtext, Filter, Facetten,
   Sortierung und Paging. `/select` bleibt unverändert für den bisherigen Katalog. ID und Signaturfelder
@@ -261,7 +261,8 @@ Gegenüber der Konfiguration für Solr 9:
   Köln/Cöln, die die Normalisierung nicht abdeckt. Änderungen wirken nach dem Einspielen mit der nächsten Indexierung
   (`RELOAD`), ohne dass sich der Index ändert. Hinweise zur Pflege im Kopf der Datei.
 * **Suchfeld `default` ohne Exportformate**: Statt `copyField source="*"` kopiert der Update-Prozessor
-  `CloneFieldUpdateProcessorFactory` alle Felder außer `exportDC`, `exportMODS`, `exportRIS` ins Suchfeld. Vorher
+  `CloneFieldUpdateProcessorFactory` alle Felder außer `exportDC`, `exportMODS`, `exportRIS` und den
+  Wortanfang-Feldern (`search*Prefix_mv`, Kopien anderer Felder) ins Suchfeld. Vorher
   waren Wörter aus dem XML bzw. RIS (z.B. `mods`, `xmlns`, `manuscript` aus `typeOfResource manuscript="yes"`) in fast
   3 Mio. Datensätzen auffindbar. Erfordert eine neue Indexierung; verändert die Gewichtung, weil das Suchfeld kürzer
   wird.

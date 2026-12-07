@@ -19,6 +19,9 @@ parent_display_mv: Basisnotation 7 übergeordnet
 parent_id_mv: SY00000007
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - Systematiknummer. Basisnotation 1
+  - Basisnotation
 seeAlso_display_mv:
   - Basisnotation 5 siehe auch
   - Basisnotation 6 siehe auch
@@ -41,6 +44,9 @@ filterSource: Fachsystematik
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - Basisnotation 2
+  - Basisnotation
 source: SY
 title: Basisnotation 2
 url: https://www.dla-marbach.de/find/opac/id/SY00000002
@@ -55,6 +61,9 @@ parent_display_mv: Systematiknummer. Basisnotation 1
 parent_id_mv: SY00000001
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - Basisnotation 3 untergeordnet
+  - Basisnotation
 source: SY
 title: Basisnotation 3 untergeordnet
 url: https://www.dla-marbach.de/find/opac/id/SY00000003
@@ -69,6 +78,9 @@ parent_display_mv: Systematiknummer. Basisnotation 1
 parent_id_mv: SY00000001
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - Basisnotation 4 untergeordnet
+  - Basisnotation
 source: SY
 title: Basisnotation 4 untergeordnet
 url: https://www.dla-marbach.de/find/opac/id/SY00000004
@@ -81,6 +93,9 @@ filterSource: Fachsystematik
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - Basisnotation 5 siehe auch
+  - Basisnotation
 source: SY
 title: Basisnotation 5 siehe auch
 url: https://www.dla-marbach.de/find/opac/id/SY00000005
@@ -93,6 +108,9 @@ filterSource: Fachsystematik
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - Basisnotation 6 siehe auch
+  - Basisnotation
 source: SY
 title: Basisnotation 6 siehe auch
 url: https://www.dla-marbach.de/find/opac/id/SY00000006
@@ -109,6 +127,9 @@ filterSource: Fachsystematik
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - Basisnotation 7 übergeordnet
+  - Basisnotation
 source: SY
 title: Basisnotation 7 übergeordnet
 url: https://www.dla-marbach.de/find/opac/id/SY00000007
@@ -121,6 +142,9 @@ filterSource: Fachsystematik
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - Formschema 1
+  - Formschema
 source: SY
 title: Formschema 1
 url: https://www.dla-marbach.de/find/opac/id/SY00000011
@@ -133,6 +157,9 @@ filterSource: Fachsystematik
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - Formschema 2
+  - Formschema
 source: SY
 title: Formschema 2
 url: https://www.dla-marbach.de/find/opac/id/SY00000012
@@ -145,6 +172,9 @@ filterSource: Fachsystematik
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - Autorenschema 1
+  - Autorenschema
 source: SY
 title: Autorenschema 1
 url: https://www.dla-marbach.de/find/opac/id/SY00000021
@@ -157,6 +187,9 @@ filterSource: Fachsystematik
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - Autorenschema 2
+  - Autorenschema
 source: SY
 title: Autorenschema 2
 url: https://www.dla-marbach.de/find/opac/id/SY00000022
@@ -176,6 +209,9 @@ filterType_mv: Normdaten
 notation: AUT-0
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - AUT-0. Autorenschema Test Root
+  - Autorenschema
 source: SY
 subjectOther_mv: Register Test Autor
 title: Autorenschema Test Root
@@ -199,6 +235,9 @@ parent_display_mv: AUT-0. Autorenschema Test Root
 parent_id_mv: SY99000030
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - AUT-1. Autorenschema Test A
+  - Autorenschema
 source: SY
 subjectOther_mv: Register Test Autor A
 title: Autorenschema Test A
@@ -218,6 +257,9 @@ parent_display_mv: AUT-1. Autorenschema Test A
 parent_id_mv: SY99000031
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - AUT-2. Autorenschema Test B
+  - Autorenschema
 source: SY
 subjectOther_mv: Register Test Autor B
 title: Autorenschema Test B
@@ -237,6 +279,9 @@ parent_display_mv: AUT-1. Autorenschema Test A
 parent_id_mv: SY99000031
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - AUT-3. Autorenschema Test C
+  - Autorenschema
 source: SY
 subjectOther_mv: Register Test Autor C
 title: Autorenschema Test C
@@ -254,6 +299,9 @@ filterType_mv: Normdaten
 notation: FORM-1
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - FORM-1. Formschema Test
+  - Formschema
 source: SY
 subjectOther_mv: Register Test Form
 title: Formschema Test
@@ -275,6 +323,9 @@ filterType_mv: Normdaten
 notation: BAS-0
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - BAS-0. Basisnotation Test Root
+  - Basisnotation
 source: SY
 subjectOther_mv: Register Test Basis
 title: Basisnotation Test Root
@@ -298,6 +349,9 @@ parent_display_mv: BAS-0. Basisnotation Test Root
 parent_id_mv: SY99000050
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - BAS-1. Basisnotation Test A
+  - Basisnotation
 source: SY
 subjectOther_mv: Register Test Basis A
 title: Basisnotation Test A
@@ -317,6 +371,9 @@ parent_display_mv: BAS-1. Basisnotation Test A
 parent_id_mv: SY99000051
 schemaVersion: 1.0.0
 searchBoost: 0.2
+searchDisplayPrefix_mv:
+  - BAS-2. Basisnotation Test B
+  - Basisnotation
 source: SY
 subjectOther_mv: Register Test Basis B
 title: Basisnotation Test B

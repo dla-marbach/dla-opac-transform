@@ -49,6 +49,9 @@ person_id_mv:
   - PE99999999
 schemaVersion: 1.0.0
 searchBoost: 0.3
+searchDisplayPrefix_mv:
+  - Sacherschließungskette 1
+  - Kettentyp
 searchEntity_id_mv:
   - KS00000001
   - KS00000002
@@ -88,6 +91,8 @@ filterSource: Systematikketten
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.3
+searchDisplayPrefix_mv:
+  - Sacherschließungskette 2
 source: SE
 title: Sacherschließungskette 2
 url: https://www.dla-marbach.de/find/opac/id/SE00000002
@@ -121,6 +126,9 @@ person_id_mv:
   - PE00000002
 schemaVersion: 1.0.0
 searchBoost: 0.3
+searchDisplayPrefix_mv:
+  - Facette Personen und Körperschaften / Systematikketten / Von / Verfasser
+  - Kette Bibliothek
 searchEntity_id_mv:
   - KS00000001
   - KS00000002
@@ -154,6 +162,9 @@ person_id_mv:
   - PE00000004
 schemaVersion: 1.0.0
 searchBoost: 0.3
+searchDisplayPrefix_mv:
+  - Facette Personen und Körperschaften / Systematikketten / Über
+  - Kette Bibliothek
 searchEntity_id_mv:
   - KS00000003
   - KS00000004
@@ -182,6 +193,9 @@ person_id_mv:
   - PE00000002
 schemaVersion: 1.0.0
 searchBoost: 0.3
+searchDisplayPrefix_mv:
+  - Facette Personen und Körperschaften / Provenienzketten / An
+  - Provenienz-Kette
 searchEntity_id_mv:
   - KS00000001
   - KS00000002
@@ -214,6 +228,9 @@ person_id_mv:
   - PE00000004
 schemaVersion: 1.0.0
 searchBoost: 0.3
+searchDisplayPrefix_mv:
+  - Facette Personen und Körperschaften / Provenienzketten / Unter / nicht bestimmt
+  - Provenienz-Kette
 searchEntity_id_mv:
   - KS00000003
   - KS00000004
@@ -246,6 +263,9 @@ person_id_mv:
   - PE00000006
 schemaVersion: 1.0.0
 searchBoost: 0.3
+searchDisplayPrefix_mv:
+  - Facette Personen und Körperschaften / Provenienzketten / Unter / Bestandsbildner/Vorbesitzer
+  - Provenienz-Kette
 searchEntity_id_mv:
   - KS00000005
   - KS00000006
@@ -264,6 +284,8 @@ filterSource: Systematikketten
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.3
+searchDisplayPrefix_mv:
+  - 'Facette Zeit: Provenienzketten'
 source: SE
 subject_display_mv:
   - 'Facette Zeit: Provenienzketten 1999-05-22'
@@ -316,6 +338,9 @@ person_id_mv:
   - PE91000002
 schemaVersion: 1.0.0
 searchBoost: 0.3
+searchDisplayPrefix_mv:
+  - Systematik Testkette Autoren
+  - Kette Bibliothek
 searchEntity_id_mv:
   - KS91000001
   - KS91000002
@@ -374,6 +399,9 @@ person_id_mv:
   - PE91000001
 schemaVersion: 1.0.0
 searchBoost: 0.3
+searchDisplayPrefix_mv:
+  - Systematik Testkette Fach
+  - Kette Bibliothek
 searchEntity_id_mv:
   - KS91000001
   - PE91000001
@@ -427,6 +455,9 @@ person_id_mv:
   - PE91000002
 schemaVersion: 1.0.0
 searchBoost: 0.3
+searchDisplayPrefix_mv:
+  - Systematik Testkette Bibliographie
+  - Bibliographie-Kette
 searchEntity_id_mv:
   - KS91000002
   - PE91000002
@@ -480,6 +511,9 @@ person_id_mv:
   - PE91000002
 schemaVersion: 1.0.0
 searchBoost: 0.3
+searchDisplayPrefix_mv:
+  - Systematik Testkette Provenienz
+  - Provenienz-Kette
 searchEntity_id_mv:
   - KS91000001
   - KS91000002

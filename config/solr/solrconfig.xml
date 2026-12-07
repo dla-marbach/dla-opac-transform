@@ -376,7 +376,7 @@
     - Suchtext ohne Feldsyntax (uf=-*): Eingaben wie "Titel: Untertitel" werden als Text gesucht,
       Einschränkungen (z.B. auf Normdaten-IDs) kommen als fq.
     - Leerer Suchtext: q.alt, also alle Datensätze.
-    - Wortanfänge (searchName_prefix_mv, display_prefix_mv) schwächer gewichtet als ganze Wörter.
+    - Wortanfänge (searchNamePrefix_mv, searchDisplayPrefix_mv) schwächer gewichtet als ganze Wörter.
     - IDs und Signaturen (statt der Expertensuche): Genaue Treffer im jeweiligen Feld stehen oben, z.B. bei
       "Hb.4/6:Fon" die Bücher mit dieser Präsenzsignatur vor solchen, die die Wörter nur irgendwo enthalten.
   -->
@@ -405,7 +405,7 @@
       <str name="q.alt">*:*</str>
       <str name="uf">-*</str>
       <str name="df">default</str>
-      <str name="qf">id^50 callNumberReadingRoom^50 item_callNumberReadingRoom_mv^50 callNumberBibliographic_mv^20 callNumberCollection_mv^20 item_callNumberCollection_mv^20 searchName_mv^15 display^10 displayAddition1^5 displayAddition2^5 searchName_prefix_mv^3 display_prefix_mv^2 default^1</str>
+      <str name="qf">id^50 callNumberReadingRoom^50 item_callNumberReadingRoom_mv^50 callNumberBibliographic_mv^20 callNumberCollection_mv^20 item_callNumberCollection_mv^20 searchName_mv^15 display^10 displayAddition1^5 displayAddition2^5 searchNamePrefix_mv^3 searchDisplayPrefix_mv^2 default^1</str>
       <str name="boost">field(searchBoost)</str>
     </lst>
   </requestHandler>
@@ -440,13 +440,14 @@
     <!--
       Suchfeld "default" mit dem Inhalt aller Felder befüllen, außer den Exportformaten (exportDC, exportMODS, exportRIS):
       deren XML- bzw. RIS-Auszeichnung (z.B. typeOfResource manuscript="yes") machte sonst Wörter wie "mods" oder
-      "manuscript" in Millionen Datensätzen auffindbar.
+      "manuscript" in Millionen Datensätzen auffindbar. Die Wortanfang-Felder (searchNamePrefix_mv,
+      searchDisplayPrefix_mv) sind Kopien anderer Felder und stünden sonst doppelt in "default".
     -->
     <processor class="solr.CloneFieldUpdateProcessorFactory">
       <lst name="source">
         <str name="fieldRegex">.*</str>
         <lst name="exclude">
-          <str name="fieldRegex">export.*</str>
+          <str name="fieldRegex">export.*|search.*Prefix_mv</str>
         </lst>
       </lst>
       <str name="dest">default</str>

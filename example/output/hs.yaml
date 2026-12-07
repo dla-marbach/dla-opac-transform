@@ -571,6 +571,10 @@ searchDate_mv:
   - "1982-05-22"
   - 01.01.2001
   - "2001-01-01"
+searchDisplayPrefix_mv:
+  - Handschrift 1
+  - 22.05.1982 - 01.01.2001
+  - Z:Öffentlicher Bestand 1 - [Bestandstyp, Bestandsart, Unterbestandsart]
 searchEntity_id_mv:
   - KS00000003
   - KS00000004
@@ -603,6 +607,21 @@ searchNameBy_mv:
   - Körperschaft 1
   - Körperschaft 2
   - KS99999999
+searchNamePrefix_mv:
+  - Person 1
+  - Person 2
+  - PE99999999
+  - Körperschaft 1
+  - Körperschaft 2
+  - KS99999999
+  - Person 3
+  - Person 4
+  - Körperschaft 7
+  - Körperschaft 8
+  - Person 5
+  - Person 6
+  - Körperschaft 3
+  - Körperschaft 4
 searchNameTo_mv:
   - Person 3
   - Person 4
@@ -740,6 +759,8 @@ genreOther_mv:
   - Kompositionen
 schemaVersion: 1.0.0
 searchBoost: 1
+searchDisplayPrefix_mv:
+  - Handschrift 2 Noten
 source: HS
 title: Handschrift 2 Noten
 url: https://www.dla-marbach.de/find/opac/id/HS00000002
@@ -785,6 +806,8 @@ filterSource: Handschriften Einzelnachweise
 filterType_mv: Handschriften
 schemaVersion: 1.0.0
 searchBoost: 1
+searchDisplayPrefix_mv:
+  - Vertraulicher Datensatz
 source: HS
 title: Vertraulicher Datensatz
 url: https://www.dla-marbach.de/find/opac/id/HS00000003
@@ -837,6 +860,8 @@ filterType_mv: Handschriften
 genre: Hauptgattung
 schemaVersion: 1.0.0
 searchBoost: 1
+searchDisplayPrefix_mv:
+  - Brief [Hauptgattung]
 source: HS
 title: Brief
 url: https://www.dla-marbach.de/find/opac/id/HS00000004
@@ -1086,6 +1111,8 @@ personTo_role_mv:
   - ␣
 schemaVersion: 1.0.0
 searchBoost: 1
+searchDisplayPrefix_mv:
+  - Facette Personen und Körperschaften
 searchEntity_id_mv:
   - KS00000001
   - KS00000006
@@ -1105,6 +1132,15 @@ searchNameBy_mv:
   - Person 6
   - Körperschaft 2
   - Körperschaft 6
+searchNamePrefix_mv:
+  - Person 2
+  - Person 6
+  - Körperschaft 2
+  - Körperschaft 6
+  - Person 3
+  - Körperschaft 3
+  - Person 1
+  - Körperschaft 1
 searchNameTo_mv:
   - Person 3
   - Person 6
@@ -1193,6 +1229,8 @@ filterSource: Handschriften Einzelnachweise
 filterType_mv: Handschriften
 schemaVersion: 1.0.0
 searchBoost: 1
+searchDisplayPrefix_mv:
+  - Verknüpfte Digitale Objekte
 source: HS
 title: Verknüpfte Digitale Objekte
 usageRestrictionNote: |-
@@ -1243,6 +1281,8 @@ filterSource: Handschriften Einzelnachweise
 filterType_mv: Handschriften
 schemaVersion: 1.0.0
 searchBoost: 1
+searchDisplayPrefix_mv:
+  - Filter Digital true
 source: HS
 title: Filter Digital true
 usageRestrictionNote: |-

@@ -71,6 +71,7 @@ personAt_id_mv:
 provenance: true
 schemaVersion: 1.0.0
 searchBoost: 0.1
+searchDisplayPrefix_mv: 'Exemplarsignatur (Exemplarsignaturzusatz). Zugangsnummer. Bibliotheksdokument 1 - Ausgabebezeichnung Vorlageform : [Veröffentlichungsart 1]'
 source: AU
 statusItem: Exemplarstatus
 statusLoan: Ausleihstatus
@@ -84,6 +85,7 @@ confidential: true
 note: Vertrauliches Exemplar
 schemaVersion: 1.0.0
 searchBoost: 0.1
+searchDisplayPrefix_mv: ohne Titel
 source: AU
 url: https://www.dla-marbach.de/find/opac/id/AU00000002
 ---
@@ -112,6 +114,7 @@ manifestation_id: AK00000071
 note: Verknüpfte Digitale Objekte
 schemaVersion: 1.0.0
 searchBoost: 0.1
+searchDisplayPrefix_mv: Verknüpfte Digitale Objekte
 source: AU
 ---
 id: AU00000004
@@ -139,6 +142,7 @@ manifestation_id: AK00000072
 note: Verknüpfte Digitale Objekte
 schemaVersion: 1.0.0
 searchBoost: 0.1
+searchDisplayPrefix_mv: Das erste verknüpfte digitale Objekt auf Exemplarebene wird kopiert
 source: AU
 ---
 id: AU00000005
@@ -149,6 +153,7 @@ manifestation_id: AK00000062
 note: Buchumschlag
 schemaVersion: 1.0.0
 searchBoost: 0.1
+searchDisplayPrefix_mv: 'Facette Medium : [Musikalia]'
 source: AU
 ---
 id: AU00000011
@@ -166,6 +171,7 @@ personAt_id_mv:
   - PE00000007
 schemaVersion: 1.0.0
 searchBoost: 0.1
+searchDisplayPrefix_mv: Facette Personen und Körperschaften
 source: AU
 ---
 id: AU00000012
@@ -179,6 +185,7 @@ manifestation_id: AK00000066
 note: Facette Personen und Körperschaften / Provenienzketten / An
 schemaVersion: 1.0.0
 searchBoost: 0.1
+searchDisplayPrefix_mv: Facette Personen und Körperschaften Provenienzketten über Exemplare
 source: AU
 ---
 id: AU00000013
@@ -194,6 +201,7 @@ manifestation_id: AK00000066
 note: Facette Personen und Körperschaften / Provenienzketten / Unter
 schemaVersion: 1.0.0
 searchBoost: 0.1
+searchDisplayPrefix_mv: Facette Personen und Körperschaften Provenienzketten über Exemplare
 source: AU
 ---
 id: AU00000021
@@ -204,6 +212,7 @@ manifestation_id: AK00000081
 note: 'Facette Zeit: Sendedatum'
 schemaVersion: 1.0.0
 searchBoost: 0.1
+searchDisplayPrefix_mv: 'Facette Zeit: Sendedatum'
 source: AU
 ---
 id: AU00000022
@@ -217,4 +226,5 @@ manifestation_id: AK00000082
 note: 'Facette Zeit: Provenienzketten'
 schemaVersion: 1.0.0
 searchBoost: 0.1
+searchDisplayPrefix_mv: 'Facette Zeit: Provenienzketten'
 source: AU

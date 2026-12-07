@@ -135,6 +135,10 @@ searchDate_mv:
   - "1982-05-23"
   - 01.01.2001
   - "2001-01-01"
+searchDisplayPrefix_mv:
+  - Person 1 (1982-2001)
+  - Beschäftigung 1, Beschäftigung 2
+  - 'Wirkungsdaten: 1982-2001'
 seeAlso_display_mv:
   - Person 3 (1982-2001)
   - Person 4
@@ -175,6 +179,8 @@ searchDate_mv:
   - 1982-05
   - "01.2001"
   - 2001-01
+searchDisplayPrefix_mv:
+  - Person 2 (1982-2001)
 searchEntityScore: 19
 searchEntity_id_mv: PE00000002
 source: PE
@@ -198,6 +204,8 @@ searchBoost: 0.5
 searchDate_mv:
   - "1982"
   - "2001"
+searchDisplayPrefix_mv:
+  - Person 3 (1982-2001)
 searchEntityScore: 11
 searchEntity_id_mv: PE00000003
 source: PE
@@ -214,6 +222,8 @@ filterSource: Personen
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - Person 4
 searchEntityScore: 8
 searchEntity_id_mv: PE00000004
 source: PE
@@ -227,6 +237,8 @@ filterSource: Personen
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - Person 5
 searchEntityScore: 5
 searchEntity_id_mv: PE00000005
 source: PE
@@ -240,6 +252,8 @@ filterSource: Personen
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - Person 6
 searchEntityScore: 6
 searchEntity_id_mv: PE00000006
 source: PE
@@ -253,6 +267,8 @@ filterSource: Personen
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - Person 7
 searchEntityScore: 3
 searchEntity_id_mv: PE00000007
 source: PE
@@ -266,6 +282,8 @@ filterSource: Personen
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - Person 8
 searchEntityScore: 2
 searchEntity_id_mv: PE00000008
 source: PE
@@ -288,6 +306,9 @@ filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.5
 searchDate_mv: []
+searchDisplayPrefix_mv:
+  - Pindar v. Chr. (-0518--0446)
+  - 'Wirkungsdaten: -0500--0446'
 searchEntityScore: 1
 searchEntity_id_mv: PE00000009
 source: PE
@@ -307,6 +328,8 @@ relation_type_mv:
   - Sterbeort
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - 'Facette Ort: Berlin␝Sterbeort'
 source: PE
 title: 'Facette Ort: Berlin␝Sterbeort'
 ---
@@ -323,6 +346,8 @@ linkWikidata: Q19370742
 linkWikipedia: Traugott_M%C3%A4rcker
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - Wikidata Q19370742
 source: PE
 title: Wikidata Q19370742
 ---
@@ -344,6 +369,8 @@ linkWikidata: Q22670
 linkWikipedia: Friedrich_Schiller
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - Schiller, Friedrich von
 source: PE
 title: Schiller, Friedrich von
 ---
@@ -363,6 +390,8 @@ linkWikidataWebsite_mv: https://www.astridlindgren.com
 linkWikipedia: Astrid_Lindgren
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - Lindgren, Astrid
 source: PE
 title: Lindgren, Astrid
 ---
@@ -412,6 +441,8 @@ searchBoost: 0.5
 searchDate_mv:
   - "1864"
   - "1947"
+searchDisplayPrefix_mv:
+  - Huch, Ricarda (1864-1947)
 source: PE
 title: Huch, Ricarda
 ---
@@ -435,6 +466,8 @@ relation_type_mv:
   - Beziehung familiär
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - Huch, Ilona
 source: PE
 title: Huch, Ilona
 ---
@@ -465,6 +498,8 @@ searchBoost: 0.5
 searchDate_mv:
   - "1850"
   - "1914"
+searchDisplayPrefix_mv:
+  - Huch, Richard (1850-1914)
 source: PE
 title: Huch, Richard
 ---
@@ -474,6 +509,8 @@ filterSource: Personen
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - Person Systematik Alpha
 searchEntityScore: 4
 searchEntity_id_mv: PE91000001
 source: PE
@@ -486,6 +523,8 @@ filterSource: Personen
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - Person Systematik Beta
 searchEntityScore: 4
 searchEntity_id_mv: PE91000002
 source: PE
@@ -498,6 +537,8 @@ filterSource: Personen
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - Person Tektonik Alpha
 searchEntityScore: 5
 searchEntity_id_mv: PE92000001
 source: PE
@@ -510,6 +551,8 @@ filterSource: Personen
 filterType_mv: Normdaten
 schemaVersion: 1.0.0
 searchBoost: 0.5
+searchDisplayPrefix_mv:
+  - Person Tektonik Beta
 searchEntityScore: 4
 searchEntity_id_mv: PE92000002
 source: PE

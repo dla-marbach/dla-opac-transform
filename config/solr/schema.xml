@@ -2,7 +2,8 @@
 <schema name="default-config" version="1.7">
   <field name="_version_" type="long" indexed="false" stored="false"/>
   <!-- Das Suchfeld "default" befüllt der Update-Prozessor CloneFieldUpdateProcessorFactory in der solrconfig.xml
-       (alle Felder außer export*), nicht copyField source="*": copyField kann keine Felder ausschließen. -->
+       (alle Felder außer export* und den Wortanfang-Feldern search*Prefix_mv), nicht copyField source="*": copyField
+       kann keine Felder ausschließen. -->
   <uniqueKey>id</uniqueKey>
   <!-- Mehrfache Funde in einem Feld werden mit k1=0.1 nur geringfügig positiv gewichtet -->
   <similarity class="solr.BM25SimilarityFactory">
@@ -128,13 +129,10 @@
       <filter name="asciifolding"/>
     </analyzer>
   </fieldType>
-  <!-- Wortanfang-Felder (Instant Search), befüllt per copyField; verwendet im qf des Handlers /instant -->
-  <field name="searchName_prefix_mv" type="texts_prefix" indexed="true" stored="false" docValues="false"/>
-  <field name="display_prefix_mv" type="texts_prefix" indexed="true" stored="false" docValues="false"/>
-  <copyField source="searchName_mv" dest="searchName_prefix_mv"/>
-  <copyField source="display" dest="display_prefix_mv"/>
-  <copyField source="displayAddition1" dest="display_prefix_mv"/>
-  <copyField source="displayAddition2" dest="display_prefix_mv"/>
+  <!-- Wortanfang-Felder (Instant Search), befüllt per Transformation (searchNamePrefix_mv: searchName_mv,
+       searchDisplayPrefix_mv: display, displayAddition1 und displayAddition2); verwendet im qf des Handlers /instant -->
+  <field name="searchNamePrefix_mv" type="texts_prefix" indexed="true" stored="false" docValues="false"/>
+  <field name="searchDisplayPrefix_mv" type="texts_prefix" indexed="true" stored="false" docValues="false"/>
   <field name="accession_display" type="text"/>
   <field name="accession_id" type="string"/>
   <field name="accessionNumber" type="string"/>
