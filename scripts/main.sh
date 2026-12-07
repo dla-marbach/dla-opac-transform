@@ -108,7 +108,7 @@ grel='[ {
 "baseColumnName": "id",
 "newColumnName": "schemaVersion",
 "columnInsertIndex": 2,
-"expression": "grel:\"1.0.0\""
+"expression": "grel:\"1.1.0\""
 } ]'
 for set in ${sets[@]}; do
     orcli transform "${set}" <<< "${grel}" &
