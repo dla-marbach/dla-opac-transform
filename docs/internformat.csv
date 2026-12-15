@@ -1,107 +1,107 @@
 source,field,type,description,count,percent,items,unique,most_frequent_value
-AK,callNumberBibliographic_mv,strings,,596616,33 %,596616,6579,XHm
-AK,category,text,,1815722,100 %,1815722,7,Bibliotheksdokumente
-AK,categoryContent_mv,texts,,1521522,84 %,1528824,16,['Text']
-AK,categoryMedia_mv,texts,,1550551,85 %,1661195,32,['Druckschrift']
-AK,categoryMedium_mv,texts,,1591364,88 %,1591758,25,['Band']
-AK,categoryPublication_mv,texts,,383291,21 %,425712,69,['Rezension']
-AK,categorySub,text,,1815702,100 %,1815702,9,Einzelbestandteil / unselbständiges Werk
-AK,categorySubSub,text,,1634558,90 %,1634558,29,Druckschrift
-AK,classification_category_mv,texts,aus SE category,747952,41 %,1104701,4,['Kette Bibliothek']
-AK,classification_display_mv,texts,aus SE display,748013,41 %,1104768,198241,['S14.5 Kunst / Einzelne Künstler']
-AK,classification_id_mv,strings,,748013,41 %,1104768,198620,['SE00130035']
-AK,classificationSubjectOther_mv,texts,,115663,6 %,142426,890,['12.2p']
-AK,confidential,boolean,,1741301,96 %,1741301,1,False
-AK,contributor_display_mv,texts,Bündelung aller Beteiligten für die Anzeige,402461,22 %,768774,184956,"['Goethe, Johann Wolfgang von (1749-1832)']"
-AK,contributor_id_mv,strings,Bündelung aller Beteiligten für die Anzeige,402461,22 %,768774,185498,['PE00000863']
-AK,contributor_role_mv,strings,Bündelung aller Urheber für die Anzeige,401939,22 %,768216,63,['Herausgeber']
+AK,callNumberBibliographic_mv,strings,,596612,33 %,596612,6576,XHm
+AK,category,text,,1815837,100 %,1815837,7,Bibliotheksdokumente
+AK,categoryContent_mv,texts,,1521631,84 %,1528941,16,['Text']
+AK,categoryMedia_mv,texts,,1550659,85 %,1661324,32,['Druckschrift']
+AK,categoryMedium_mv,texts,,1591473,88 %,1591867,25,['Band']
+AK,categoryPublication_mv,texts,,383335,21 %,425761,69,['Rezension']
+AK,categorySub,text,,1815817,100 %,1815817,9,Einzelbestandteil / unselbständiges Werk
+AK,categorySubSub,text,,1634667,90 %,1634667,29,Druckschrift
+AK,classification_category_mv,texts,aus SE category,747977,41 %,1104733,4,['Kette Bibliothek']
+AK,classification_display_mv,texts,aus SE display,748038,41 %,1104800,198246,['S14.5 Kunst / Einzelne Künstler']
+AK,classification_id_mv,strings,,748038,41 %,1104800,198625,['SE00130035']
+AK,classificationSubjectOther_mv,texts,,115664,6 %,142428,890,['12.2p']
+AK,confidential,boolean,,1741411,96 %,1741411,1,False
+AK,contributor_display_mv,texts,Bündelung aller Beteiligten für die Anzeige,402516,22 %,768925,184974,"['Goethe, Johann Wolfgang von (1749-1832)']"
+AK,contributor_id_mv,strings,Bündelung aller Beteiligten für die Anzeige,402516,22 %,768925,185518,['PE00000863']
+AK,contributor_role_mv,strings,Bündelung aller Urheber für die Anzeige,401994,22 %,768367,63,['Herausgeber']
 AK,corporationAbout_display_mv,texts,aus KS display,27720,2 %,29752,13336,"['Schiller-Nationalmuseum und Deutsches Literaturarchiv <Marbach, Neckar> (1955-2005)']"
 AK,corporationAbout_id_mv,strings,,27720,2 %,29752,13337,['KS00000246']
-AK,corporationBy_creator_mv,strings,,52588,3 %,64311,3,['contributor']
-AK,corporationBy_display_mv,texts,aus KS display,52599,3 %,64323,22161,['Arbeitskreis für Deutsche Dichtung (1957-)']
-AK,corporationBy_id_mv,strings,,52599,3 %,64323,22183,['KS00015383']
-AK,corporationBy_role_mv,strings,,52590,3 %,64313,41,"['Sonstige Person, Familie und Körperschaft']"
+AK,corporationBy_creator_mv,strings,,52599,3 %,64326,3,['contributor']
+AK,corporationBy_display_mv,texts,aus KS display,52610,3 %,64338,22162,['Arbeitskreis für Deutsche Dichtung (1957-)']
+AK,corporationBy_id_mv,strings,,52610,3 %,64338,22184,['KS00015383']
+AK,corporationBy_role_mv,strings,,52601,3 %,64328,41,"['Sonstige Person, Familie und Körperschaft']"
 AK,corporationByConference_creator_mv,strings,,2061,0 %,2121,2,['creator']
 AK,corporationByConference_display_mv,texts,aus KS display,2062,0 %,2122,1960,"['Poesiefestival <2010, Berlin>']"
 AK,corporationByConference_id_mv,strings,,2062,0 %,2122,1960,['KS00105731']
 AK,corporationByConference_role_mv,strings,,2062,0 %,2122,13,['Verfasser/Urheber']
 AK,corporationByTerritory_creator_mv,strings,,188,0 %,191,2,['contributor']
 AK,corporationByTerritory_display_mv,texts,aus TH display,188,0 %,191,101,['Deutsches Reich']
-AK,corporationByTerritory_id_mv,strings,,188,0 %,191,101,['TH00017657']
+AK,corporationByTerritory_id_mv,strings,,188,0 %,191,101,['TH00017632']
 AK,corporationByTerritory_role_mv,strings,,169,0 %,172,6,"['Sonstige Person, Familie und Körperschaft']"
-AK,country_mv,texts,,572172,32 %,594048,203,['Deutschland']
-AK,creator_display_mv,texts,Bündelung aller Urheber für die Anzeige,1307914,72 %,1342872,205913,"['Goethe, Johann Wolfgang von (1749-1832)']"
-AK,creator_id_mv,strings,Bündelung aller Urheber für die Anzeige,1307914,72 %,1342872,206569,['PE00000863']
-AK,creator_role_mv,strings,Bündelung aller Urheber für die Anzeige,1306922,72 %,1341869,49,['Verfasser/Urheber']
-AK,dateCataloged,daterange,,1815645,100 %,1815645,10540,2010-07-04
-AK,dateModified,daterange,,1815463,100 %,1815463,8116,2010-07-04
-AK,dateOrigin,text,,1710707,94 %,1710707,579,1988
-AK,dateOriginComment_mv,texts,,1040973,57 %,1047569,13714,['2002']
-AK,description_text_mv,texts,,30569,2 %,32862,437,['farb.']
-AK,description_type_mv,strings,,10050,1 %,12336,12,['Kodierungsformat']
-AK,digitalObject_accessLevel_mv,strings,aus MM accessLevel,6182,0 %,7116,9,['public']
-AK,digitalObject_display_mv,texts,aus MM display,21740,1 %,26315,16817,['Elektronische Ressource: Zugang']
-AK,digitalObject_fileExtension_mv,strings,aus MM fileExtension,2955,0 %,3119,11,['pdf']
-AK,digitalObject_hyperlink_mv,strings,aus MM hyperlink,6156,0 %,7070,5731,['https://digital.dla-marbach.de/files/ebook/campus/bulucz-32_schimmelarten_joseph_brodsky/bulucz-32_schimmelarten_joseph_brodsky.epub?media_access=campus&media_thumbnail=bulucz-32_schimmelarten_joseph_brodsky-thumbnail.png']
-AK,digitalObject_id_mv,strings,,21740,1 %,26315,23905,['MM01560916']
+AK,country_mv,texts,,572255,32 %,594135,203,['Deutschland']
+AK,creator_display_mv,texts,Bündelung aller Urheber für die Anzeige,1307997,72 %,1342977,205924,"['Goethe, Johann Wolfgang von (1749-1832)']"
+AK,creator_id_mv,strings,Bündelung aller Urheber für die Anzeige,1307997,72 %,1342977,206580,['PE00000863']
+AK,creator_role_mv,strings,Bündelung aller Urheber für die Anzeige,1307005,72 %,1341974,49,['Verfasser/Urheber']
+AK,dateCataloged,daterange,,1815760,100 %,1815760,10541,2010-07-04
+AK,dateModified,daterange,,1815578,100 %,1815578,8117,2010-07-04
+AK,dateOrigin,text,,1710819,94 %,1710819,579,1988
+AK,dateOriginComment_mv,texts,,1041085,57 %,1047682,13716,['2002']
+AK,description_text_mv,texts,,30596,2 %,32899,437,['farb.']
+AK,description_type_mv,strings,,10077,1 %,12373,12,['Kodierungsformat']
+AK,digitalObject_accessLevel_mv,strings,aus MM accessLevel,6202,0 %,7136,9,['public']
+AK,digitalObject_display_mv,texts,aus MM display,21760,1 %,26335,16817,['Elektronische Ressource: Zugang']
+AK,digitalObject_fileExtension_mv,strings,aus MM fileExtension,2975,0 %,3139,11,['pdf']
+AK,digitalObject_hyperlink_mv,strings,aus MM hyperlink,6176,0 %,7090,5751,['https://digital.dla-marbach.de/files/ebook/campus/bulucz-32_schimmelarten_joseph_brodsky/bulucz-32_schimmelarten_joseph_brodsky.epub?media_access=campus&media_thumbnail=bulucz-32_schimmelarten_joseph_brodsky-thumbnail.png']
+AK,digitalObject_id_mv,strings,,21760,1 %,26335,23925,['MM01560916']
 AK,digitalObject_license_mv,strings,aus MM license,153,0 %,157,3,['CC0']
 AK,digitalObject_licenseNote_mv,texts,aus MM license,895,0 %,1277,96,['LiN - Rechte uneingeschränkt erteilt']
-AK,digitalObject_thumbnail_mv,strings,aus MM thumbnail,4476,0 %,4813,3518,['https://digital.dla-marbach.de/files/ebook/campus/bulucz-32_schimmelarten_joseph_brodsky/bulucz-32_schimmelarten_joseph_brodsky-thumbnail.png']
-AK,display,text_normalized,Hauptbezeichnung,1815722,100 %,1815722,1697385,[4 Gedichte]
-AK,displayAddition1,text,Dritte Zeile der Trefferliste,1782551,98 %,1782551,1339379,1999
+AK,digitalObject_thumbnail_mv,strings,aus MM thumbnail,4496,0 %,4833,3538,['https://digital.dla-marbach.de/files/ebook/campus/bulucz-32_schimmelarten_joseph_brodsky/bulucz-32_schimmelarten_joseph_brodsky-thumbnail.png']
+AK,display,text_normalized,Hauptbezeichnung,1815837,100 %,1815837,1697490,[4 Gedichte]
+AK,displayAddition1,text,Dritte Zeile der Trefferliste,1782662,98 %,1782662,1339448,1999
 AK,displayAddition2,text,Vierte Zeile der Trefferliste,62977,3 %,62977,12,Volltext Expressionismus Online (De Gruyter)
-AK,displayName,text,Zweite Zeile der Trefferliste gebildet aus Personen und Körperschaften,1502689,83 %,1502689,448192,"Kracauer, Siegfried (1889-1966)"
-AK,edition,string,,166529,9 %,166529,31885,1. Aufl.
-AK,editionNormalized,string,,172943,10 %,172943,5767,1
-AK,exportDC,string,Datensatz im DC-Format,1741354,96 %,1741354,1741354,"<oai_dc:dc xmlns:oai_dc=""http://www.openarchives.org/OAI/2.0/oai_dc/"" xmlns:dc=""http://purl.org/dc/elements/1.1/"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd"">\n  <dc:title>Eichendorff und Calderons Autos sacramentales</dc:title>\n  <dc:creator>Kosch, Wilhelm (1879-1960)</dc:creator>\n  <dc:type>Beitrag</dc:type>\n  <dc:type>Aufsatz</dc:type>\n  <dc:type>Band</dc:type>\n  <dc: (...)"
-AK,exportMODS,string,Datensatz im MODS-Format,1741354,96 %,1741354,1741354,"<mods xmlns:xlink=""http://www.w3.org/1999/xlink"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xmlns=""http://www.loc.gov/mods/v3"" version=""3.8"" xsi:schemaLocation=""http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd"">\n  <titleInfo>\n    <title>Der Heimkehrer</title>\n    <subTitle>[Funkerzählung]</subTitle>\n  </titleInfo>\n  <name type=""personal"">\n    <namePart>Schuster, Emil (1921-)</namePart>\n    <nameIdentifier type=""gnd"">1043730095</nameIdentifier>\n    < (...)"
-AK,exportRIS,string,Datensatz im RIS-Format,1741354,96 %,1741354,1741354,"TY  - GEN\nA2  - Goethe, Johann Wolfgang von\nA2  - Kittler, Friedrich A.\nAU  - Kittler, Friedrich A.\nDA  - 1999\nID  - AK00072106\nKW  - Wirkung auf Personen, Gruppen, Institutionen / Einzelne\nKW  - Die Stimme des Autors\nKW  - Goethe, Johann Wolfgang von (1749-1832)\nKW  - Kittler, Friedrich A. (1943-2011)\nLA  - Deutsch\nM2  - Audio-CD\nM2  - Beitrag\nM3  - Aufsatz\nN1  - Umfang: 4 Min.\nNV  - (1999)\nPY  - 1999\nTI  - Amtliche Schriften zur Abschaffung des Formelwesens\nT3  - Mein Goethe  (...)"
-AK,extent,text,,647253,36 %,647253,71824,3 Blatt
-AK,extentFormat,text,,16059,1 %,16059,1491,8
-AK,extentIllustrations_mv,texts,,184174,10 %,184192,3432,['Ill.']
-AK,extentSupplements,text,,14034,1 %,14034,3283,1 Faltblatt
-AK,filterAuthority_mv,strings,Facette Personen und Körperschaften,1538973,85 %,2746036,347982,"['Kracauer, Siegfried (1889-1966)']"
-AK,filterAuthorityRelation_mv,strings,Facette Personen und Körperschaften mit Relationen,1538973,85 %,2874982,399659,"['Kracauer, Siegfried (1889-1966)␝Von']"
-AK,filterAuthorityRole_mv,strings,Facette Personen und Körperschaften mit Funktionsbezeichnungen,1538973,85 %,2912901,532842,"['Kracauer, Siegfried (1889-1966)␝Verfasser/Urheber']"
+AK,displayName,text,Zweite Zeile der Trefferliste gebildet aus Personen und Körperschaften,1502784,83 %,1502784,448247,"Kracauer, Siegfried (1889-1966)"
+AK,edition,string,,166552,9 %,166552,31887,1. Aufl.
+AK,editionNormalized,string,,172967,10 %,172967,5767,1
+AK,exportDC,string,Datensatz im DC-Format,1741464,96 %,1741464,1741464,"<oai_dc:dc xmlns:oai_dc=""http://www.openarchives.org/OAI/2.0/oai_dc/"" xmlns:dc=""http://purl.org/dc/elements/1.1/"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd"">\n  <dc:title>Vorschule der Aesthetik : nebst einigen Vorlesungen in Leipzig über die Parteien der Zeit. - 2.</dc:title>\n  <dc:creator>Richter, Johann Paul Friedrich (1763-1825)</dc:creator>\n  <dc:contributor>Wolfskehl (...)"
+AK,exportMODS,string,Datensatz im MODS-Format,1741464,96 %,1741464,1741464,"<mods xmlns:xlink=""http://www.w3.org/1999/xlink"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xmlns=""http://www.loc.gov/mods/v3"" version=""3.8"" xsi:schemaLocation=""http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd"">\n  <titleInfo>\n    <title>Moskau</title>\n  </titleInfo>\n  <name type=""personal"">\n    <namePart>Celan, Paul (1920-1970)</namePart>\n    <nameIdentifier type=""gnd"">118519859</nameIdentifier>\n    <namePart type=""date"">1920-11-23 — 1970-04-20</name (...)"
+AK,exportRIS,string,Datensatz im RIS-Format,1741464,96 %,1741464,1741464,"TY  - GEN\nAU  - Werfel, Franz\nDA  - 1918\nID  - AK00775627\nM2  - Beitrag\nM3  - Prosa\nM3  - Aufsatz\nNV  - (1918), Seite 36-47\nPY  - 1918\nTI  - Blasphemie eines Irren\nT3  - Die neue Dichtung : ein Almanach\nUR  - https://www.dla-marbach.de/find/opac/id/AK00775627/\nER  -"
+AK,extent,text,,647336,36 %,647336,71832,3 Blatt
+AK,extentFormat,text,,16071,1 %,16071,1491,8
+AK,extentIllustrations_mv,texts,,184187,10 %,184205,3429,['Ill.']
+AK,extentSupplements,text,,14041,1 %,14041,3283,1 Faltblatt
+AK,filterAuthority_mv,strings,Facette Personen und Körperschaften,1539073,85 %,2746372,348005,"['Kracauer, Siegfried (1889-1966)']"
+AK,filterAuthorityRelation_mv,strings,Facette Personen und Körperschaften mit Relationen,1539073,85 %,2875346,399684,"['Kracauer, Siegfried (1889-1966)␝Von']"
+AK,filterAuthorityRole_mv,strings,Facette Personen und Körperschaften mit Funktionsbezeichnungen,1539073,85 %,2913277,532885,"['Kracauer, Siegfried (1889-1966)␝Verfasser/Urheber']"
 AK,filterBibliography_mv,strings,Facette Bibliographie,12087,1 %,12109,21,['Döblin-Bibliographie']
-AK,filterCollection_mv,strings,Facette Sammlung,129489,7 %,157776,429,['G:Tucholsky-Archiv (Marbacher Forschungsbibliothek)']
-AK,filterDatePoint_mv,datepoints,Facette Zeit (Zeitpunkte),1710884,94 %,1837321,20007,['1988-01-01T00:00:00Z']
-AK,filterDateRange_mv,dateranges,Facette Zeit (Zeiträume),1710884,94 %,1837520,20892,['1988']
-AK,filterDigital,boolean,Filter Digital,58588,3 %,58588,1,True
-AK,filterFormContent_mv,strings,Facette Form und Inhalt,1213738,67 %,1707838,397,['Aufsatz']
-AK,filterLanguage_mv,strings,Facette Sprache,912427,50 %,972552,175,['Deutsch']
-AK,filterLanguageType_mv,strings,Facette Sprache mit Typ,912427,50 %,978460,283,['Deutsch␝Original']
-AK,filterLocation_mv,strings,Facette Ort,669858,37 %,843319,20048,['Berlin']
-AK,filterLocationType_mv,strings,Facette Ort mit Typ,669858,37 %,846981,21713,['Berlin␝Erscheinungsort']
-AK,filterMedium_mv,strings,Facette Sammlung,1686978,93 %,1827218,35,['Beitrag']
-AK,filterRecent,daterange,Facette Neu im Katalog,1815645,100 %,1815645,10540,2010-07-04
-AK,filterSource,string,Facette Datenbestand,1815722,100 %,1815722,2,Bibliotheksmaterialien
-AK,filterSubject_mv,strings,Facette Thema,748013,41 %,1920398,105798,['Kunst / Einzelne Künstler']
-AK,filterType_mv,strings,Facette Medientyp,1815722,100 %,1815722,6,Gedrucktes
-AK,genreOther_mv,texts,,416279,23 %,445003,390,['Erzählende Prosa']
-AK,gnd_id_mv,strings,GND-Nummer für Werktitel extrahiert aus vendor_id_mv / vendor_type_mv,51543,3 %,51545,51525,['1160211973']
-AK,headword_mv,texts,,39526,2 %,45399,27682,['sämtliche']
-AK,id,string,,1815722,100 %,1815722,1815722,AK01897229
-AK,identifier_id_mv,strings,,1033851,57 %,1748720,1645293,"['00,L01']"
-AK,identifier_type_mv,strings,,1030776,57 %,1745618,74,['572y']
+AK,filterCollection_mv,strings,Facette Sammlung,129562,7 %,157871,429,['G:Tucholsky-Archiv (Marbacher Forschungsbibliothek)']
+AK,filterDatePoint_mv,datepoints,Facette Zeit (Zeitpunkte),1710996,94 %,1837450,20019,['1988-01-01T00:00:00Z']
+AK,filterDateRange_mv,dateranges,Facette Zeit (Zeiträume),1710996,94 %,1837649,20904,['1988']
+AK,filterDigital,boolean,Filter Digital,58608,3 %,58608,1,True
+AK,filterFormContent_mv,strings,Facette Form und Inhalt,1213832,67 %,1707993,397,['Aufsatz']
+AK,filterLanguage_mv,strings,Facette Sprache,912526,50 %,972654,175,['Deutsch']
+AK,filterLanguageType_mv,strings,Facette Sprache mit Typ,912526,50 %,978562,283,['Deutsch␝Original']
+AK,filterLocation_mv,strings,Facette Ort,669926,37 %,843394,20050,['Berlin']
+AK,filterLocationType_mv,strings,Facette Ort mit Typ,669926,37 %,847056,21716,['Berlin␝Erscheinungsort']
+AK,filterMedium_mv,strings,Facette Sammlung,1687071,93 %,1827338,35,['Beitrag']
+AK,filterRecent,daterange,Facette Neu im Katalog,1815760,100 %,1815760,10541,2010-07-04
+AK,filterSource,string,Facette Datenbestand,1815837,100 %,1815837,2,Bibliotheksmaterialien
+AK,filterSubject_mv,strings,Facette Thema,748038,41 %,1920470,105801,['Kunst / Einzelne Künstler']
+AK,filterType_mv,strings,Facette Medientyp,1815837,100 %,1815837,6,Gedrucktes
+AK,genreOther_mv,texts,,416348,23 %,445080,390,['Erzählende Prosa']
+AK,gnd_id_mv,strings,GND-Nummer für Werktitel extrahiert aus vendor_id_mv / vendor_type_mv,51549,3 %,51551,51531,['107038044X']
+AK,headword_mv,texts,,39529,2 %,45402,27683,['sämtliche']
+AK,id,string,,1815837,100 %,1815837,1815837,AK01071636
+AK,identifier_id_mv,strings,,1033874,57 %,1748736,1645303,"['00,L01']"
+AK,identifier_type_mv,strings,,1030799,57 %,1745634,74,['572y']
 AK,index,text,,774,0 %,774,753,Index in: Répertoire international de la presse musicale
-AK,inventory,text,,6174,0 %,6174,5507,Bd 1.2. (1987)
-AK,isbn_mv,strings,,280955,15 %,354648,294493,"['3-598-50924-3', '3-598-50017-3', '3-598-50050-5', '3-598-50055-6']"
-AK,ismn_mv,strings,,229,0 %,242,241,['979-8-7817-9247-4']
+AK,inventory,text,,6170,0 %,6170,5503,Bd 1.2. (1987)
+AK,isbn_mv,strings,,280983,15 %,354660,294505,"['3-598-50924-3', '3-598-50017-3', '3-598-50050-5', '3-598-50055-6']"
+AK,ismn_mv,strings,,230,0 %,243,242,['979-10-304-1683-1']
 AK,issn_mv,strings,,7407,0 %,8053,7453,['0931-7961']
-AK,item_accessionNumber_mv,strings,aus AU accessionNumber,581167,32 %,652716,577799,['91.4636;0']
-AK,item_broadcastDate_mv,strings,aus AU broadcastDate,74859,4 %,74981,19561,['1977']
-AK,item_broadcastStation_mv,texts,aus AU broadcastStation,73829,4 %,73942,637,['SWR 2']
-AK,item_callNumberCollection_mv,texts,aus AU callNumberCollection_mv getrennt mit ␝ (U+241D),124990,7 %,184481,378,"['G:Wolfskehl, Karl (Virtuelle Bibliothek Kiechlinsbergen 1937)␝G:Wolfskehl, Karl (Virtuelle Rekonstruktion des Buchbesitzes)']"
-AK,item_callNumberItem_mv,strings,aus AU callNumberItem,876052,48 %,952109,129972,['Y']
-AK,item_callNumberItemSuffix_mv,strings,aus AU callNumberItemSuffix,167126,9 %,192624,52464,['Teils.']
-AK,item_callNumberReadingRoom_mv,strings,aus AU callNumberReadingRoom,19957,1 %,24526,2372,['MS:1A/004-006']
-AK,item_classification_display_mv,texts,aus AU classification_display_mv getrennt mit ␝ (U+241D),57462,3 %,85565,30371,"['1937 / Kiechlinsbergen / Wolfskehl, Karl␝1937 / 1938 / Berlin / Schocken, Salman␝1938 / Jerusalem / Schockenbibliothek']"
-AK,item_classification_id_mv,strings,aus AU classification_id_mv getrennt mit ␝ (U+241D),57462,3 %,85565,30396,['SE00239168␝SE00239169␝SE00241087']
-AK,item_collection_display_mv,texts,aus AU collection_display_mv getrennt mit ␝ (U+241D),129489,7 %,189347,448,"['G:Wolfskehl, Karl (Virtuelle Bibliothek Kiechlinsbergen 1937) - [Geschlossener Bestand der Bibliothek, Nachlass]␝G:Wolfskehl, Karl (Virtuelle Rekonstruktion des Buchbesitzes) - [Geschlossener Bestand der Bibliothek, Nachlass]']"
-AK,item_collection_id_mv,strings,aus AU collection_id_mv getrennt mit ␝ (U+241D),129489,7 %,189347,448,['BF00042676␝BF00042464']
-AK,item_corporationAt_display_mv,texts,aus AU corporationAt_display_mv getrennt mit ␝ (U+241D),25774,1 %,39140,380,['Schockenbibliothek']
-AK,item_corporationAt_id_mv,strings,aus AU corporationAt_id_mv getrennt mit ␝ (U+241D),25774,1 %,39140,380,['KS00134857']
+AK,item_accessionNumber_mv,strings,aus AU accessionNumber,581228,32 %,652810,577884,['91.4636;0']
+AK,item_broadcastDate_mv,strings,aus AU broadcastDate,74876,4 %,74998,19573,['1977']
+AK,item_broadcastStation_mv,texts,aus AU broadcastStation,73846,4 %,73959,637,['SWR 2']
+AK,item_callNumberCollection_mv,texts,aus AU callNumberCollection_mv getrennt mit ␝ (U+241D),125058,7 %,184586,378,"['G:Wolfskehl, Karl (Virtuelle Bibliothek Kiechlinsbergen 1937)␝G:Wolfskehl, Karl (Virtuelle Rekonstruktion des Buchbesitzes)']"
+AK,item_callNumberItem_mv,strings,aus AU callNumberItem,876144,48 %,952234,129999,['Y']
+AK,item_callNumberItemSuffix_mv,strings,aus AU callNumberItemSuffix,167143,9 %,192661,52466,['Teils.']
+AK,item_callNumberReadingRoom_mv,strings,aus AU callNumberReadingRoom,19959,1 %,24528,2372,['MS:1A/004-006']
+AK,item_classification_display_mv,texts,aus AU classification_display_mv getrennt mit ␝ (U+241D),57464,3 %,85568,30372,"['1937 / Kiechlinsbergen / Wolfskehl, Karl␝1937 / 1938 / Berlin / Schocken, Salman␝1938 / Jerusalem / Schockenbibliothek']"
+AK,item_classification_id_mv,strings,aus AU classification_id_mv getrennt mit ␝ (U+241D),57464,3 %,85568,30397,['SE00239168␝SE00239169␝SE00241087']
+AK,item_collection_display_mv,texts,aus AU collection_display_mv getrennt mit ␝ (U+241D),129562,7 %,189456,448,"['G:Wolfskehl, Karl (Virtuelle Bibliothek Kiechlinsbergen 1937) - [Geschlossener Bestand der Bibliothek, Nachlass]␝G:Wolfskehl, Karl (Virtuelle Rekonstruktion des Buchbesitzes) - [Geschlossener Bestand der Bibliothek, Nachlass]']"
+AK,item_collection_id_mv,strings,aus AU collection_id_mv getrennt mit ␝ (U+241D),129562,7 %,189456,448,['BF00042676␝BF00042464']
+AK,item_corporationAt_display_mv,texts,aus AU corporationAt_display_mv getrennt mit ␝ (U+241D),25774,1 %,39143,380,['Schockenbibliothek']
+AK,item_corporationAt_id_mv,strings,aus AU corporationAt_id_mv getrennt mit ␝ (U+241D),25774,1 %,39143,380,['KS00134857']
 AK,item_digitalObject_accessLevel_mv,strings,aus AU digitalObject_accessLevel_mv getrennt mit ␝ (U+241D),152,0 %,246,4,['public']
 AK,item_digitalObject_display_mv,texts,aus AU digitalObject_display_mv getrennt mit ␝ (U+241D),152,0 %,246,5,['Digitalisat: Zugang']
 AK,item_digitalObject_fileExtension_mv,strings,aus AU digitalObject_fileExtension_mv getrennt mit ␝ (U+241D),3,0 %,14,3,"['pdf', '␣', '␣', '␣', '␣', '␣']"
@@ -110,141 +110,141 @@ AK,item_digitalObject_id_mv,strings,aus AU digitalObject_id_mv getrennt mit ␝ 
 AK,item_digitalObject_license_mv,strings,aus AU digitalObject_license_mv getrennt mit ␝ (U+241D),149,0 %,232,2,['CC0']
 AK,item_digitalObject_licenseNote_mv,texts,aus AU digitalObject_licenseNote_mv getrennt mit ␝ (U+241D),???,???,???,???,???
 AK,item_digitalObject_thumbnail_mv,strings,aus AU digitalObject_thumbnail_mv getrennt mit ␝ (U+241D),150,0 %,238,153,"['https://digital.dla-marbach.de/viewer/api/v1/records/AU00380415/files/images/AU00380415_0001.tif/full/!480,480/0/default.jpg', '␣']"
-AK,item_display_mv,texts,aus AU display,883326,49 %,959616,954556,['I. Gedichte']
-AK,item_enveloped_mv,booleans,aus AU enveloped,62201,3 %,71209,2,['true']
-AK,item_id_mv,strings,,883326,49 %,959616,959616,['AU00023760']
-AK,item_location_mv,texts,aus AU location_mv getrennt mit ␝ (U+241D),878164,48 %,954453,27,['Bibliotheksmagazin']
-AK,item_note_mv,texts,aus AU note,103719,6 %,144594,62929,['Kopie']
+AK,item_display_mv,texts,aus AU display,883419,49 %,959742,954682,['I. Gedichte']
+AK,item_enveloped_mv,booleans,aus AU enveloped,62216,3 %,71238,2,['true']
+AK,item_id_mv,strings,,883419,49 %,959742,959742,['AU00070062']
+AK,item_location_mv,texts,aus AU location_mv getrennt mit ␝ (U+241D),878256,48 %,954578,27,['Bibliotheksmagazin']
+AK,item_note_mv,texts,aus AU note,103750,6 %,144654,62953,['Kopie']
 AK,item_noteOther_mv,texts,aus AU noteOther_mv getrennt mit ␝ (U+241D),6253,0 %,11284,2719,['BKSigel:RL']
 AK,item_noteProvenance_mv,texts,aus AU noteProvenance_type_mv und noteProvenance_text_mv,18853,1 %,28277,9071,['Sammlungsbezogener Suchbegriff: Koselleck-Schlagwort-Notiz']
-AK,item_personAt_display_mv,texts,aus AU personAt_display_mv getrennt mit ␝ (U+241D),103387,6 %,154335,3686,"['Koselleck, Reinhart (1923-2006)']"
-AK,item_personAt_id_mv,strings,aus AU personAt_id_mv getrennt mit ␝ (U+241D),103387,6 %,154335,3686,['PE00000144']
-AK,item_provenance_mv,booleans,aus AU provenance,121706,7 %,178480,2,['true']
-AK,item_supplements_id_mv,strings,zugeordnete Materialien aus BI und HS über Exemplarsätze getrennt mit ␝ (U+241D),15892,1 %,26287,16633,"['␣', 'HS00817627']"
-AK,item_usageRestriction_mv,texts,aus AU usageRestriction,883257,49 %,959547,5,['benutzbar']
-AK,item_usageRestrictionNote_mv,texts,aus AU usageRestrictionNote,88844,5 %,117947,14,['bedingt benutzbar\nBitte wenden Sie sich an die Auskunft der Bibliothek.\nE-Mail: bibliothek@dla-marbach.de\nTelefon: +49 7144 848 317']
+AK,item_personAt_display_mv,texts,aus AU personAt_display_mv getrennt mit ␝ (U+241D),103456,6 %,154440,3686,"['Koselleck, Reinhart (1923-2006)']"
+AK,item_personAt_id_mv,strings,aus AU personAt_id_mv getrennt mit ␝ (U+241D),103456,6 %,154440,3686,['PE00000144']
+AK,item_provenance_mv,booleans,aus AU provenance,121718,7 %,178503,2,['true']
+AK,item_supplements_id_mv,strings,zugeordnete Materialien aus BI und HS über Exemplarsätze getrennt mit ␝ (U+241D),15896,1 %,26291,16637,['HS01142016']
+AK,item_usageRestriction_mv,texts,aus AU usageRestriction,883350,49 %,959673,5,['benutzbar']
+AK,item_usageRestrictionNote_mv,texts,aus AU usageRestrictionNote,88895,5 %,118033,14,['bedingt benutzbar\nBitte wenden Sie sich an die Auskunft der Bibliothek.\nE-Mail: bibliothek@dla-marbach.de\nTelefon: +49 7144 848 317']
 AK,item_virtualRecording_mv,texts,aus AU virtualRecording getrennt mit ␝ (U+241D),1295,0 %,1566,1180,['Auflage der Ausgabe nicht ermittelbar']
 AK,journalIssue_display_mv,texts,aus AK display,3235,0 %,3235,684,"Hesperus : encyclopädische Zeitschrift für gebildete Leser. - (1816), H.1-5 = Nr.1-30 [Jg.unvollst.]"
 AK,journalIssue_id_mv,strings,,3235,0 %,3235,684,AK00124565
-AK,language_mv,texts,,912610,50 %,936227,183,['Deutsch']
-AK,languageOriginal_mv,texts,,41892,2 %,42767,168,['Deutsch']
+AK,language_mv,texts,,912709,50 %,936326,183,['Deutsch']
+AK,languageOriginal_mv,texts,,41895,2 %,42770,168,['Deutsch']
 AK,linkCommonsImage_file_mv,strings,aus lobid-gnd depiction und Wikidata P18,1446,0 %,1568,1542,['Plato%20Silanion%20Musei%20Capitolini%20MC1377.jpg']
 AK,linkCommonsImage_rights_mv,strings,generiert aus Wikimedia Commons Artist/License,1446,0 %,1568,1032,['Wikimedia Commons | Public domain']
-AK,linkFilmportal_mv,strings,aus lobid-gnd sameAs:filmportal und Wikidata P2639,452,0 %,452,452,5a56b7c270254cb698d5ff15f7dd6844
+AK,linkFilmportal_mv,strings,aus lobid-gnd sameAs:filmportal und Wikidata P2639,452,0 %,452,452,af152a00d35541f1b5d262b97a1c6f24
 AK,linkWikidata,string,aus lobid-gnd,7444,0 %,7444,7436,Q766086
 AK,linkWikidataWebsite_mv,strings,aus Wikidata P856,127,0 %,149,148,['https://qualityland.de/']
 AK,linkWikipedia,string,aus lobid-gnd sameAs:dewiki,???,???,???,???,???
 AK,note,text,,752,0 %,752,604,Gedicht
 AK,noteBibliography_mv,texts,,12087,1 %,12109,21,['Döblin-Bibliographie']
-AK,noteContent_mv,texts,,44385,2 %,44385,20935,Photo
-AK,noteExplanatory_text_mv,texts,,21158,1 %,33842,21330,['Werktitel als Wissensraum']
-AK,noteExplanatory_type_mv,strings,,21122,1 %,33806,21,['Geschichte des Werks']
-AK,noteFootnote_text_mv,texts,,251509,14 %,344795,184839,['In Fraktur']
-AK,noteFootnote_type_mv,strings,,251509,14 %,344795,123,['501']
+AK,noteContent_mv,texts,,44382,2 %,44382,20932,Photo
+AK,noteExplanatory_text_mv,texts,,21158,1 %,33841,21329,['Werktitel als Wissensraum']
+AK,noteExplanatory_type_mv,strings,,21122,1 %,33805,21,['Geschichte des Werks']
+AK,noteFootnote_text_mv,texts,,251526,14 %,344820,184855,['In Fraktur']
+AK,noteFootnote_type_mv,strings,,251526,14 %,344820,123,['501']
 AK,noteRemark_text_mv,texts,,10290,1 %,22989,11516,['Bibl. Sander']
 AK,noteRemark_type_mv,strings,,10268,1 %,22967,11,"['Inhalt', 'Bibliografischer Nachweis']"
 AK,noteRequirements_mv,texts,,550,0 %,673,559,['Acrobat-Reader']
-AK,parent_display_mv,texts,aus AK display,1340353,74 %,1462979,98833,['[Jugend <München>] Jugend : Münchner illustrierte Wochenschrift für Kunst und Leben']
-AK,parent_displayAddition1_mv,texts,aus AK displayAddition1,1339845,74 %,1462469,70635,"['München : Verl. d. Jugend, 1.1896 - 45.1940,13; damit Ersch. eingest..']"
-AK,parent_id_mv,strings,,1340353,74 %,1462979,103468,['AK00006781']
-AK,parent_titleResponsability_mv,texts,aus AK titleResponsability,812730,45 %,911740,43223,['Hrsg.: Georg Hirth. Red.: Fritz von Ostini']
-AK,parent_type_mv,strings,,1100566,61 %,1223113,12,"['Teil einer fortlaufenden Zusammenstellung, Aufsatz (z.B. Zeitschrift)']"
+AK,parent_display_mv,texts,aus AK display,1340436,74 %,1463065,98842,['[Jugend <München>] Jugend : Münchner illustrierte Wochenschrift für Kunst und Leben']
+AK,parent_displayAddition1_mv,texts,aus AK displayAddition1,1339928,74 %,1462555,70647,"['München : Verl. d. Jugend, 1.1896 - 45.1940,13; damit Ersch. eingest..']"
+AK,parent_id_mv,strings,,1340436,74 %,1463065,103479,['AK00006781']
+AK,parent_titleResponsability_mv,texts,aus AK titleResponsability,812766,45 %,911779,43230,['Hrsg.: Georg Hirth. Red.: Fritz von Ostini']
+AK,parent_type_mv,strings,,1100633,61 %,1223183,12,"['Teil einer fortlaufenden Zusammenstellung, Aufsatz (z.B. Zeitschrift)']"
 AK,parentIssueDate,daterange,,4584,0 %,4584,3236,1928-08-10
 AK,parentIssueNumber,string,,79519,4 %,79519,2839,1
-AK,parentIssuePage,string,,162107,9 %,162107,26286,Seite 1
+AK,parentIssuePage,string,,162108,9 %,162108,26286,Seite 1
 AK,parentIssueVolume,string,,1629,0 %,1629,337,2
 AK,parentIssueYear,string,,13411,1 %,13411,1362,2005
 AK,parentIssueYearVolume,string,,68163,4 %,68163,529,32
-AK,parentTitleOriginal_mv,texts,,179843,10 %,186968,152005,['Neue Bücher']
-AK,parentVolume_mv,strings,,268381,15 %,280564,79003,['1']
-AK,parentVolumeNormalized_mv,strings,,270405,15 %,282892,63595,['11']
-AK,parentVolumeTotal,string,,773027,43 %,773027,582580,(2006)
-AK,personAbout_display_mv,texts,aus PE display,491084,27 %,587078,42276,"['Goethe, Johann Wolfgang von (1749-1832)']"
-AK,personAbout_id_mv,strings,,491084,27 %,587078,42285,['PE00000863']
-AK,personBy_creator_mv,strings,,1483973,82 %,2050204,3,['creator']
-AK,personBy_display_mv,texts,aus PE display,1483994,82 %,2050230,302693,"['Kracauer, Siegfried (1889-1966)']"
-AK,personBy_id_mv,strings,,1483994,82 %,2050230,304095,['PE00003459']
-AK,personBy_role_mv,strings,,1482979,82 %,2049099,57,['Verfasser/Urheber']
-AK,publicationHistory,text,,24804,1 %,24804,19099,Band 1-
-AK,publisher_display_mv,texts,aus KS display,558158,31 %,572096,36911,['Suhrkamp']
-AK,publisher_id_mv,strings,,558158,31 %,572096,39957,['KS00000156']
-AK,publisherOriginalLocation_mv,texts,,639033,35 %,661097,23935,['Berlin']
-AK,publisherOriginalText_mv,texts,,595159,33 %,615044,89740,['Suhrkamp']
-AK,reference_text_mv,texts,,27027,1 %,40442,7165,['DNB']
-AK,reference_type_mv,strings,,27005,1 %,40414,9,['positiv']
+AK,parentTitleOriginal_mv,texts,,179864,10 %,186989,152008,['Neue Bücher']
+AK,parentVolume_mv,strings,,268412,15 %,280595,79001,['1']
+AK,parentVolumeNormalized_mv,strings,,270436,15 %,282923,63595,['11']
+AK,parentVolumeTotal,string,,773039,43 %,773039,582581,(2006)
+AK,personAbout_display_mv,texts,aus PE display,491107,27 %,587108,42277,"['Goethe, Johann Wolfgang von (1749-1832)']"
+AK,personAbout_id_mv,strings,,491107,27 %,587108,42286,['PE00000863']
+AK,personBy_creator_mv,strings,,1484067,82 %,2050446,3,['creator']
+AK,personBy_display_mv,texts,aus PE display,1484088,82 %,2050472,302714,"['Kracauer, Siegfried (1889-1966)']"
+AK,personBy_id_mv,strings,,1484088,82 %,2050472,304117,['PE00003459']
+AK,personBy_role_mv,strings,,1483073,82 %,2049341,57,['Verfasser/Urheber']
+AK,publicationHistory,text,,24806,1 %,24806,19101,Band 1-
+AK,publisher_display_mv,texts,aus KS display,558226,31 %,572164,36913,['Suhrkamp']
+AK,publisher_id_mv,strings,,558226,31 %,572164,39960,['KS00000156']
+AK,publisherOriginalLocation_mv,texts,,639101,35 %,661167,23938,['Berlin']
+AK,publisherOriginalText_mv,texts,,595228,33 %,615114,89745,['Suhrkamp']
+AK,reference_text_mv,texts,,27032,1 %,40449,7170,['DNB']
+AK,reference_type_mv,strings,,27010,1 %,40421,9,['positiv']
 AK,relation_comment_mv,texts,,210,0 %,824,45,['Enthält']
-AK,relation_id_mv,strings,,60795,3 %,90826,54897,['AK00121480']
-AK,relation_text_mv,texts,,61108,3 %,91183,55396,"['Kirsch, Sarah (1935-2013). Schwanenliebe (Zusammenstellung : 2001)']"
-AK,relation_type_mv,strings,,61138,3 %,91214,195,['Rezension von']
-AK,schemaVersion,string,,1815722,100 %,1815722,1,1.0.0
+AK,relation_id_mv,strings,,60814,3 %,90847,54913,['AK00121480']
+AK,relation_text_mv,texts,,61127,3 %,91204,55412,"['Kirsch, Sarah (1935-2013). Schwanenliebe (Zusammenstellung : 2001)']"
+AK,relation_type_mv,strings,,61157,3 %,91235,195,['Rezension von']
+AK,schemaVersion,string,,1815837,100 %,1815837,1,1.0.0
 AK,scholarlyPublication_date_mv,texts,,2817,0 %,2854,143,['2015']
 AK,scholarlyPublication_location_mv,texts,,21930,1 %,21991,828,['München']
 AK,scholarlyPublication_text_mv,texts,,2928,0 %,2967,659,['Univ.']
 AK,scholarlyPublication_type_mv,strings,,2944,0 %,2983,43,['Dissertation']
-AK,searchBoost,float,Gewichtung Relevanzranking,1815722,100 %,1815722,2,1
-AK,searchClassification_id_mv,strings,Suche nach Systematik (Identnummer) in erweiterter Suche,796723,44 %,1250409,232815,"['SE00239168', 'SE00239169', 'SE00241087']"
-AK,searchCollectionCreator_display_mv,texts,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),129489,7 %,189363,385,"['Jünger, Ernst (1895-1998)']"
-AK,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),129489,7 %,189363,385,['PE00001233']
-AK,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,1710884,94 %,1917728,39560,['1988']
-AK,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,1577555,87 %,3613462,460192,['PE00003977']
-AK,searchEntityScore,int,Anzahl der Verweise auf den Normdatensatz,74368,4 %,74368,255,3
-AK,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,1538973,85 %,2746036,332241,"['Kracauer, Siegfried']"
-AK,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",467598,26 %,554451,49470,"['Goethe, Johann Wolfgang von']"
-AK,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",120140,7 %,209726,14335,"['Wolfskehl, Karl', 'Schocken, Salman', 'Schockenbibliothek']"
-AK,searchNameBy_mv,texts,"Personen/Körperschaften mit Relation ""Von"" für erweiterte Suche",1500900,83 %,2068842,304602,"['Kracauer, Siegfried']"
-AK,searchNameTo_mv,texts,"Personen/Körperschaften mit Relation ""An"" für erweiterte Suche",33421,2 %,40182,14280,"['Jünger, Ernst']"
-AK,searchSuggestPayload,string,ID und Anzeigetitel für Suggester (Trennzeichen: ␝),74368,4 %,74368,74368,"AK01699344␝Omasta, Michael (1964-). Peter Lorre - ein Fremder im Paradies (Zusammenstellung : 2004)"
-AK,searchSuggestTerm_mv,strings,Suchbegriffe für Suggester,74368,4 %,134782,133353,"['Kracauer, Siegfried (1889-1966). Ginster (1928)']"
-AK,searchVariant_mv,texts,"Verweisungsformen verknüpfter Personen, Körperschaften und Werke",1139573,63 %,14817726,329115,"['Goethe, Johann Wolfgang', 'Gete, Iogann W.', 'Goethe, Johann W.', 'Gëte, Iogann V.', 'Goethe, Wolfgang von', 'Goethius, ...', 'Goethe, Volfgango', 'Goethe, Johan Wolphgang', 'Gete, Johan Volfgang', 'Goethe, Johann Wolfgang', 'Göthe, J. W.', 'Goethe, Johann W. von']"
-AK,source,string,,1815722,100 %,1815722,1,AK
-AK,statusCataloging,string,,857057,47 %,857057,10,"f-fertig, i-fertig"
-AK,statusEditing,string,,1638640,90 %,1638640,13,Retrokonversion
+AK,searchBoost,float,Gewichtung Relevanzranking,1815837,100 %,1815837,2,1
+AK,searchClassification_id_mv,strings,Suche nach Systematik (Identnummer) in erweiterter Suche,796750,44 %,1250444,232820,"['SE00239168', 'SE00239169', 'SE00241087']"
+AK,searchCollectionCreator_display_mv,texts,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),129562,7 %,189468,385,"['Jünger, Ernst (1895-1998)']"
+AK,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),129562,7 %,189468,385,['PE00001233']
+AK,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,1710996,94 %,1917874,39584,['1988']
+AK,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,1577658,87 %,3613896,460223,['PE00003977']
+AK,searchEntityScore,int,Anzahl der Verweise auf den Normdatensatz,74373,4 %,74373,255,3
+AK,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,1539073,85 %,2746372,332261,"['Kracauer, Siegfried']"
+AK,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",467621,26 %,554477,49470,"['Goethe, Johann Wolfgang von']"
+AK,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",120209,7 %,209820,14336,"['Wolfskehl, Karl', 'Schocken, Salman', 'Schockenbibliothek']"
+AK,searchNameBy_mv,texts,"Personen/Körperschaften mit Relation ""Von"" für erweiterte Suche",1500995,83 %,2069076,304621,"['Kracauer, Siegfried']"
+AK,searchNameTo_mv,texts,"Personen/Körperschaften mit Relation ""An"" für erweiterte Suche",33425,2 %,40192,14282,"['Jünger, Ernst']"
+AK,searchSuggestPayload,string,ID und Anzeigetitel für Suggester (Trennzeichen: ␝),74373,4 %,74373,74373,"AK00214838␝Mann, Klaus (1906-1949). Kind dieser Zeit (Autobiografie : 1932)"
+AK,searchSuggestTerm_mv,strings,Suchbegriffe für Suggester,74373,4 %,134789,133360,"['Kracauer, Siegfried (1889-1966). Ginster (1928)']"
+AK,searchVariant_mv,texts,"Verweisungsformen verknüpfter Personen, Körperschaften und Werke",1139665,63 %,14820383,329132,"['Goethe, Johann Wolfgang', 'Gete, Iogann W.', 'Goethe, Johann W.', 'Gëte, Iogann V.', 'Goethe, Wolfgang von', 'Goethius, ...', 'Goethe, Volfgango', 'Goethe, Johan Wolphgang', 'Gete, Johan Volfgang', 'Goethe, Johann Wolfgang', 'Göthe, J. W.', 'Goethe, Johann W. von']"
+AK,source,string,,1815837,100 %,1815837,1,AK
+AK,statusCataloging,string,,857154,47 %,857154,10,"f-fertig, i-fertig"
+AK,statusEditing,string,,1638743,90 %,1638743,13,Retrokonversion
 AK,statusJournalReview,string,,8276,0 %,8276,12,Zeitschriftenheft ausgewertet
-AK,subject_display_mv,texts,aus TH display,142514,8 %,180910,12768,['Berlin']
-AK,subject_id_mv,strings,,142514,8 %,180910,12785,['TH00000233']
-AK,subject_useTerm_mv,texts,aus TH useTerm_display_mv,19,0 %,19,15,Monaco- Monte Carlo
+AK,subject_display_mv,texts,aus TH display,142515,8 %,180911,12768,['Berlin']
+AK,subject_id_mv,strings,,142515,8 %,180911,12785,['TH00000233']
+AK,subject_useTerm_mv,texts,aus TH useTerm_display_mv,19,0 %,19,15,Drogobytsch
 AK,subject_usedFor_mv,texts,aus TH usedFor_display_mv,117846,6 %,887070,23465,"['Grossberlin', 'Groß-Berlin', 'Haupt- und Residenz-Stadt Berlin', 'Reichshauptstadt Berlin', 'Berlino', 'Berolino', 'Stadtgemeinde Berlin', 'Hauptstadt Berlin', 'Birlin', 'Barlin', 'Berolinon', 'Land Berlin', 'Coloniae Brandenburgicae', 'Berlinum', 'Verolino', 'Berolinum', 'Cölln an der Spree', 'Colonia Brandenburgica', 'Colonia Marchica', 'Cöln an der Spree', 'Berlin <1945-1948>', '""Besonderes Gebiet"" Berlin', 'Groß-Berlin']"
-AK,subjectOther_mv,texts,,158128,9 %,233880,161950,['Prosa ; Literatur ; Deutsch']
-AK,supplements_id_mv,strings,zugeordnete Materialien aus BI,99,0 %,109,109,['BI00002756']
+AK,subjectOther_mv,texts,,158131,9 %,233882,161950,['Prosa ; Literatur ; Deutsch']
+AK,supplements_id_mv,strings,zugeordnete Materialien aus BI,99,0 %,109,109,['BI00002632']
 AK,textualHolding_mv,texts,Bestandsangabe für Zeitschriften,14449,1 %,19917,19416,['Serie; Bestandsnachweis im AK']
-AK,title,text,,1815607,100 %,1815607,1646373,Gedichte
-AK,titleMain_text,text,,1542066,85 %,1542066,1123483,Gedichte
-AK,titleOther_language_mv,texts,,40950,2 %,72422,156,['Deutsch']
-AK,titleOther_text_mv,texts,,118884,7 %,175949,152629,['Werke']
-AK,titleOther_type_mv,strings,,118708,7 %,175757,33,['370n']
-AK,titleResponsability,text,,1371067,76 %,1371067,509301,Alfred Döblin
+AK,title,text,,1815721,100 %,1815721,1646467,Gedichte
+AK,titleMain_text,text,,1542160,85 %,1542160,1123545,Gedichte
+AK,titleOther_language_mv,texts,,40954,2 %,72426,156,['Deutsch']
+AK,titleOther_text_mv,texts,,118892,7 %,175964,152638,['Werke']
+AK,titleOther_type_mv,strings,,118716,7 %,175772,33,['370n']
+AK,titleResponsability,text,,1371147,76 %,1371147,509363,Alfred Döblin
 AK,titleResponsabilityFull,text,,3628,0 %,3628,3027,Oskar Pastior
 AK,titleShort,text,,173,0 %,173,169,MARC
-AK,titleSuffix,text,,772021,43 %,772021,473421,[Gedicht]
-AK,url,string,,1815722,100 %,1815722,1815722,https://www.dla-marbach.de/find/opac/id/AK00084628
-AK,usageRestrictionNote,text,Benutzungshinweis,168204,9 %,168204,5,"nicht benutzbar\nnur bibliographischer Nachweis, nicht im Bestand des DLA!"
-AK,vendor_id_mv,strings,,1125043,62 %,1203902,712936,['GEMEL. 20090818']
-AK,vendor_type_mv,strings,,1125033,62 %,1203892,21,['K10Plus-PPN']
-AK,website_description_mv,texts,,131450,7 %,152640,4940,['Inhaltsverzeichnis']
-AK,website_url_mv,strings,,138033,8 %,159888,143979,['http://www.munzinger.de/search/go/nr/inhalt.jsp?ausgabe=1890*']
-AK,work_display_mv,texts,aus AK display,70067,4 %,70067,28483,"Schiller, Friedrich von (1759-1805). Wilhelm Tell (Drama : 1804)"
-AK,work_id_mv,strings,,70067,4 %,70067,28594,AK00000039
-AK,workAbout_display_mv,texts,aus AK display,119293,7 %,138473,37216,"['Goethe, Johann Wolfgang von (1749-1832). Faust (Drama)']"
-AK,workAbout_id_mv,strings,,119293,7 %,138473,37338,['AK00032651']
-AK,workAbout_titleOther_text_mv,texts,aus AK titleOther_text_mv,76978,4 %,92003,10139,['Faust et le second Faust\nFausti']
-AK,workCompilation_display_mv,texts,aus AK display,6671,0 %,15027,7033,"['Tucholsky, Kurt (1890-1935). Rheinsberg (Erzählung : 1912)']"
-AK,workCompilation_id_mv,strings,,6671,0 %,15027,7040,['AK00035167']
-AU,accessionNumber,string,,631153,63 %,631153,577898,91.4636;0
-AU,broadcastDate,daterange,,74940,8 %,74940,19560,1977
-AU,broadcastStation,text,,73898,7 %,73898,636,SWR 2
-AU,callNumberCollection_mv,texts,,146573,15 %,159546,357,['G:Tucholsky-Archiv (Marbacher Forschungsbibliothek)']
-AU,callNumberItem,string,,952150,95 %,952150,129974,Y
-AU,callNumberItemSuffix,string,,178323,18 %,178323,52467,Teils.
-AU,callNumberReadingRoom,string,,20527,2 %,20527,2372,MS:1A/004-006
-AU,classification_display_mv,texts,aus SE display,61286,6 %,147936,34059,"['1937 / Kiechlinsbergen / Wolfskehl, Karl', '1937 / 1938 / Berlin / Schocken, Salman', '1938 / Jerusalem / Schockenbibliothek']"
-AU,classification_id_mv,strings,,61286,6 %,147936,34195,"['SE00239168', 'SE00239169', 'SE00241087']"
-AU,collection_display_mv,texts,aus BF display,151253,15 %,164055,429,"['G:Tucholsky-Archiv (Marbacher Forschungsbibliothek) - [Geschlossener Bestand der Bibliothek, Nachlass, Autorenbibliothek]']"
-AU,collection_id_mv,strings,,151253,15 %,164055,429,['BF00019580']
+AK,titleSuffix,text,,772042,43 %,772042,473426,[Gedicht]
+AK,url,string,,1815837,100 %,1815837,1815837,https://www.dla-marbach.de/find/opac/id/AK01040033
+AK,usageRestrictionNote,text,Benutzungshinweis,168215,9 %,168215,5,"nicht benutzbar\nnur bibliographischer Nachweis, nicht im Bestand des DLA!"
+AK,vendor_id_mv,strings,,1125109,62 %,1203969,713003,['GEMEL. 20090818']
+AK,vendor_type_mv,strings,,1125099,62 %,1203959,21,['K10Plus-PPN']
+AK,website_description_mv,texts,,131466,7 %,152659,4941,['Inhaltsverzeichnis']
+AK,website_url_mv,strings,,138049,8 %,159907,143998,['http://www.munzinger.de/search/go/nr/inhalt.jsp?ausgabe=1890*']
+AK,work_display_mv,texts,aus AK display,70084,4 %,70084,28489,"Schiller, Friedrich von (1759-1805). Wilhelm Tell (Drama : 1804)"
+AK,work_id_mv,strings,,70084,4 %,70084,28600,AK00000039
+AK,workAbout_display_mv,texts,aus AK display,119309,7 %,138489,37219,"['Goethe, Johann Wolfgang von (1749-1832). Faust (Drama)']"
+AK,workAbout_id_mv,strings,,119309,7 %,138489,37341,['AK00032651']
+AK,workAbout_titleOther_text_mv,texts,aus AK titleOther_text_mv,76988,4 %,92013,10139,['Faust et le second Faust\nFausti']
+AK,workCompilation_display_mv,texts,aus AK display,6674,0 %,15033,7033,"['Tucholsky, Kurt (1890-1935). Rheinsberg (Erzählung : 1912)']"
+AK,workCompilation_id_mv,strings,,6674,0 %,15033,7040,['AK00035167']
+AU,accessionNumber,string,,631247,63 %,631247,577983,91.4636;0
+AU,broadcastDate,daterange,,74957,8 %,74957,19572,1977
+AU,broadcastStation,text,,73915,7 %,73915,636,SWR 2
+AU,callNumberCollection_mv,texts,,146662,15 %,159635,357,['G:Tucholsky-Archiv (Marbacher Forschungsbibliothek)']
+AU,callNumberItem,string,,952275,95 %,952275,130001,Y
+AU,callNumberItemSuffix,string,,178349,18 %,178349,52469,Teils.
+AU,callNumberReadingRoom,string,,20529,2 %,20529,2372,MS:1A/004-006
+AU,classification_display_mv,texts,aus SE display,61288,6 %,147939,34060,"['1937 / Kiechlinsbergen / Wolfskehl, Karl', '1937 / 1938 / Berlin / Schocken, Salman', '1938 / Jerusalem / Schockenbibliothek']"
+AU,classification_id_mv,strings,,61288,6 %,147939,34195,"['SE00239168', 'SE00239169', 'SE00241087']"
+AU,collection_display_mv,texts,aus BF display,151348,15 %,164150,429,"['G:Tucholsky-Archiv (Marbacher Forschungsbibliothek) - [Geschlossener Bestand der Bibliothek, Nachlass, Autorenbibliothek]']"
+AU,collection_id_mv,strings,,151348,15 %,164150,429,['BF00019580']
 AU,confidential,boolean,,???,???,???,???,???
 AU,corporationAt_display_mv,texts,aus KS display,27664,3 %,27901,379,['Schockenbibliothek']
 AU,corporationAt_id_mv,strings,,27664,3 %,27901,379,['KS00134857']
-AU,dateCataloged,daterange,,997938,100 %,997938,7778,2021-04-15
-AU,dateModified,daterange,,997938,100 %,997938,7633,2021-04-15
+AU,dateCataloged,daterange,,998090,100 %,998090,7779,2021-04-15
+AU,dateModified,daterange,,998090,100 %,998090,7634,2021-04-15
 AU,digitalObject_accessLevel_mv,strings,aus MM accessLevel,155,0 %,156,3,['public']
 AU,digitalObject_display_mv,texts,aus MM display,155,0 %,156,5,['Digitalisat: Zugang']
 AU,digitalObject_fileExtension_mv,strings,aus MM fileExtension,3,0 %,4,3,['pdf']
@@ -253,142 +253,142 @@ AU,digitalObject_id_mv,strings,,155,0 %,156,155,['MM01562698']
 AU,digitalObject_license_mv,strings,aus MM license,152,0 %,152,1,CC0
 AU,digitalObject_licenseNote_mv,texts,aus MM license,???,???,???,???,???
 AU,digitalObject_thumbnail_mv,strings,aus MM thumbnail,153,0 %,154,153,"['https://digital.dla-marbach.de/viewer/api/v1/records/AU00380415/files/images/AU00380415_0001.tif/full/!480,480/0/default.jpg']"
-AU,display,text_normalized,Hauptbezeichnung,997938,100 %,997938,954669,ohne Titel
-AU,enveloped,boolean,,64984,7 %,64984,1,True
-AU,id,string,,997938,100 %,997938,997938,AU00369410
-AU,location_mv,texts,,954570,96 %,954570,26,Bibliotheksmagazin
-AU,manifestation_display,text,aus AK display,959625,96 %,959625,854213,Gedichte
-AU,manifestation_id,string,,959625,96 %,959625,883352,AK01600579
-AU,mediaNumber,string,,997925,100 %,997925,997924,AK004647723
-AU,note,text,,113511,11 %,113511,62937,Kopie
+AU,display,text_normalized,Hauptbezeichnung,998090,100 %,998090,954795,ohne Titel
+AU,enveloped,boolean,,65006,7 %,65006,1,True
+AU,id,string,,998090,100 %,998090,998090,AU00400492
+AU,location_mv,texts,,954695,96 %,954695,26,Bibliotheksmagazin
+AU,manifestation_display,text,aus AK display,959751,96 %,959751,854300,Gedichte
+AU,manifestation_id,string,,959751,96 %,959751,883445,AK01600579
+AU,mediaNumber,string,,998077,100 %,998077,998076,AK004647723
+AU,note,text,,113545,11 %,113545,62961,Kopie
 AU,noteOther_mv,texts,,6477,1 %,6477,2719,BKSigel:RL
 AU,noteProvenance_text_mv,texts,,19304,2 %,31957,9505,['Koselleck-Schlagwort-Notiz']
 AU,noteProvenance_type_mv,strings,,21251,2 %,33904,7,"['Inventar-Nummer', 'Sachgebiet']"
-AU,personAt_display_mv,texts,aus PE display,120717,12 %,152043,3682,"['Jünger, Ernst (1895-1998)']"
-AU,personAt_id_mv,strings,,120717,12 %,152043,3682,['PE00001233']
-AU,provenance,boolean,,140201,14 %,140201,1,True
-AU,schemaVersion,string,,997938,100 %,997938,1,1.0.0
-AU,searchBoost,float,Gewichtung Relevanzranking,997938,100 %,997938,1,0.1
-AU,source,string,,997938,100 %,997938,1,AU
-AU,statusItem,string,,997938,100 %,997938,4,Verfügbar
-AU,statusLoan,string,,997938,100 %,997938,7,Am Standort
-AU,url,string,,959625,96 %,959625,959625,https://www.dla-marbach.de/find/opac/id/AK01358087?tx_find_find[au]=AU00589595#tabaccess
-AU,usageRestriction,text,,997869,100 %,997869,5,benutzbar
-AU,usageRestrictionNote,text,Benutzungshinweis,96094,10 %,96094,13,bedingt benutzbar\nBitte wenden Sie sich an die Auskunft der Bibliothek.\nE-Mail: bibliothek@dla-marbach.de\nTelefon: +49 7144 848 317
+AU,personAt_display_mv,texts,aus PE display,120808,12 %,152134,3682,"['Jünger, Ernst (1895-1998)']"
+AU,personAt_id_mv,strings,,120808,12 %,152134,3682,['PE00001233']
+AU,provenance,boolean,,140214,14 %,140214,1,True
+AU,schemaVersion,string,,998090,100 %,998090,1,1.0.0
+AU,searchBoost,float,Gewichtung Relevanzranking,998090,100 %,998090,1,0.1
+AU,source,string,,998090,100 %,998090,1,AU
+AU,statusItem,string,,998090,100 %,998090,4,Verfügbar
+AU,statusLoan,string,,998090,100 %,998090,7,Am Standort
+AU,url,string,,959751,96 %,959751,959751,https://www.dla-marbach.de/find/opac/id/AK00270207?tx_find_find[au]=AU00167512#tabaccess
+AU,usageRestriction,text,,998021,100 %,998021,5,benutzbar
+AU,usageRestrictionNote,text,Benutzungshinweis,96146,10 %,96146,13,bedingt benutzbar\nBitte wenden Sie sich an die Auskunft der Bibliothek.\nE-Mail: bibliothek@dla-marbach.de\nTelefon: +49 7144 848 317
 AU,virtualRecording,text,,1309,0 %,1309,1179,Tausenderzählung der Auflage nicht ermittelbar
-BE,accessionNumber,string,,6564,100 %,6564,6562,BI.2001.0051
+BE,accessionNumber,string,,6564,100 %,6564,6562,HS.1988.0005
 BE,corporationAt_display_mv,texts,aus KS display,30,0 %,30,28,Schwäbischer Schillerverein (1895-1947)
 BE,corporationAt_id_mv,strings,,30,0 %,30,28,KS00002907
 BE,department,string,,6593,100 %,6593,5,HS
 BE,display,text_normalized,Hauptbezeichnung,6593,100 %,6593,6520,Unbekannt
-BE,id,string,,6593,100 %,6593,6593,BE00007777
-BE,personAt_display_mv,texts,aus PE display,339,5 %,383,329,"['Adler, Hans Günther (1910-1988)']"
-BE,personAt_id_mv,strings,,339,5 %,383,329,['PE00004473']
+BE,id,string,,6593,100 %,6593,6593,BE00008601
+BE,personAt_display_mv,texts,aus PE display,339,5 %,383,329,"['Meinke, Hanns (1884-1974)']"
+BE,personAt_id_mv,strings,,339,5 %,383,329,['PE00008533']
 BE,schemaVersion,string,,6593,100 %,6593,1,1.0.0
 BE,searchBoost,float,Gewichtung Relevanzranking,6593,100 %,6593,1,0.1
 BE,source,string,,6593,100 %,6593,1,BE
 BE,statusLoan,string,,6543,99 %,6543,7,Am Standort
 BE,title,text,,6593,100 %,6593,6520,Unbekannt
-BE,url,string,,6593,100 %,6593,6593,https://www.dla-marbach.de/find/opac/id/BE00006954
+BE,url,string,,6593,100 %,6593,6593,https://www.dla-marbach.de/find/opac/id/BE00000225
 BE,usageRestriction,text,,6554,99 %,6554,4,benutzbar
-BE,usageRestrictionComment,text,,82,1 %,82,80,Kopien nur nach Rücksprache
+BE,usageRestrictionComment,text,,82,1 %,82,80,gesperrt
 BF,accession_display,text,aus BE display,2414,5 %,2414,677,BE00005721
 BF,accession_id,string,,2414,5 %,2414,677,BE00005721
 BF,accessionNumber,string,,2414,5 %,2414,677,SU.2010.0002
-BF,category,text,,50086,100 %,50086,20,Zeitungsausschnittsammlung der Mediendokumentation
+BF,category,text,,50087,100 %,50087,20,Zeitungsausschnittsammlung der Mediendokumentation
 BF,categoryIndex_mv,texts,,1519,3 %,1749,8,['Belletristik']
 BF,categorySub,text,,15294,31 %,15294,8,Nachlass
 BF,categorySubSub,text,,443,1 %,443,48,Autorenbibliothek
-BF,confidential,boolean,,50086,100 %,50086,1,False
-BF,content,text,,36098,72 %,36098,18129,Gedruckte literarische Dokumente
+BF,confidential,boolean,,50087,100 %,50087,1,False
+BF,content,text,,36099,72 %,36099,18129,Gedruckte literarische Dokumente
 BF,corporationAbout_display_mv,texts,aus KS display,179,0 %,210,108,['Rowohlt Verlag (1945-)']
 BF,corporationAbout_id_mv,strings,,179,0 %,210,108,['KS00142607']
 BF,corporationAbout_role_mv,strings,,4,0 %,6,4,['[Behandelte Körperschaft]']
-BF,corporationAt_display_mv,texts,aus KS display,4959,10 %,6260,2266,"['Suhrkamp-Verlag <Frankfurt, Main> (1950-)']"
-BF,corporationAt_id_mv,strings,,4959,10 %,6260,2267,['KS00001261']
+BF,corporationAt_display_mv,texts,aus KS display,4959,10 %,6256,2266,"['Suhrkamp-Verlag <Frankfurt, Main> (1950-)']"
+BF,corporationAt_id_mv,strings,,4959,10 %,6256,2267,['KS00001261']
 BF,corporationBy_display_mv,texts,aus KS display,8,0 %,8,7,"Doblin, Claude"
 BF,corporationBy_id_mv,strings,,8,0 %,8,7,KS00013306
-BF,dateCataloged,daterange,,50086,100 %,50086,4918,1999-03-06
-BF,dateModified,daterange,,50086,100 %,50086,4043,2019-01-29
+BF,dateCataloged,daterange,,50087,100 %,50087,4919,1999-03-06
+BF,dateModified,daterange,,50087,100 %,50087,4044,2019-01-29
 BF,dateOriginEnd,daterange,,5335,11 %,5335,154,2000
-BF,dateOriginStart,daterange,,22349,45 %,22349,267,1976
+BF,dateOriginStart,daterange,,22350,45 %,22350,267,1976
 BF,dateOther_mv,texts,,27,0 %,27,7,Verleihung
-BF,department,string,,50086,100 %,50086,5,Mediendokumentation
+BF,department,string,,50087,100 %,50087,5,Mediendokumentation
 BF,digitalObject_accessLevel_mv,strings,aus MM accessLevel,139,0 %,174,2,['public']
 BF,digitalObject_display_mv,texts,aus MM display,142,0 %,180,178,['Hinweise zur Recherche']
 BF,digitalObject_fileExtension_mv,strings,aus MM fileExtension,95,0 %,130,3,['pdf']
-BF,digitalObject_hyperlink_mv,strings,aus MM hyperlink,139,0 %,174,173,['https://digital.dla-marbach.de/files/dbst02/public/2025/20250527/20250527-0002.pdf?media_access=public']
-BF,digitalObject_id_mv,strings,,142,0 %,180,179,['MM01536626']
+BF,digitalObject_hyperlink_mv,strings,aus MM hyperlink,139,0 %,174,173,['https://digital.dla-marbach.de/files/dbst02/public/2016/20161220/20161220-0001.pdf?media_access=public']
+BF,digitalObject_id_mv,strings,,142,0 %,180,179,"['MM01562561', 'MM01563989']"
 BF,digitalObject_license_mv,strings,aus MM license,???,???,???,???,???
 BF,digitalObject_licenseNote_mv,texts,aus MM license,???,???,???,???,???
-BF,digitalObject_thumbnail_mv,strings,aus MM thumbnail,45,0 %,48,48,"['https://digital.dla-marbach.de/viewer/api/v1/records/BF00043735/files/images/BF000437352-0001r.tif/full/!480,480/0/default.jpg']"
-BF,display,text_normalized,Hauptbezeichnung,50086,100 %,50086,50076,"H:Luchterhand Verlag/Struzyk, Brigitte - [Geschlossener Bestand der Mediendokumentation, Archiv]"
-BF,displayAddition1,text,Dritte Zeile der Trefferliste,43313,86 %,43313,1438,1 Mappe
+BF,digitalObject_thumbnail_mv,strings,aus MM thumbnail,45,0 %,48,48,"['https://digital.dla-marbach.de/viewer/api/v1/records/BF00043731/files/images/BF000437316-0001r.tif/full/!480,480/0/default.jpg']"
+BF,display,text_normalized,Hauptbezeichnung,50087,100 %,50087,50077,"TH:Lange, Friedrich - [Theaterprogramme der Mediendokumentation]"
+BF,displayAddition1,text,Dritte Zeile der Trefferliste,43314,86 %,43314,1439,1 Mappe
 BF,displayAddition2,text,,???,???,???,???,???
-BF,displayName,text,Zweite Zeile der Trefferliste gebildet aus Personen und Körperschaften,46590,93 %,46590,28827,"Suhrkamp-Verlag <Frankfurt, Main> (1950-)"
-BF,displayTree,text,Anzeigetitel für Baumansicht,50086,100 %,50086,48176,Kopien
-BF,exportDC,string,Datensatz im DC-Format,50086,100 %,50086,50086,"<oai_dc:dc xmlns:oai_dc=""http://www.openarchives.org/OAI/2.0/oai_dc/"" xmlns:dc=""http://purl.org/dc/elements/1.1/"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd"">\n  <dc:title>H:Arnheim, Rudolf - [Geschlossener Bestand der Mediendokumentation, Teilnachlass]</dc:title>\n  <dc:creator>Arnheim, Rudolf (1904-2007)</dc:creator>\n  <dc:type>Teilnachlass</dc:type>\n  <dc:type>Bestand</d (...)"
-BF,exportMODS,string,Datensatz im MODS-Format,50086,100 %,50086,50086,"<mods xmlns:xlink=""http://www.w3.org/1999/xlink"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xmlns=""http://www.loc.gov/mods/v3"" version=""3.8"" xsi:schemaLocation=""http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd"">\n  <titleInfo>\n    <title>TH:Kirchner, Volker David - [Theaterprogramme der Mediendokumentation]</title>\n  </titleInfo>\n  <name type=""personal"">\n    <namePart>Kirchner, Volker David (1942-)</namePart>\n    <nameIdentifier type=""gnd"">123813948</n (...)"
-BF,exportRIS,string,Datensatz im RIS-Format,50086,100 %,50086,50086,"TY  - GEN\nAU  - Schöne, Gerhard\nAV  - bedingt benutzbar. Die Benutzung ist nach vorheriger Terminabsprache bedingt möglich. Bitte wenden Sie sich nach der Bestellung an das Referat Mediendokumentation.. E-Mail: mediendokumentation@dla-marbach.de\nCN  - BF000216816\nID  - BF00021681\nN1  - Umfang: 1 Mappe\nN2  - Gedruckte literarische Dokumente\nTI  - DOK:Schöne, Gerhard - [Dokumentensammlung der Mediendokumentation]\nUR  - https://www.dla-marbach.de/find/opac/id/BF00021681/\nER  -"
-BF,extent,text,,43313,86 %,43313,1438,1 Mappe
-BF,filterAuthority_mv,strings,Facette Personen und Körperschaften,46590,93 %,50516,29562,"['Grimm, Hans (1875-1959)']"
-BF,filterAuthorityRelation_mv,strings,Facette Personen und Körperschaften mit Relationen,46590,93 %,50665,30554,"['Grimm, Hans (1875-1959)␝Unter']"
-BF,filterAuthorityRole_mv,strings,Facette Personen und Körperschaften mit Funktionsbezeichnungen,46590,93 %,50665,30557,"['Grimm, Hans (1875-1959)␝Bestandsbildner/Vorbesitzer']"
-BF,filterCollection_mv,strings,Facette Sammlung,17654,35 %,17654,17641,"H:Arnheim, Rudolf"
-BF,filterDatePoint_mv,datepoints,Facette Zeit (Zeitpunkte),22352,45 %,27124,293,['1976-01-01T00:00:00Z']
-BF,filterDateRange_mv,dateranges,Facette Zeit (Zeiträume),22352,45 %,22352,1732,1976
+BF,displayName,text,Zweite Zeile der Trefferliste gebildet aus Personen und Körperschaften,46591,93 %,46591,28828,"Suhrkamp-Verlag <Frankfurt, Main> (1950-)"
+BF,displayTree,text,Anzeigetitel für Baumansicht,50087,100 %,50087,48177,Kopien
+BF,exportDC,string,Datensatz im DC-Format,50087,100 %,50087,50087,"<oai_dc:dc xmlns:oai_dc=""http://www.openarchives.org/OAI/2.0/oai_dc/"" xmlns:dc=""http://purl.org/dc/elements/1.1/"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd"">\n  <dc:title>H:Luchterhand Verlag/Brandys, Kazimierz - [Geschlossener Bestand der Mediendokumentation, Archiv]</dc:title>\n  <dc:creator>Brandys, Kazimierz (1916-2000)</dc:creator>\n  <dc:type>Archiv</dc:type>\n  <dc:ty (...)"
+BF,exportMODS,string,Datensatz im MODS-Format,50087,100 %,50087,50087,"<mods xmlns:xlink=""http://www.w3.org/1999/xlink"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xmlns=""http://www.loc.gov/mods/v3"" version=""3.8"" xsi:schemaLocation=""http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd"">\n  <titleInfo>\n    <title>B:Walden, Herwarth - [Einzelautograph, Einzelautographen]</title>\n  </titleInfo>\n  <name type=""personal"">\n    <namePart>Walden, Herwarth (1878-1941)</namePart>\n    <nameIdentifier type=""gnd"">118770950</nameIdentifier>\ (...)"
+BF,exportRIS,string,Datensatz im RIS-Format,50087,100 %,50087,50087,"TY  - GEN\nAU  - Kuhlmann, Harald\nAV  - bedingt benutzbar. Die Benutzung ist nach vorheriger Terminabsprache bedingt möglich. Bitte wenden Sie sich nach der Bestellung an das Referat Mediendokumentation.. E-Mail: mediendokumentation@dla-marbach.de\nCN  - BF000074579\nDA  - 1981\nID  - BF00007457\nM3  - Zeitungsausschnitt\nN1  - Umfang: 1 Mappe\nN2  - Zeitungsausschnitte ab 1981\nTI  - Z:Kuhlmann, Harald - [Zeitungsausschnittsammlung der Mediendokumentation]\nUR  - https://www.dla-marbach.de/fin (...)"
+BF,extent,text,,43314,86 %,43314,1439,1 Mappe
+BF,filterAuthority_mv,strings,Facette Personen und Körperschaften,46591,93 %,50515,29564,"['Grimm, Hans (1875-1959)']"
+BF,filterAuthorityRelation_mv,strings,Facette Personen und Körperschaften mit Relationen,46591,93 %,50664,30557,"['Grimm, Hans (1875-1959)␝Unter']"
+BF,filterAuthorityRole_mv,strings,Facette Personen und Körperschaften mit Funktionsbezeichnungen,46591,93 %,50664,30560,"['Grimm, Hans (1875-1959)␝Bestandsbildner/Vorbesitzer']"
+BF,filterCollection_mv,strings,Facette Sammlung,17654,35 %,17654,17641,"H:George, Manfred"
+BF,filterDatePoint_mv,datepoints,Facette Zeit (Zeitpunkte),22353,45 %,27125,293,['1976-01-01T00:00:00Z']
+BF,filterDateRange_mv,dateranges,Facette Zeit (Zeiträume),22353,45 %,22353,1732,1976
 BF,filterDigital,boolean,Filter Digital,46,0 %,46,1,True
-BF,filterFormContent_mv,strings,Facette Form und Inhalt,43987,88 %,43997,11,['Zeitungsausschnitt']
+BF,filterFormContent_mv,strings,Facette Form und Inhalt,43988,88 %,43998,11,['Zeitungsausschnitt']
 BF,filterLocation_mv,strings,Facette Ort,696,1 %,737,363,['Deutschland <DDR>']
 BF,filterLocationType_mv,strings,Facette Ort mit Typ,696,1 %,737,363,['Deutschland <DDR>␝Schlagwort']
-BF,filterMultipart,boolean,Filter Mehrteilig,50086,100 %,50086,1,True
-BF,filterRecent,daterange,Facette Neu im Katalog,50086,100 %,50086,4918,1999-03-06
-BF,filterSource,string,Facette Datenbestand,50086,100 %,50086,1,Nachlässe und Spezialsammlungen
-BF,filterSubject_mv,strings,Facette Thema,3755,7 %,4137,3137,['Kunsthandel']
-BF,filterType_mv,strings,Facette Medientyp,50086,100 %,50442,5,['Gedrucktes']
-BF,id,string,,50086,100 %,50086,50086,BF00040452
+BF,filterMultipart,boolean,Filter Mehrteilig,50087,100 %,50087,1,True
+BF,filterRecent,daterange,Facette Neu im Katalog,50087,100 %,50087,4919,1999-03-06
+BF,filterSource,string,Facette Datenbestand,50087,100 %,50087,1,Nachlässe und Spezialsammlungen
+BF,filterSubject_mv,strings,Facette Thema,3757,8 %,4139,3139,['Kunsthandel']
+BF,filterType_mv,strings,Facette Medientyp,50087,100 %,50443,5,['Gedrucktes']
+BF,id,string,,50087,100 %,50087,50087,BF00001497
 BF,itemization_extent_mv,strings,,3756,7 %,4533,385,['1']
 BF,itemization_status_mv,strings,,4008,8 %,4804,9,['katalogisiert']
 BF,itemization_unit_mv,strings,,3736,7 %,4512,17,['Kästen']
 BF,location_mv,texts,,7025,14 %,7149,480,['Regalachse D 26']
-BF,mediaNumber,string,,50086,100 %,50086,50086,BF000501758
+BF,mediaNumber,string,,50087,100 %,50087,50087,BF000207441
 BF,note,text,,3512,7 %,3512,2017,Geordnet nach der Autorensystematik der Zeitungsausschnittsammlung des Deutschen Literaturarchivs Marbach. Innerhalb der einzelnen Mappen chronologisch geordnet
 BF,noteOther_mv,texts,,2348,5 %,2348,1831,---- Photographien ----
 BF,order_extent_mv,strings,,4629,9 %,5584,398,['1']
-BF,order_status_mv,strings,,27088,54 %,28551,11,['chronologisch geordnet']
+BF,order_status_mv,strings,,27089,54 %,28552,11,['chronologisch geordnet']
 BF,order_unit_mv,strings,,4615,9 %,5569,18,['Kästen']
 BF,parent_display_mv,texts,aus BF display,10842,22 %,10842,1438,SUA:Suhrkamp/01 Verlagsleitung/Autorenkonvolute - [Standortkonvolut]
 BF,parent_id_mv,strings,,10842,22 %,10842,1438,BF00036186
-BF,personAbout_display_mv,texts,aus PE display,1762,4 %,1807,1629,"['Schmidt, Arno (1914-1979)']"
-BF,personAbout_id_mv,strings,,1762,4 %,1807,1629,['PE00000934']
+BF,personAbout_display_mv,texts,aus PE display,1764,4 %,1809,1631,"['Schmidt, Arno (1914-1979)']"
+BF,personAbout_id_mv,strings,,1764,4 %,1809,1631,['PE00000934']
 BF,personAbout_role_mv,strings,,14,0 %,14,2,[Behandelte Person]
-BF,personAt_display_mv,texts,aus PE display,41965,84 %,42413,26551,"['Grimm, Hans (1875-1959)']"
-BF,personAt_id_mv,strings,,41965,84 %,42413,26553,['PE00017920']
+BF,personAt_display_mv,texts,aus PE display,41966,84 %,42414,26552,"['Grimm, Hans (1875-1959)']"
+BF,personAt_id_mv,strings,,41966,84 %,42414,26554,['PE00017920']
 BF,reference_text_mv,texts,,954,2 %,954,723,Jb. XXXIII 465
-BF,schemaVersion,string,,50086,100 %,50086,1,1.0.0
-BF,searchBoost,float,Gewichtung Relevanzranking,50086,100 %,50086,588,1
-BF,searchCollectionCreator_display_mv,texts,Personen/Körperschaften mit Relation „Über“,46590,93 %,48673,28817,"['Suhrkamp-Verlag <Frankfurt, Main> (1950-)']"
-BF,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation „Über“,46590,93 %,48673,28820,['KS00001261']
-BF,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,22352,45 %,27231,384,['1976']
-BF,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,46590,93 %,50525,29571,['PE00017920']
-BF,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,46590,93 %,50516,29345,"['Grimm, Hans']"
-BF,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",1835,4 %,2017,1737,"['Schmidt, Arno']"
-BF,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",46590,93 %,48648,28609,"['Suhrkamp-Verlag <Frankfurt, Main>']"
+BF,schemaVersion,string,,50087,100 %,50087,1,1.0.0
+BF,searchBoost,float,Gewichtung Relevanzranking,50087,100 %,50087,589,1
+BF,searchCollectionCreator_display_mv,texts,Personen/Körperschaften mit Relation „Über“,46591,93 %,48670,28818,"['Suhrkamp-Verlag <Frankfurt, Main> (1950-)']"
+BF,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation „Über“,46591,93 %,48670,28821,['KS00001261']
+BF,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,22353,45 %,27232,384,['1976']
+BF,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,46591,93 %,50524,29573,['PE00017920']
+BF,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,46591,93 %,50515,29347,"['Grimm, Hans']"
+BF,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",1837,4 %,2019,1739,"['Schmidt, Arno']"
+BF,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",46591,93 %,48645,28610,"['Suhrkamp-Verlag <Frankfurt, Main>']"
 BF,searchNameBy_mv,texts,"Personen/Körperschaften mit Relation ""Von"" für erweiterte Suche",???,???,???,???,???
 BF,searchNameTo_mv,texts,"Personen/Körperschaften mit Relation ""An"" für erweiterte Suche",???,???,???,???,???
-BF,searchVariant_mv,texts,"Verweisungsformen verknüpfter Personen, Körperschaften und Werke",28120,56 %,159985,55065,"['Suhrkamp-Theaterverlag <Frankfurt, Main>', 'Suhrkamp-Verlag <Berlin und Frankfurt, Main>']"
-BF,source,string,,50086,100 %,50086,1,BF
-BF,statusLoan,string,,50086,100 %,50086,8,Am Standort
+BF,searchVariant_mv,texts,"Verweisungsformen verknüpfter Personen, Körperschaften und Werke",28121,56 %,159995,55075,"['Suhrkamp-Theaterverlag <Frankfurt, Main>', 'Suhrkamp-Verlag <Berlin und Frankfurt, Main>']"
+BF,source,string,,50087,100 %,50087,1,BF
+BF,statusLoan,string,,50087,100 %,50087,8,Am Standort
 BF,subject_display_mv,texts,aus TH display,1936,4 %,2123,1400,['Kunsthandel']
 BF,subject_id_mv,strings,,1936,4 %,2123,1400,['TH00021105']
 BF,subject_useTerm_mv,texts,aus TH useTerm_display_mv,???,???,???,???,???
 BF,subject_usedFor_mv,texts,aus TH usedFor_display_mv,1564,3 %,10778,4455,"['Deutsche Demokratische Republik', 'DDR', 'Deutschland <1949-1990, DDR>', 'German Democratic Republic', 'GDR', 'République Démocratique Allemande', 'RDA', 'Germanskaja Demokratičeskaja Respublika', 'Demokratičeskaja Respublika <Deutschland, DDR>', 'Democratic Republic <Deutschland, DDR>', 'Demokratische Republik <Deutschland, DDR>', 'Niemiecka Republika Demokratyczna', 'NRD', 'Gumhuriyat Almaniya ad-Dimuqratiya', 'República Democrática Alemana', 'Saksan Demokraattisen Tasavallan', 'Repubblica D (...)"
-BF,title,text,,50086,100 %,50086,50068,"H:Luchterhand Verlag/Struzyk, Brigitte"
-BF,titleShort,text,,49884,100 %,49884,38497,Kopien
-BF,url,string,,50086,100 %,50086,50086,https://www.dla-marbach.de/find/opac/id/BF00021492
-BF,usageRestriction,text,,50086,100 %,50086,3,benutzbar
+BF,title,text,,50087,100 %,50087,50069,"B:Leistner, Bernd"
+BF,titleShort,text,,49885,100 %,49885,38498,Kopien
+BF,url,string,,50087,100 %,50087,50087,https://www.dla-marbach.de/find/opac/id/BF00005878
+BF,usageRestriction,text,,50087,100 %,50087,3,benutzbar
 BF,usageRestrictionComment,text,,487,1 %,487,135,Nur Digitalisat oder Mikroform benutzbar
-BF,usageRestrictionNote,text,Benutzungshinweis,50086,100 %,50086,4,bedingt benutzbar\nDie Benutzung ist nach vorheriger Terminabsprache bedingt möglich. Bitte wenden Sie sich nach der Bestellung an das Referat Mediendokumentation.\nE-Mail: mediendokumentation@dla-marbach.de
+BF,usageRestrictionNote,text,Benutzungshinweis,50087,100 %,50087,4,bedingt benutzbar\nDie Benutzung ist nach vorheriger Terminabsprache bedingt möglich. Bitte wenden Sie sich nach der Bestellung an das Referat Mediendokumentation.\nE-Mail: mediendokumentation@dla-marbach.de
 BF,website_description_mv,texts,,13,0 %,13,7,"Zugang über das Online-Portal ""dichterlesen.net"""
 BF,website_url_mv,strings,,14,0 %,14,8,https://www.dichterlesen.net/veranstalter/detail/deutsches-literaturarchiv-marbach/
 BI,accession_display,text,aus BE display,16365,51 %,16365,2539,BE00008465
@@ -413,20 +413,20 @@ BI,corporationBy_id_mv,strings,,2858,9 %,3104,1314,['KS00031607']
 BI,corporationTo_display_mv,texts,aus KS display,21,0 %,21,11,"Schiller-Nationalmuseum und Deutsches Literaturarchiv <Marbach, Neckar> (1955-2005)"
 BI,corporationTo_id_mv,strings,,21,0 %,21,11,KS00000246
 BI,dateCataloged,daterange,,32096,100 %,32096,3726,2020-10-15
-BI,dateModified,daterange,,32096,100 %,32096,2640,2003-09-13
+BI,dateModified,daterange,,32096,100 %,32096,2641,2003-09-13
 BI,dateNote_mv,texts,,1322,4 %,1584,382,['Vergrößerung']
 BI,dateOrigin,text,,26670,83 %,26670,2183,1999-1999
 BI,dateOriginComment_mv,texts,,26669,83 %,26669,6676,1887 oder etwas früher
 BI,dateOther_mv,texts,,672,2 %,672,226,1997-1997
 BI,dateOtherComment_mv,texts,,685,2 %,685,275,1997
-BI,digitalObject_accessLevel_mv,strings,aus MM accessLevel,23852,74 %,32211,3,['campus']
-BI,digitalObject_display_mv,texts,aus MM display,23854,74 %,32213,31641,['Inhaltsverzeichnis']
-BI,digitalObject_fileExtension_mv,strings,aus MM fileExtension,23848,74 %,32207,2,['jpg']
-BI,digitalObject_hyperlink_mv,strings,aus MM hyperlink,23851,74 %,32210,31774,['https://digital.dla-marbach.de/iiif/2/0%2f1%2fM3109%2fM3109-0.jpg/full/full/0/default.jpg?media_access=campus']
-BI,digitalObject_id_mv,strings,,23854,74 %,32213,31779,['MM00039807']
+BI,digitalObject_accessLevel_mv,strings,aus MM accessLevel,23856,74 %,32239,3,['campus']
+BI,digitalObject_display_mv,texts,aus MM display,23858,74 %,32241,31669,['Inhaltsverzeichnis']
+BI,digitalObject_fileExtension_mv,strings,aus MM fileExtension,23852,74 %,32235,2,['jpg']
+BI,digitalObject_hyperlink_mv,strings,aus MM hyperlink,23855,74 %,32238,31802,['https://digital.dla-marbach.de/iiif/2/0%2f1%2fM3109%2fM3109-0.jpg/full/full/0/default.jpg?media_access=campus']
+BI,digitalObject_id_mv,strings,,23858,74 %,32241,31807,['MM00039807']
 BI,digitalObject_license_mv,strings,aus MM license,???,???,???,???,???
 BI,digitalObject_licenseNote_mv,texts,aus MM license,???,???,???,???,???
-BI,digitalObject_thumbnail_mv,strings,aus MM thumbnail,23407,73 %,31662,31226,"['https://digital.dla-marbach.de/iiif/2/0%2f1%2fM3109%2fM3109-0.jpg/full/!480,480/0/default.jpg?media_access=campus']"
+BI,digitalObject_thumbnail_mv,strings,aus MM thumbnail,23411,73 %,31690,31254,"['https://digital.dla-marbach.de/iiif/2/0%2f1%2fM3109%2fM3109-0.jpg/full/!480,480/0/default.jpg?media_access=campus']"
 BI,dimension_comment_mv,texts,,8228,26 %,16877,4347,"['Bild', 'Papier']"
 BI,dimension_depth_mv,strings,,1161,4 %,1609,262,['  1.0']
 BI,dimension_diameter_mv,strings,,84,0 %,102,32,['␣']
@@ -436,9 +436,9 @@ BI,display,text_normalized,Hauptbezeichnung,32096,100 %,32096,19025,Porträt Her
 BI,displayAddition1,text,Dritte Zeile der Trefferliste,26669,83 %,26669,6676,1887 oder etwas früher
 BI,displayAddition2,text,Vierte Zeile der Trefferliste,32094,100 %,32094,30357,Inventarnummer: CO.Altbestand (darin)
 BI,displayName,text,Zweite Zeile der Trefferliste gebildet aus Personen und Körperschaften,26817,84 %,26817,6833,Unbekannt
-BI,exportDC,string,Datensatz im DC-Format,32096,100 %,32096,32096,"<oai_dc:dc xmlns:oai_dc=""http://www.openarchives.org/OAI/2.0/oai_dc/"" xmlns:dc=""http://purl.org/dc/elements/1.1/"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd"">\n  <dc:title>Doppelportrait Hans von Wolzogen und seine Frau [Photographie]</dc:title>\n  <dc:creator>Wolzogen, Familie</dc:creator>\n  <dc:creator>Loescher &amp; Petsch &lt;Berlin&gt;</dc:creator>\n  <dc:type>Fotografi (...)"
-BI,exportMODS,string,Datensatz im MODS-Format,32096,100 %,32096,32096,"<mods xmlns:xlink=""http://www.w3.org/1999/xlink"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xmlns=""http://www.loc.gov/mods/v3"" version=""3.8"" xsi:schemaLocation=""http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd"">\n  <titleInfo>\n    <title>Bildkonvolut Adolf Endler [Nachlass]</title>\n  </titleInfo>\n  <name type=""personal"">\n    <namePart>Endler, Adolf (1930-2009)</namePart>\n    <nameIdentifier type=""gnd"">119177773</nameIdentifier>\n    <namePart type=""dat (...)"
-BI,exportRIS,string,Datensatz im RIS-Format,32096,100 %,32096,32096,"TY  - GEN\nA2  - Rilke, Rainer Maria\nA2  - Rilke-Archiv\nAN  - HS.2022.0081\nAU  - Kessler, Harry\nAV  - bedingt benutzbar. Die Benutzung ist nach vorheriger Terminabsprache bedingt möglich. Bitte wenden Sie sich nach der Bestellung an das Referat Bilder und Objekte.. E-Mail: bilder-und-objekte@dla-marbach.de\nCN  - BI000295927\nDA  - 1908\nDB  - J:Rilke-Archiv Gernsbach\nID  - BI00029592\nKW  - Paris\nKW  - Rilke, Rainer Maria (1875-1926)\nLB  - Rückseite mit dem Stempel des Rilke-Archivs\nM1  (...)"
+BI,exportDC,string,Datensatz im DC-Format,32096,100 %,32096,32096,"<oai_dc:dc xmlns:oai_dc=""http://www.openarchives.org/OAI/2.0/oai_dc/"" xmlns:dc=""http://purl.org/dc/elements/1.1/"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd"">\n  <dc:title>Photoalbum aus dem Besitz von Viktor von Weizsäcker [Photoalbum]</dc:title>\n  <dc:creator>Weizsäcker, Viktor von (1886-1957)</dc:creator>\n  <dc:type>Fotoalbum</dc:type>\n  <dc:date>1932-1934</dc:date>\n   (...)"
+BI,exportMODS,string,Datensatz im MODS-Format,32096,100 %,32096,32096,"<mods xmlns:xlink=""http://www.w3.org/1999/xlink"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xmlns=""http://www.loc.gov/mods/v3"" version=""3.8"" xsi:schemaLocation=""http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd"">\n  <titleInfo>\n    <title>Porträt Wolfgang Koeppen [Photographie]</title>\n  </titleInfo>\n  <name type=""personal"">\n    <namePart>Melis, Roger (1940-2009)</namePart>\n    <nameIdentifier type=""gnd"">118835149</nameIdentifier>\n    <namePart type=""d (...)"
+BI,exportRIS,string,Datensatz im RIS-Format,32096,100 %,32096,32096,"TY  - GEN\nA2  - Andrian-Werburg, Leopold von\nAN  - HS.NZ78.0002\nAU  - Verschiedene\nAV  - benutzbar. Die Benutzung ist nach vorheriger Terminabsprache möglich. Bitte wenden Sie sich nach der Bestellung an das Referat Bilder und Objekte.. E-Mail: bilder-und-objekte@dla-marbach.de\nCN  - BI000227678\nDA  - 1880\nDA  - 1924\nDB  - J:Andrian, Leopold\nID  - BI00022767\nKW  - Athen\nKW  - Menton\nKW  - Meran\nKW  - Salzburg\nM1  - B 1989.A 1.005\nM3  - Fotomappe DLA\nM3  - Fotografie\nN1  - Darste (...)"
 BI,extent,text,,2696,8 %,2696,413,1 Mappe
 BI,filterAuthority_mv,strings,Facette Personen und Körperschaften,31784,99 %,89631,17896,"['Unbekannt', 'Pinthus, Kurt (1886-1975)']"
 BI,filterAuthorityRelation_mv,strings,Facette Personen und Körperschaften mit Relationen,31784,99 %,101125,20631,"['Unbekannt␝Von', 'Pinthus, Kurt (1886-1975)␝Über', 'Pinthus, Kurt (1886-1975)␝Unter']"
@@ -446,7 +446,7 @@ BI,filterAuthorityRole_mv,strings,Facette Personen und Körperschaften mit Funkt
 BI,filterCollection_mv,strings,Facette Sammlung,16262,51 %,16262,595,"J:Kunz-Hutterstrasser, Hermine (Porträtsammlung)"
 BI,filterDatePoint_mv,datepoints,Facette Zeit (Zeitpunkte),26731,83 %,38420,295,['1999-01-01T00:00:00Z']
 BI,filterDateRange_mv,dateranges,Facette Zeit (Zeiträume),26731,83 %,27296,2223,['1999']
-BI,filterDigital,boolean,Filter Digital,23409,73 %,23409,1,True
+BI,filterDigital,boolean,Filter Digital,23413,73 %,23413,1,True
 BI,filterFormContent_mv,strings,Facette Form und Inhalt,32025,100 %,37387,74,['Fotografie']
 BI,filterLocation_mv,strings,Facette Ort,2147,7 %,3047,1168,"['New York, NY']"
 BI,filterLocationType_mv,strings,Facette Ort mit Typ,2147,7 %,3047,1168,"['New York, NY␝Darstellungsort']"
@@ -456,22 +456,22 @@ BI,filterRecent,daterange,Facette Neu im Katalog,32096,100 %,32096,3726,2020-10-
 BI,filterSource,string,Facette Datenbestand,32096,100 %,32096,1,Bilder und Objekte
 BI,filterSubject_mv,strings,Facette Thema,29004,90 %,52395,14651,"['Hesse, Hermann (1877-1962)']"
 BI,filterType_mv,strings,Facette Medientyp,32096,100 %,32096,1,Bilder und Objekte
-BI,id,string,,32096,100 %,32096,32096,BI00035384
+BI,id,string,,32096,100 %,32096,32096,BI00026951
 BI,inscription,text,,19175,60 %,19175,13310,Rückseite mit Stempel und Beschriftung des Photographen
 BI,inventoryNumber,text,,32094,100 %,32094,30357,CO.Altbestand (darin)
 BI,item_display_mv,texts,aus AU display,47,0 %,47,29,"D5 (Seeger, Lud.). Deutsches Dichterbuch aus Schwaben : mit epischen, lyrischen und dramatischen Beiträgen : [Textsammlung (Anthologie u.a.m.)]"
 BI,item_id_mv,strings,,47,0 %,47,29,AU00378808
 BI,item_manifestation_display_mv,texts,aus AK display,47,0 %,47,29,"Deutsches Dichterbuch aus Schwaben : mit epischen, lyrischen und dramatischen Beiträgen : [Textsammlung (Anthologie u.a.m.)]"
 BI,item_manifestation_id_mv,strings,,47,0 %,47,29,AK00972472
-BI,library_display_mv,texts,aus AK display,109,0 %,109,99,"Pantalon ouvert : dramatische Gespräche ; (anlässl. der gemeinsamen grossen Zeichnung ""Die (drei) Künstler"" berichten die berühmten Dargestellten über ihre wahren Erlebnisse im Reich der Kunst.) ; Karlsbad im April 1978 - 1. Aufl."
-BI,library_id_mv,strings,,109,0 %,109,99,AK01605780
+BI,library_display_mv,texts,aus AK display,109,0 %,109,99,Rainer Kirsch - 70 : RK ; [diese Mappe ist eine Gabe für den Dichter Rainer Kirsch zu dessen 70. Geburtstag] : [Pressendruck]
+BI,library_id_mv,strings,,109,0 %,109,99,AK00176436
 BI,location_mv,texts,,31145,97 %,31145,73,Photokonvolute
-BI,locationComment,text,,8821,27 %,8821,2297,"(Kunz-Hutterstrasser, Hermine)"
+BI,locationComment,text,,8827,28 %,8827,2299,"(Kunz-Hutterstrasser, Hermine)"
 BI,manuscript_display_mv,texts,aus HS display,631,2 %,631,466,"Rilke, Rainer Maria an Rilke, Clara [Briefe]"
 BI,manuscript_id_mv,strings,,631,2 %,631,521,HS00690920
 BI,material,text,,15227,47 %,15227,6593,Auf Karton montiert
-BI,mediaNumber,string,,32096,100 %,32096,32096,BI000043198
-BI,note,text,,9278,29 %,9278,6663,Fotoserie.
+BI,mediaNumber,string,,32096,100 %,32096,32096,BI000161398
+BI,note,text,,9277,29 %,9277,6662,Fotoserie.
 BI,noteBibliography_mv,texts,,14472,45 %,14472,2236,Nachlass Kurt Pinthus
 BI,noteClassification,text,,10504,33 %,10504,7669,Aufnahme in Berlin.
 BI,noteDimension,text,,3591,11 %,3591,2090,Photos: Mathias Michaelis
@@ -484,13 +484,13 @@ BI,personAbout_id_mv,strings,,27659,86 %,45484,11583,['PE00002037']
 BI,personAbout_role_mv,strings,,27659,86 %,45484,10,['Dargestellte Person allein']
 BI,personAt_display_mv,texts,aus PE display,18720,58 %,20105,1277,"['Kunz-Hutterstrasser, Hermine (1873-1948)']"
 BI,personAt_id_mv,strings,,18720,58 %,20105,1277,['PE00324458']
-BI,personBy_comment_mv,texts,,3215,10 %,5476,87,"['␣', 'Fotografie']"
+BI,personBy_comment_mv,texts,,3214,10 %,5475,87,"['␣', 'Fotografie']"
 BI,personBy_display_mv,texts,aus PE display,24599,77 %,29998,5516,['Unbekannt']
 BI,personBy_id_mv,strings,,24599,77 %,29998,5523,['PE00250583']
 BI,personBy_role_mv,strings,,24599,77 %,29998,3,['Urheber/in']
 BI,personTo_display_mv,texts,aus PE display,1133,4 %,1188,503,['Unbekannt']
 BI,personTo_id_mv,strings,,1133,4 %,1188,503,['PE00250583']
-BI,photoNegativeNumber_mv,strings,,23479,73 %,31878,31218,['M3109-0']
+BI,photoNegativeNumber_mv,strings,,23483,73 %,31906,31246,['M3109-0']
 BI,reference_text_mv,texts,,3394,11 %,3394,2729,"Nicolin, Günther: Kunst zu Kafka. Bonn: bücherstube am theater 1974. S. 29."
 BI,schemaVersion,string,,32096,100 %,32096,1,1.0.0
 BI,searchBoost,float,Gewichtung Relevanzranking,32096,100 %,32096,1,1
@@ -503,7 +503,7 @@ BI,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" fü
 BI,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",19863,62 %,22048,1349,"['Kunz-Hutterstrasser, Hermine']"
 BI,searchNameBy_mv,texts,"Personen/Körperschaften mit Relation ""Von"" für erweiterte Suche",26817,84 %,32950,6792,['Unbekannt']
 BI,searchNameTo_mv,texts,"Personen/Körperschaften mit Relation ""An"" für erweiterte Suche",1152,4 %,1209,514,['Unbekannt']
-BI,searchVariant_mv,texts,"Verweisungsformen verknüpfter Personen, Körperschaften und Werke",29115,91 %,344713,37295,"['Potter, Paulus']"
+BI,searchVariant_mv,texts,"Verweisungsformen verknüpfter Personen, Körperschaften und Werke",29115,91 %,344715,37297,"['Potter, Paulus']"
 BI,source,string,,32096,100 %,32096,1,BI
 BI,statusLoan,string,,32096,100 %,32096,5,Am Standort
 BI,statusPreservation,string,,10446,33 %,10446,8191,Mit leichtem Silberspiegel
@@ -517,8 +517,8 @@ BI,subjectLocation_display_mv,texts,aus TH display,2147,7 %,3047,1168,"['New Yor
 BI,subjectLocation_id_mv,strings,,2147,7 %,3047,1170,['TH00001309']
 BI,subjectLocation_type_mv,strings,,2145,7 %,3042,3,['Ort des Geschehens']
 BI,title,text,,32096,100 %,32096,18095,Porträt Hermann Hesse
-BI,titleOriginal,text,,380,1 %,380,373,"""Porträt Prof. Dr. Eberhard Lämmert"""
-BI,url,string,,32096,100 %,32096,32096,https://www.dla-marbach.de/find/opac/id/BI00005531
+BI,titleOriginal,text,,380,1 %,380,373,Klassikerlandschaft
+BI,url,string,,32096,100 %,32096,32096,https://www.dla-marbach.de/find/opac/id/BI00012551
 BI,usageRestriction,text,,32096,100 %,32096,4,eingeschränkt benutzbar
 BI,usageRestrictionNote,text,Benutzungshinweis,32094,100 %,32094,3,bedingt benutzbar\nDie Benutzung ist nach vorheriger Terminabsprache bedingt möglich. Bitte wenden Sie sich nach der Bestellung an das Referat Bilder und Objekte.\nE-Mail: bilder-und-objekte@dla-marbach.de
 BI,work_display_mv,texts,aus AK display,1018,3 %,1226,866,"['Lessing, Gotthold Ephraim (1729-1781). Nathan der Weise (Drama : 1779)']"
@@ -539,8 +539,8 @@ DBIS,filterDigital,boolean,,1358,100 %,1358,1,True
 DBIS,filterMedium_mv,strings,,1358,100 %,1358,1,Datenbank
 DBIS,filterSource,string,,1358,100 %,1358,1,Digitale Nachschlagewerke
 DBIS,filterType_mv,strings,,1358,100 %,1358,1,Daten
-DBIS,id,string,,1358,100 %,1358,1358,DBIS8577
-DBIS,noteContent_mv,texts,,1358,100 %,1358,1358,"Informationen zu den wissenschaftlichen und öffentlichen Bibliotheken in Belarus, geordnet nach Trägern und Fachbehörden"
+DBIS,id,string,,1358,100 %,1358,1358,DBIS106635
+DBIS,noteContent_mv,texts,,1358,100 %,1358,1358,"Verzeichnis von Druckwerken und Handschriften aller Art, die in Mikroform oder in digitaler Form dauerhaft gesichert wurden. Die Daten stammen aus Europa sowie aus Nord- und Lateinamerika. Ziel sind die Koordinierung von Konversionsmaßnahmen sowie der Zugang zu Sekundärformen für den Nutzer."
 DBIS,noteRequirements_mv,texts,,111,8 %,113,110,"['<a href=""https://www.gbv.de/benutzer/datenbanken/hilfe"">Hinweise zur Suche</a>']"
 DBIS,publicationHistory,text,,298,22 %,298,241,1993-
 DBIS,publisherOriginalText_mv,texts,,725,53 %,766,577,"['Directmedia Publishing GmbH, Berlin']"
@@ -552,24 +552,24 @@ DBIS,textualHolding_mv,texts,,298,22 %,298,241,1993-
 DBIS,title,text,,1358,100 %,1358,1357,Scriptorium
 DBIS,titleOther_text_mv,texts,,907,67 %,1599,1560,['Marburger Repertorien']
 DBIS,titleOther_type_mv,strings,,907,67 %,1599,1,['370n']
-DBIS,url,string,,1358,100 %,1358,1358,https://www.dla-marbach.de/find/opac/id/DBIS1145
+DBIS,url,string,,1358,100 %,1358,1358,https://www.dla-marbach.de/find/opac/id/DBIS12075
 DBIS,website_description_mv,texts,,1357,100 %,1424,8,['Zugang']
-DBIS,website_url_mv,strings,,1357,100 %,1424,1420,['https://taco.ith.sinica.edu.tw/tdk/%E9%A6%96%E9%A0%81']
+DBIS,website_url_mv,strings,,1357,100 %,1424,1420,['https://theaterzettel-weimar.thulb.uni-jena.de/home.html']
 EZB,display,text_normalized,,1343,100 %,1343,1311,Philosophical Studies: An International Journal for Philosophy in the Analytic Tradition
 EZB,displayAddition1,text,,1343,100 %,1343,1297,"via PAO, 1 (1971) - 25 (1995)"
 EZB,displayAddition2,text,,1343,100 %,1343,1,Volltext (Elektronische Zeitschriftenbibliothek)
 EZB,filterDatePoint_mv,datepoints,,1342,100 %,1964,229,['2009-01-01T00:00:00Z']
-EZB,filterDateRange_mv,dateranges,,1342,100 %,1342,632,2009
+EZB,filterDateRange_mv,dateranges,,1342,100 %,1342,632,2012
 EZB,filterDigital,boolean,,1343,100 %,1343,1,True
 EZB,filterLanguage_mv,strings,,1280,95 %,1667,34,['Englisch']
 EZB,filterMedium_mv,strings,,1343,100 %,1343,1,Zeitschrift
 EZB,filterSource,string,,1343,100 %,1343,1,Elektronische Zeitschriftenbibliothek
 EZB,filterType_mv,strings,,1343,100 %,1343,1,Gedrucktes
-EZB,id,string,,1343,100 %,1343,1343,EZB192898
+EZB,id,string,,1343,100 %,1343,1343,EZB166925
 EZB,identifier_id_mv,strings,,1332,99 %,1332,1244,2565999-6
 EZB,identifier_type_mv,strings,,1332,99 %,1332,1,572z
 EZB,issn_mv,strings,,861,64 %,861,783,1572-8420
-EZB,publicationHistory,text,,1343,100 %,1343,1111,1 (2009) -
+EZB,publicationHistory,text,,1343,100 %,1343,1111,1 (2012) -
 EZB,publisherOriginalLocation_mv,texts,,1332,99 %,1332,558,London
 EZB,publisherOriginalText_mv,texts,,1343,100 %,1343,586,via PAO
 EZB,relation_id_mv,strings,,288,21 %,312,259,['AK00022472']
@@ -578,355 +578,355 @@ EZB,relation_type_mv,strings,,288,21 %,312,1,['Erscheint auch als Druck-Ausgabe'
 EZB,schemaVersion,string,,1343,100 %,1343,1,1.0.0
 EZB,searchBoost,float,Gewichtung Relevanzranking,1343,100 %,1343,1,1
 EZB,source,string,,1343,100 %,1343,1,AK
-EZB,textualHolding_mv,texts,,1343,100 %,1343,1111,1 (2009) -
+EZB,textualHolding_mv,texts,,1343,100 %,1343,1111,1 (2012) -
 EZB,title,text,,1343,100 %,1343,1311,Philosophical Studies: An International Journal for Philosophy in the Analytic Tradition
 EZB,usageRestriction,text,,1343,100 %,1343,1,benutzbar
 EZB,website_description_mv,texts,,1343,100 %,2675,2,"['Volltext (EZB)', 'Volltext (Verlag)']"
-EZB,website_url_mv,strings,,1343,100 %,2675,2051,"['http://ezb.uni-regensburg.de/?2406484&bibid=DLA', 'https://nl.zugang.nationallizenzen.de/han/3ca6f472-81ae-ddf1-00e9-37a0f7f930d6']"
-HS,accession_display,text,aus BE display,668319,58 %,668319,3121,BE00005721
-HS,accession_id,string,,668319,58 %,668319,3121,BE00005721
-HS,accessionNumber,string,,1009488,87 %,1009488,407021,SU.2010.0002
-HS,acronym_mv,strings,,26167,2 %,29654,13650,['1/93']
-HS,category,text,,1161306,100 %,1161306,9,Briefe an
-HS,categorySub,text,,1158283,100 %,1158283,8,Handschrift
-HS,collection_display_mv,texts,aus BF display,1153132,99 %,1153132,12260,"COTTA:Briefe - [Bestand des Cotta-Archivs, Archiv]"
-HS,collection_id_mv,strings,,1153132,99 %,1153132,12260,BF00025111
-HS,confidential,boolean,,1161306,100 %,1161306,1,False
+EZB,website_url_mv,strings,,1343,100 %,2675,2051,"['http://ezb.uni-regensburg.de/?2554882&bibid=DLA', 'https://nl.zugang.nationallizenzen.de/han/3ca6f472-81ae-ddf1-00e9-37a0f7f930d6']"
+HS,accession_display,text,aus BE display,668389,58 %,668389,3122,BE00005721
+HS,accession_id,string,,668389,58 %,668389,3122,BE00005721
+HS,accessionNumber,string,,1009563,87 %,1009563,407027,SU.2010.0002
+HS,acronym_mv,strings,,26196,2 %,29684,13678,['1/93']
+HS,category,text,,1161384,100 %,1161384,9,Briefe an
+HS,categorySub,text,,1158361,100 %,1158361,8,Handschrift
+HS,collection_display_mv,texts,aus BF display,1153210,99 %,1153210,12264,"COTTA:Briefe - [Bestand des Cotta-Archivs, Archiv]"
+HS,collection_id_mv,strings,,1153210,99 %,1153210,12264,BF00025111
+HS,confidential,boolean,,1161384,100 %,1161384,1,False
 HS,content,text,,34352,3 %,34352,27700,Manuskriptangebot
 HS,corporationAbout_comment_mv,texts,,15,0 %,30,2,['[mutmaßlich]']
 HS,corporationAbout_display_mv,texts,aus KS display,10715,1 %,12792,3317,"[""J.-G.-Cotta'sche Buchhandlung <Stuttgart> (1810-1889)""]"
 HS,corporationAbout_id_mv,strings,,10715,1 %,12792,3318,['KS00011400']
 HS,corporationAbout_role_mv,strings,,10706,1 %,12783,5,['[Dokumentierte Körperschaft]']
 HS,corporationBy_comment_mv,texts,,251,0 %,438,4,['[mutmaßlich]']
-HS,corporationBy_display_mv,texts,aus KS display,355229,31 %,448927,49061,"[""J.-G.-Cotta'sche Buchhandlung <Stuttgart> (1810-1889)""]"
-HS,corporationBy_id_mv,strings,,355229,31 %,448927,49106,['KS00011400']
-HS,corporationBy_role_mv,strings,,355191,31 %,448889,18,['[Verfasser]']
+HS,corporationBy_display_mv,texts,aus KS display,355261,31 %,448971,49063,"[""J.-G.-Cotta'sche Buchhandlung <Stuttgart> (1810-1889)""]"
+HS,corporationBy_id_mv,strings,,355261,31 %,448971,49108,['KS00011400']
+HS,corporationBy_role_mv,strings,,355223,31 %,448933,18,['[Verfasser]']
 HS,corporationTo_comment_mv,texts,,460,0 %,581,4,['[mutmaßlich]']
-HS,corporationTo_display_mv,texts,aus KS display,269778,23 %,356389,34823,"['Suhrkamp-Verlag <Frankfurt, Main> (1950-)']"
-HS,corporationTo_id_mv,strings,,269778,23 %,356389,34855,['KS00001261']
-HS,corporationTo_role_mv,strings,,152607,13 %,175170,5,['[Adressat]']
-HS,dateCataloged,daterange,,1161306,100 %,1161306,7010,2007-10-20
-HS,dateModified,daterange,,1161306,100 %,1161306,7289,2007-12-07
-HS,dateOriginEnd,daterange,,213733,18 %,213733,22512,1965
-HS,dateOriginStart,daterange,,921440,79 %,921440,75627,1960
-HS,dateOther_mv,texts,,47945,4 %,48551,7821,['und o.D.']
+HS,corporationTo_display_mv,texts,aus KS display,269805,23 %,356425,34825,"['Suhrkamp-Verlag <Frankfurt, Main> (1950-)']"
+HS,corporationTo_id_mv,strings,,269805,23 %,356425,34857,['KS00001261']
+HS,corporationTo_role_mv,strings,,152625,13 %,175196,5,['[Adressat]']
+HS,dateCataloged,daterange,,1161384,100 %,1161384,7011,2007-10-20
+HS,dateModified,daterange,,1161384,100 %,1161384,7290,2007-12-07
+HS,dateOriginEnd,daterange,,213767,18 %,213767,22512,1965
+HS,dateOriginStart,daterange,,921502,79 %,921502,75627,1960
+HS,dateOther_mv,texts,,47952,4 %,48558,7821,['und o.D.']
 HS,digitalObject_accessLevel_mv,strings,aus MM accessLevel,3691,0 %,3964,7,['campus']
-HS,digitalObject_display_mv,texts,aus MM display,3785,0 %,4141,4122,['D20081208-105']
+HS,digitalObject_display_mv,texts,aus MM display,3785,0 %,4141,4122,['D20060227-113']
 HS,digitalObject_fileExtension_mv,strings,aus MM fileExtension,621,0 %,892,4,['jpg']
-HS,digitalObject_hyperlink_mv,strings,aus MM hyperlink,3690,0 %,3961,3938,['https://digital.dla-marbach.de/viewer/fullscreen/HS01345599/?media_access=campus&media_license=CC0']
-HS,digitalObject_id_mv,strings,,3785,0 %,4141,4122,['MM00036683']
+HS,digitalObject_hyperlink_mv,strings,aus MM hyperlink,3690,0 %,3961,3938,['https://digital.dla-marbach.de/viewer/fullscreen/HS00627677/?media_access=public&media_license=CC0']
+HS,digitalObject_id_mv,strings,,3785,0 %,4141,4122,['MM00033032']
 HS,digitalObject_license_mv,strings,aus MM license,2937,0 %,2957,3,['CC0']
 HS,digitalObject_licenseNote_mv,texts,aus MM license,9,0 %,9,2,"CC BY-NC-ND Hanke, Peter"
 HS,digitalObject_thumbnail_mv,strings,aus MM thumbnail,3683,0 %,3948,3925,"['https://digital.dla-marbach.de/iiif/2/0%2f1%2fD20060118%2fD20060118-115.jpg/full/!480,480/0/default.jpg?media_access=campus']"
-HS,display,text_normalized,Hauptbezeichnung,1161306,100 %,1161306,880641,"Rilke, Rainer Maria an Rilke, Phia [Briefe]"
-HS,displayAddition1,text,Dritte Zeile der Trefferliste,921446,79 %,921446,110946,1960
-HS,displayAddition2,text,Vierte Zeile der Trefferliste,1153132,99 %,1153132,12260,"COTTA:Briefe - [Bestand des Cotta-Archivs, Archiv]"
-HS,displayName,text,Zweite Zeile der Trefferliste gebildet aus Personen und Körperschaften,1161301,100 %,1161301,753582,"Koselleck, Reinhart (1923-2006) [Verfasser/in]"
-HS,exportDC,string,Datensatz im DC-Format,1161306,100 %,1161306,1161306,"<oai_dc:dc xmlns:oai_dc=""http://www.openarchives.org/OAI/2.0/oai_dc/"" xmlns:dc=""http://purl.org/dc/elements/1.1/"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd"">\n  <dc:title>Jeluchot, ... an Celan, Paul</dc:title>\n  <dc:creator>Jeluchot, ...</dc:creator>\n  <dc:contributor>Celan, Paul (1920-1970)</dc:contributor>\n  <dc:type>Brief</dc:type>\n  <dc:type>Handschrift</dc:type>\n  (...)"
-HS,exportMODS,string,Datensatz im MODS-Format,1161306,100 %,1161306,1161306,"<mods xmlns:xlink=""http://www.w3.org/1999/xlink"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xmlns=""http://www.loc.gov/mods/v3"" version=""3.8"" xsi:schemaLocation=""http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd"">\n  <titleInfo>\n    <title>Raddatz, Fritz J.: Konvolut Materialien zum Text über Hubert Fichte in dem Band &quot;Die Nachgeborenen&quot; [Verschiedenes. Notizen]</title>\n  </titleInfo>\n  <titleInfo type=""abbreviated"">\n    <title>Materialien zum T (...)"
-HS,exportRIS,string,Datensatz im RIS-Format,1161306,100 %,1161306,1161306,"TY  - GEN\nA2  - Fess, C. F. W.\nAU  - J.-G.-Cotta'sche Buchhandlung Nachfolger <Stuttgart; Berlin>\nAV  - Nur mit Einverständnis der beteiligten Personen ausleihbar!. Für nähere Angaben wenden Sie sich bitte an die Auskunft des Deutschen Literaturarchivs Marbach:. Telefon: +49 7144 848 425. E-Mail: auskunft-handschriften@dla-marbach.de\nCN  - HS009709103\nDA  - 1904/09/01\nDB  - COTTA:Briefe\nID  - HS00970910\nLA  - Deutsch\nM3  - Brief\nN1  - Entstehungsort: Stuttgart\nN1  - Umfang: 2 Bl.\nST  (...)"
-HS,extent,text,,961308,83 %,961308,120761,1 Bl.
-HS,filterAuthority_mv,strings,Facette Personen und Körperschaften,1161302,100 %,2702726,385228,"['Koselleck, Reinhart (1923-2006)']"
-HS,filterAuthorityRelation_mv,strings,Facette Personen und Körperschaften mit Relationen,1161302,100 %,3130962,593178,"['Koselleck, Reinhart (1923-2006)␝Von']"
-HS,filterAuthorityRole_mv,strings,Facette Personen und Körperschaften mit Funktionsbezeichnungen,1161302,100 %,3133018,680117,"['Rilke, Rainer Maria (1875-1926)␝Verfasser/Urheber']"
-HS,filterCollection_mv,strings,Facette Sammlung,1153132,99 %,1153132,12260,COTTA:Briefe
-HS,filterDatePoint_mv,datepoints,Facette Zeit (Zeitpunkte),921444,79 %,1135170,74520,['1960-01-01T00:00:00Z']
-HS,filterDateRange_mv,dateranges,Facette Zeit (Zeiträume),921444,79 %,921444,110939,1960
+HS,display,text_normalized,Hauptbezeichnung,1161384,100 %,1161384,880707,"Rilke, Rainer Maria an Rilke, Phia [Briefe]"
+HS,displayAddition1,text,Dritte Zeile der Trefferliste,921508,79 %,921508,110948,1960
+HS,displayAddition2,text,Vierte Zeile der Trefferliste,1153210,99 %,1153210,12264,"COTTA:Briefe - [Bestand des Cotta-Archivs, Archiv]"
+HS,displayName,text,Zweite Zeile der Trefferliste gebildet aus Personen und Körperschaften,1161379,100 %,1161379,753640,"Koselleck, Reinhart (1923-2006) [Verfasser/in]"
+HS,exportDC,string,Datensatz im DC-Format,1161384,100 %,1161384,1161384,"<oai_dc:dc xmlns:oai_dc=""http://www.openarchives.org/OAI/2.0/oai_dc/"" xmlns:dc=""http://purl.org/dc/elements/1.1/"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd"">\n  <dc:title>Fickel, Lieselotte an Domin, Hilde</dc:title>\n  <dc:creator>Fickel, Lieselotte</dc:creator>\n  <dc:contributor>Domin, Hilde (1909-2006)</dc:contributor>\n  <dc:type>Brief</dc:type>\n  <dc:type>Handschrift< (...)"
+HS,exportMODS,string,Datensatz im MODS-Format,1161384,100 %,1161384,1161384,"<mods xmlns:xlink=""http://www.w3.org/1999/xlink"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xmlns=""http://www.loc.gov/mods/v3"" version=""3.8"" xsi:schemaLocation=""http://www.loc.gov/mods/v3 http://www.loc.gov/standards/mods/v3/mods-3-8.xsd"">\n  <titleInfo>\n    <title>Bense, Max: Sammlung Drei Rest-Gedichte [Gedichte]</title>\n  </titleInfo>\n  <titleInfo type=""abbreviated"">\n    <title>Drei Rest-Gedichte</title>\n  </titleInfo>\n  <name type=""personal"">\n    <namePart>Bense, Max (1910- (...)"
+HS,exportRIS,string,Datensatz im RIS-Format,1161384,100 %,1161384,1161384,"TY  - GEN\nAN  - HS.2008.0095\nAU  - Koselleck, Reinhart\nAV  - Benutzung nur bedingt möglich!. Für nähere Angaben wenden Sie sich bitte an die Auskunft des Deutschen Literaturarchivs Marbach:. Telefon: +49 7144 848 425. E-Mail: auskunft-handschriften@dla-marbach.de\nCN  - HS008206899\nDB  - C:Koselleck, Reinhart\nID  - HS00820689\nLA  - Deutsch\nM3  - Verschiedenes\nM3  - Bucheinlagen\nN1  - Umfang: 12 Einheiten\nN2  - Einlagen zwischen vorderem Buchdeckel und Titelblatt: Zeitungsausschnitt (Mi (...)"
+HS,extent,text,,961386,83 %,961386,120773,1 Bl.
+HS,filterAuthority_mv,strings,Facette Personen und Körperschaften,1161380,100 %,2702930,385242,"['Koselleck, Reinhart (1923-2006)']"
+HS,filterAuthorityRelation_mv,strings,Facette Personen und Körperschaften mit Relationen,1161380,100 %,3131202,593209,"['Koselleck, Reinhart (1923-2006)␝Von']"
+HS,filterAuthorityRole_mv,strings,Facette Personen und Körperschaften mit Funktionsbezeichnungen,1161380,100 %,3133258,680157,"['Rilke, Rainer Maria (1875-1926)␝Verfasser/Urheber']"
+HS,filterCollection_mv,strings,Facette Sammlung,1153210,99 %,1153210,12264,COTTA:Briefe
+HS,filterDatePoint_mv,datepoints,Facette Zeit (Zeitpunkte),921506,79 %,1135266,74520,['1960-01-01T00:00:00Z']
+HS,filterDateRange_mv,dateranges,Facette Zeit (Zeiträume),921506,79 %,921506,110941,1960
 HS,filterDigital,boolean,Filter Digital,3823,0 %,3823,1,True
-HS,filterFormContent_mv,strings,Facette Form und Inhalt,1161304,100 %,1270950,73,['Brief']
-HS,filterLanguage_mv,strings,Facette Sprache,1158281,100 %,1170633,71,['Deutsch']
-HS,filterLanguageType_mv,strings,Facette Sprache mit Typ,1158281,100 %,1170633,71,['Deutsch␝Original']
-HS,filterLocation_mv,strings,Facette Ort,710989,61 %,822069,29537,['Stuttgart']
-HS,filterLocationType_mv,strings,Facette Ort mit Typ,710989,61 %,822084,29850,['Stuttgart␝Entstehungsort']
+HS,filterFormContent_mv,strings,Facette Form und Inhalt,1161382,100 %,1271042,73,['Brief']
+HS,filterLanguage_mv,strings,Facette Sprache,1158359,100 %,1170711,71,['Deutsch']
+HS,filterLanguageType_mv,strings,Facette Sprache mit Typ,1158359,100 %,1170711,71,['Deutsch␝Original']
+HS,filterLocation_mv,strings,Facette Ort,711049,61 %,822142,29539,['Stuttgart']
+HS,filterLocationType_mv,strings,Facette Ort mit Typ,711049,61 %,822157,29852,['Stuttgart␝Entstehungsort']
 HS,filterMedium_mv,strings,Facette Sammlung,3131,0 %,3131,4,Noten
-HS,filterRecent,daterange,Facette Neu im Katalog,1161306,100 %,1161306,7010,2007-10-20
-HS,filterSource,string,Facette Datenbestand,1161306,100 %,1161306,1,Handschriften Einzelnachweise
-HS,filterSubject_mv,strings,Facette Thema,123289,11 %,213150,54494,"['Brecht, Bertolt (1898-1956)']"
-HS,filterType_mv,strings,Facette Medientyp,1161306,100 %,1161306,1,Handschriften
-HS,genre,text,,1161304,100 %,1161304,14,Briefe
-HS,genreOther_mv,texts,,33130,3 %,42394,14,['Verschiedenes']
-HS,genreSub,text,,61007,5 %,61007,83,Provenienzmaterial
-HS,genreSubOther_mv,texts,,15260,1 %,15764,29,['Verlagsnotizen']
-HS,id,string,,1161306,100 %,1161306,1161306,HS00739518
-HS,item_display_mv,texts,aus AU display,17105,1 %,17105,16604,L:Rara. 202202039. Dichterische Weisung
-HS,item_id_mv,strings,,17105,1 %,17105,16605,AU01030404
-HS,item_manifestation_display_mv,texts,aus AK display,17103,1 %,17103,15687,Gedichte
-HS,item_manifestation_id_mv,strings,,17103,1 %,17103,15863,AK00697902
-HS,language_mv,texts,,1158281,100 %,1170646,71,['Deutsch']
-HS,location_mv,texts,,116220,10 %,116400,27382,['Bibliothek']
-HS,locationBoxNumber,string,,7036,1 %,7036,338,19
-HS,locationFolderNumber,string,,45661,4 %,45661,8965,2
-HS,mediaNumber,string,,1161306,100 %,1161306,1161306,HS012834613
+HS,filterRecent,daterange,Facette Neu im Katalog,1161384,100 %,1161384,7011,2007-10-20
+HS,filterSource,string,Facette Datenbestand,1161384,100 %,1161384,1,Handschriften Einzelnachweise
+HS,filterSubject_mv,strings,Facette Thema,123301,11 %,213164,54499,"['Brecht, Bertolt (1898-1956)']"
+HS,filterType_mv,strings,Facette Medientyp,1161384,100 %,1161384,1,Handschriften
+HS,genre,text,,1161382,100 %,1161382,14,Briefe
+HS,genreOther_mv,texts,,33136,3 %,42400,14,['Verschiedenes']
+HS,genreSub,text,,61012,5 %,61012,83,Provenienzmaterial
+HS,genreSubOther_mv,texts,,15263,1 %,15767,29,['Verlagsnotizen']
+HS,id,string,,1161384,100 %,1161384,1161384,HS00186975
+HS,item_display_mv,texts,aus AU display,17109,1 %,17109,16608,L:Rara. 202202039. Dichterische Weisung
+HS,item_id_mv,strings,,17109,1 %,17109,16609,AU01030404
+HS,item_manifestation_display_mv,texts,aus AK display,17107,1 %,17107,15691,Gedichte
+HS,item_manifestation_id_mv,strings,,17107,1 %,17107,15867,AK00697902
+HS,language_mv,texts,,1158359,100 %,1170724,71,['Deutsch']
+HS,location_mv,texts,,116222,10 %,116402,27384,['Bibliothek']
+HS,locationBoxNumber,string,,7065,1 %,7065,338,19
+HS,locationFolderNumber,string,,45690,4 %,45690,8965,2
+HS,mediaNumber,string,,1161384,100 %,1161384,1161384,HS001457251
 HS,microform_mv,texts,,62009,5 %,62128,8696,['5+']
 HS,nameOriginal_mv,texts,,2094,0 %,2094,1433,Ingrid Greenburger
-HS,note,text,,124676,11 %,124676,44023,Honoraranweisung
+HS,note,text,,124680,11 %,124680,44025,Honoraranweisung
 HS,object_display,text,aus BI display,548,0 %,548,483,Illustration zu einem Brief von Rainer Maria Rilke [Zeichnung]
 HS,object_id,string,,548,0 %,548,536,BI00005703
-HS,parent_display_mv,texts,aus HS display,145105,12 %,145105,63312,"Rilke, Rainer Maria: ""Skizzenbuch"" [Gedichte]"
-HS,parent_id_mv,strings,,145105,12 %,145105,76032,HS00581086
-HS,parent_type_mv,strings,,145055,12 %,145055,8,Bei
+HS,parent_display_mv,texts,aus HS display,145116,12 %,145116,63316,"Rilke, Rainer Maria: ""Skizzenbuch"" [Gedichte]"
+HS,parent_id_mv,strings,,145116,12 %,145116,76036,HS00581086
+HS,parent_type_mv,strings,,145066,12 %,145066,8,Bei
 HS,personAbout_comment_mv,texts,,288,0 %,2030,2,['[mutmaßlich]']
-HS,personAbout_display_mv,texts,aus PE display,104233,9 %,139542,31318,"['Brecht, Bertolt (1898-1956)']"
-HS,personAbout_id_mv,strings,,104233,9 %,139542,31329,['PE00001131']
-HS,personAbout_role_mv,strings,,104159,9 %,139468,6,['[Behandelte Person]']
-HS,personBy_comment_mv,texts,,9923,1 %,18904,9,['[mutmaßlich]']
-HS,personBy_display_mv,texts,aus PE display,981420,85 %,1186381,294040,"['Rilke, Rainer Maria (1875-1926)']"
-HS,personBy_id_mv,strings,,981420,85 %,1186381,296181,['PE00001397']
-HS,personBy_role_mv,strings,,981371,85 %,1186332,19,['[Verfasser/in]']
-HS,personTo_comment_mv,texts,,4016,0 %,5617,6,['[mutmaßlich]']
-HS,personTo_display_mv,texts,aus PE display,834095,72 %,991271,180635,"['Jünger, Ernst (1895-1998)']"
-HS,personTo_id_mv,strings,,834095,72 %,991271,181813,['PE00001233']
-HS,personTo_role_mv,strings,,719730,62 %,746479,5,['[Adressat/in]']
+HS,personAbout_display_mv,texts,aus PE display,104245,9 %,139556,31323,"['Brecht, Bertolt (1898-1956)']"
+HS,personAbout_id_mv,strings,,104245,9 %,139556,31334,['PE00001131']
+HS,personAbout_role_mv,strings,,104171,9 %,139482,6,['[Behandelte Person]']
+HS,personBy_comment_mv,texts,,9926,1 %,18911,9,['[mutmaßlich]']
+HS,personBy_display_mv,texts,aus PE display,981482,85 %,1186464,294053,"['Rilke, Rainer Maria (1875-1926)']"
+HS,personBy_id_mv,strings,,981482,85 %,1186464,296194,['PE00001397']
+HS,personBy_role_mv,strings,,981433,85 %,1186415,19,['[Verfasser/in]']
+HS,personTo_comment_mv,texts,,4017,0 %,5618,6,['[mutmaßlich]']
+HS,personTo_display_mv,texts,aus PE display,834140,72 %,991337,180644,"['Jünger, Ernst (1895-1998)']"
+HS,personTo_id_mv,strings,,834140,72 %,991337,181822,['PE00001233']
+HS,personTo_role_mv,strings,,719764,62 %,746519,5,['[Adressat/in]']
 HS,photoNegativeNumber_mv,strings,,1040,0 %,1358,1325,['Mikroform benutzen']
-HS,place_mv,texts,,778606,67 %,933415,29407,['Stuttgart']
-HS,schemaVersion,string,,1161306,100 %,1161306,1,1.0.0
-HS,searchBoost,float,Gewichtung Relevanzranking,1161306,100 %,1161306,1,1
-HS,searchCollectionCreator_display_mv,texts,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),1153130,99 %,1394076,5870,"['Suhrkamp-Verlag <Frankfurt, Main> (1950-)']"
-HS,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),1153130,99 %,1394076,5870,['KS00001261']
-HS,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,921444,79 %,1704748,153629,['1960']
-HS,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,1161302,100 %,2756083,405967,['PE00000144']
-HS,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,1161302,100 %,2702726,364302,"['Koselleck, Reinhart']"
-HS,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",108087,9 %,150465,33964,"['Brecht, Bertolt']"
+HS,place_mv,texts,,778676,67 %,933505,29409,['Stuttgart']
+HS,schemaVersion,string,,1161384,100 %,1161384,1,1.0.0
+HS,searchBoost,float,Gewichtung Relevanzranking,1161384,100 %,1161384,1,1
+HS,searchCollectionCreator_display_mv,texts,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),1153208,99 %,1394212,5870,"['Suhrkamp-Verlag <Frankfurt, Main> (1950-)']"
+HS,searchCollectionCreator_id_mv,strings,Personen/Körperschaften mit Relation „Über“ aus verknüpften Bestandsdatensätzen (BF),1153208,99 %,1394212,5870,['KS00001261']
+HS,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,921506,79 %,1704866,153629,['1960']
+HS,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,1161380,100 %,2756290,405981,['PE00000144']
+HS,searchName_mv,texts,Personen/Körperschaften für erweiterte Suche,1161380,100 %,2702930,364316,"['Koselleck, Reinhart']"
+HS,searchNameAbout_mv,texts,"Personen/Körperschaften mit Relation ""Über"" für erweiterte Suche",108099,9 %,150479,33969,"['Brecht, Bertolt']"
 HS,searchNameAt_mv,texts,"Personen/Körperschaften mit Relation ""Unter"" für erweiterte Suche",???,???,???,???,???
-HS,searchNameBy_mv,texts,"Personen/Körperschaften mit Relation ""Von"" für erweiterte Suche",1142725,98 %,1634202,325169,"[""J.-G.-Cotta'sche Buchhandlung <Stuttgart>""]"
-HS,searchNameTo_mv,texts,"Personen/Körperschaften mit Relation ""An"" für erweiterte Suche",946052,81 %,1346295,204741,"['Jünger, Ernst']"
-HS,searchVariant_mv,texts,"Verweisungsformen verknüpfter Personen, Körperschaften und Werke",1083564,93 %,10681815,297447,"['Suhrkamp-Theaterverlag <Frankfurt, Main>', 'Suhrkamp-Verlag <Berlin und Frankfurt, Main>']"
-HS,sortingKey,string,,1161300,100 %,1161300,249245,"SUHRKAMPVERLAG FRANKFURT, MAIN"
-HS,sortingKeySub,string,,929607,80 %,929607,182828,"JUENGER, ERNST"
-HS,sortingTitleMain,string,,237885,20 %,237885,182512,GEDICHTE
+HS,searchNameBy_mv,texts,"Personen/Körperschaften mit Relation ""Von"" für erweiterte Suche",1142799,98 %,1634328,325184,"[""J.-G.-Cotta'sche Buchhandlung <Stuttgart>""]"
+HS,searchNameTo_mv,texts,"Personen/Körperschaften mit Relation ""An"" für erweiterte Suche",946111,81 %,1346395,204752,"['Jünger, Ernst']"
+HS,searchVariant_mv,texts,"Verweisungsformen verknüpfter Personen, Körperschaften und Werke",1083636,93 %,10682381,297460,"['Suhrkamp-Theaterverlag <Frankfurt, Main>', 'Suhrkamp-Verlag <Berlin und Frankfurt, Main>']"
+HS,sortingKey,string,,1161378,100 %,1161378,249256,"SUHRKAMPVERLAG FRANKFURT, MAIN"
+HS,sortingKeySub,string,,929665,80 %,929665,182836,"JUENGER, ERNST"
+HS,sortingTitleMain,string,,237905,20 %,237905,182525,GEDICHTE
 HS,sortingTitleOther,string,,39482,3 %,39482,33614,LYRIDEN
-HS,source,string,,1161306,100 %,1161306,1,HS
-HS,statusLoan,string,,1161297,100 %,1161297,9,Am Standort
+HS,source,string,,1161384,100 %,1161384,1,HS
+HS,statusLoan,string,,1161375,100 %,1161375,9,Am Standort
 HS,subject_display_mv,texts,aus TH display,8319,1 %,9473,1795,['Vertrag']
 HS,subject_id_mv,strings,,8319,1 %,9473,1796,['TH00022081']
 HS,subject_useTerm_mv,texts,aus TH useTerm_display_mv,4,0 %,4,1,Warstade
 HS,subject_usedFor_mv,texts,aus TH usedFor_display_mv,6729,1 %,29207,4589,"['Abkommen <Vertrag>', 'Kontrakt', 'Vertragsgestaltung', 'Verträge']"
-HS,subjectOther_mv,texts,,14955,1 %,14955,7559,Vertrag
-HS,title,text,,1161306,100 %,1161306,880641,"Rilke, Rainer Maria an Rilke, Phia"
-HS,titleMain_category,text,,45783,4 %,45783,4,Konvolut
-HS,titleMain_comment,text,,43965,4 %,43965,21466,Entwurf
-HS,titleMain_text,text,,237905,20 %,237905,181928,Gedichte
-HS,titleMain_type,string,,195630,17 %,195630,8,Titel von Bearbeiter/in
+HS,subjectOther_mv,texts,,14956,1 %,14956,7560,Vertrag
+HS,title,text,,1161384,100 %,1161384,880707,"Rilke, Rainer Maria an Rilke, Phia"
+HS,titleMain_category,text,,45787,4 %,45787,4,Konvolut
+HS,titleMain_comment,text,,43968,4 %,43968,21467,Entwurf
+HS,titleMain_text,text,,237925,20 %,237925,181943,Gedichte
+HS,titleMain_type,string,,195650,17 %,195650,8,Titel von Bearbeiter/in
 HS,titleOther_category_mv,texts,,5365,0 %,7754,8,['Konvolut']
 HS,titleOther_comment_mv,texts,,4397,0 %,6309,1818,['Originaltitel']
 HS,titleOther_text_mv,texts,,39126,3 %,49189,40571,['Lyriden']
 HS,titleOther_type_mv,strings,,35629,3 %,45482,11,['Manuskripttitel']
-HS,url,string,,1161306,100 %,1161306,1161306,https://www.dla-marbach.de/find/opac/id/HS01104481
-HS,usageRestriction,text,,1161306,100 %,1161306,3,benutzbar
+HS,url,string,,1161384,100 %,1161384,1161384,https://www.dla-marbach.de/find/opac/id/HS00053519
+HS,usageRestriction,text,,1161384,100 %,1161384,3,benutzbar
 HS,usageRestrictionComment,text,,19643,2 %,19643,142,Nur Digitalisat oder Mikroform benutzbar
-HS,usageRestrictionNote,text,Benutzungshinweis,804928,69 %,804928,8,Nur mit Einverständnis der beteiligten Personen ausleihbar!\nFür nähere Angaben wenden Sie sich bitte an die Auskunft des Deutschen Literaturarchivs Marbach:\nTelefon: +49 7144 848 425\nE-Mail: auskunft-handschriften@dla-marbach.de
+HS,usageRestrictionNote,text,Benutzungshinweis,804949,69 %,804949,8,Nur mit Einverständnis der beteiligten Personen ausleihbar!\nFür nähere Angaben wenden Sie sich bitte an die Auskunft des Deutschen Literaturarchivs Marbach:\nTelefon: +49 7144 848 425\nE-Mail: auskunft-handschriften@dla-marbach.de
 HS,website_description_mv,texts,,1308,0 %,1312,23,['RISM']
 HS,website_url_mv,strings,,1309,0 %,1313,1302,['http://www.germ.uni-tuebingen.de/abteilungen/neuere-deutsche-literatur/tuebinger-poetik-dozentur.html']
 HS,work_display_mv,texts,aus AK display,43396,4 %,53231,18105,"['Piper, Reinhard (1879-1953). Vormittag (Autobiografie)']"
 HS,work_id_mv,strings,,43396,4 %,53231,18117,['AK00166189']
-KS,categoryEntity_mv,texts,,39027,29 %,39129,27,['Sonstige Körperschaft']
-KS,categoryIndex_mv,texts,,132747,100 %,132805,5,['Körperschaft']
+KS,categoryEntity_mv,texts,,39032,29 %,39134,27,['Sonstige Körperschaft']
+KS,categoryIndex_mv,texts,,132753,100 %,132811,5,['Körperschaft']
 KS,classificationNewspaper_comment_mv,texts,,1788,1 %,1823,76,['Verlage']
 KS,classificationNewspaper_text_mv,texts,,1794,1 %,1829,77,['2f2']
 KS,classificationOther_comment_mv,texts,,3852,3 %,4264,116,"['Buchhandel, Verlagswesen / Einzelne Verlage und Buchhandlungen (A-E)']"
 KS,classificationOther_text_mv,texts,,3880,3 %,4292,136,['S2.6.3.1']
-KS,confidential,boolean,,132747,100 %,132747,1,False
-KS,country_mv,texts,,78242,59 %,84934,215,['Deutschland']
+KS,confidential,boolean,,132753,100 %,132753,1,False
+KS,country_mv,texts,,78249,59 %,84941,215,['Deutschland']
 KS,dateActivityEnd,daterange,,228,0 %,228,122,1945
 KS,dateActivityStart,daterange,,564,0 %,564,199,1878
-KS,dateCataloged,daterange,,132653,100 %,132653,7949,1997-06-11
-KS,dateLifespanEnd,daterange,,6985,5 %,6985,2429,1990
-KS,dateLifespanStart,daterange,,15763,12 %,15763,3927,1946
-KS,dateModified,daterange,,132747,100 %,132747,1,2026-12-13
-KS,display,text_normalized,Hauptbezeichnung,132747,100 %,132747,128177,Müller
-KS,displayAddition1,text,Dritte Zeile der Trefferliste,64930,49 %,64930,9536,Berlin
-KS,displayAddition2,text,Vierte Zeile der Trefferliste,132747,100 %,132747,7,Körperschaft
-KS,filterDatePoint_mv,datepoints,Facette Zeit (Zeitpunkte),16905,13 %,23494,5361,['2012-01-01T00:00:00Z']
-KS,filterDateRange_mv,dateranges,Facette Zeit (Zeiträume),16905,13 %,16936,7303,['2012']
-KS,filterLocation_mv,strings,Facette Ort,33883,26 %,36555,4475,['Berlin']
-KS,filterLocationType_mv,strings,Facette Ort mit Typ,33883,26 %,36555,5197,['Berlin␝Sitz']
-KS,filterSource,string,Facette Datenbestand,132747,100 %,132747,1,Körperschaften
-KS,filterType_mv,strings,Facette Medientyp,132747,100 %,132747,1,Normdaten
-KS,gnd_id_mv,strings,,60031,45 %,60033,59864,['5266528-8']
-KS,gnd_type_mv,strings,,24119,18 %,24121,7,['GND-Nr.']
+KS,dateCataloged,daterange,,132659,100 %,132659,7950,1997-06-11
+KS,dateLifespanEnd,daterange,,6986,5 %,6986,2429,1990
+KS,dateLifespanStart,daterange,,15764,12 %,15764,3927,2012
+KS,dateModified,daterange,,132753,100 %,132753,1,2026-12-14
+KS,display,text_normalized,Hauptbezeichnung,132753,100 %,132753,128182,Müller
+KS,displayAddition1,text,Dritte Zeile der Trefferliste,64936,49 %,64936,9537,Berlin
+KS,displayAddition2,text,Vierte Zeile der Trefferliste,132753,100 %,132753,7,Körperschaft
+KS,filterDatePoint_mv,datepoints,Facette Zeit (Zeitpunkte),16906,13 %,23496,5361,['2012-01-01T00:00:00Z']
+KS,filterDateRange_mv,dateranges,Facette Zeit (Zeiträume),16906,13 %,16937,7303,['2012']
+KS,filterLocation_mv,strings,Facette Ort,33887,26 %,36559,4475,['Berlin']
+KS,filterLocationType_mv,strings,Facette Ort mit Typ,33887,26 %,36559,5197,['Berlin␝Sitz']
+KS,filterSource,string,Facette Datenbestand,132753,100 %,132753,1,Körperschaften
+KS,filterType_mv,strings,Facette Medientyp,132753,100 %,132753,1,Normdaten
+KS,gnd_id_mv,strings,,60040,45 %,60042,59873,['2099677-9']
+KS,gnd_type_mv,strings,,24128,18 %,24130,7,['GND-Nr.']
 KS,host_display_mv,texts,aus KS display,113,0 %,142,119,['Literaturwerkstatt Berlin (1991-2016)']
-KS,host_id_mv,strings,,113,0 %,142,119,['KS00018933']
-KS,id,string,,132747,100 %,132747,132747,KS00166830
+KS,host_id_mv,strings,,113,0 %,142,119,"['KS00011776', 'KS00113908']"
+KS,id,string,,132753,100 %,132753,132753,KS00103609
 KS,linkCommonsImage_file_mv,strings,aus lobid-gnd depiction und Wikidata P18,5108,4 %,6692,6525,['Reichsadler%20Deutsches%20Reich%20%281935%E2%80%931945%29.svg']
 KS,linkCommonsImage_rights_mv,strings,generiert aus Wikimedia Commons Artist/License,5108,4 %,6692,4579,['Wikimedia Commons | Public domain']
 KS,linkFilmportal_mv,strings,aus lobid-gnd sameAs:filmportal und Wikidata P2639,16,0 %,17,16,['d3866fa5a63f4e5482ce72dc08e466ac']
 KS,linkWikidata,string,aus lobid-gnd,8993,7 %,8993,8845,Q2415675
-KS,linkWikidataWebsite_mv,strings,aus Wikidata P856,6096,5 %,6907,6804,['https://markk-hamburg.de/']
+KS,linkWikidataWebsite_mv,strings,aus Wikidata P856,6096,5 %,6907,6804,['https://www.ullstein.de/']
 KS,linkWikipedia,string,aus lobid sameAs:dewiki,7070,5 %,7070,7037,Hessischer_Rundfunk
 KS,nameAlternative_comment_mv,texts,,1464,1 %,10095,703,"['␣', '␣', 'nswd', '␣', '␣']"
-KS,nameAlternative_name_mv,texts,,49717,37 %,130530,122787,['VHS']
+KS,nameAlternative_name_mv,texts,,49717,37 %,130530,122787,"['Zentrales Poetenseminar', 'Zentrales Poetenseminar der FDJ']"
 KS,nameAlternative_suffix_mv,texts,,5626,4 %,24954,6905,['$gFirma']
 KS,nameAlternative_type_mv,strings,,10483,8 %,45465,30,['Bisherige Vorzugsbenennung']
 KS,nameFormerOrLater_display_mv,texts,aus KS display,175,0 %,185,173,['PEN-Zentrum Deutschland']
 KS,nameFormerOrLater_id_mv,strings,,175,0 %,185,173,['KS00025892']
-KS,nameOriginal_mv,texts,,39359,30 %,94868,87481,['Stadtarchiv']
-KS,nameTemporary_display_mv,texts,aus KS display,282,0 %,313,301,['Deutsche Bank und Disconto-Gesellschaft <Berlin>']
-KS,nameTemporary_id_mv,strings,,282,0 %,313,301,['KS00063561']
+KS,nameOriginal_mv,texts,,39362,30 %,94873,87485,['Stadtarchiv']
+KS,nameTemporary_display_mv,texts,aus KS display,282,0 %,313,301,['Deutschland <Bundesrepublik> / Bundesminister für Wirtschaft und Finanzen']
+KS,nameTemporary_id_mv,strings,,282,0 %,313,301,['KS00052010']
 KS,noteExplanatory_text_mv,texts,,16365,12 %,22374,13048,['gnd1']
 KS,noteExplanatory_type_mv,strings,,9654,7 %,15292,11,"['Biografische, historische und andere Angaben']"
 KS,parent_display_mv,texts,aus KS display,6696,5 %,6968,3171,['Deutsches Reich (1871-1945)']
 KS,parent_id_mv,strings,,6696,5 %,6968,3179,['KS00001022']
-KS,place_mv,texts,,64930,49 %,64930,8328,Berlin
+KS,place_mv,texts,,64936,49 %,64936,8329,Berlin
 KS,predecessor_display_mv,texts,aus KS display,5168,4 %,5534,5434,['Université <Paris>']
 KS,predecessor_id_mv,strings,,5168,4 %,5534,5437,['KS00031156']
-KS,reference_text_mv,texts,,21316,16 %,28731,7326,['GND']
-KS,reference_type_mv,strings,,17985,14 %,24896,6,['positiv']
+KS,reference_text_mv,texts,,21317,16 %,28732,7326,['GND']
+KS,reference_type_mv,strings,,17986,14 %,24897,6,['positiv']
 KS,relation_comment_mv,texts,,1213,1 %,6678,1011,['gegründet durch']
-KS,relation_id_mv,strings,,42342,32 %,167943,80936,['KS00017343']
-KS,relation_text_mv,texts,,42839,32 %,168515,85466,['Berlin']
-KS,relation_type_mv,strings,,42853,32 %,168529,48,"['Sitz, Ort']"
-KS,schemaVersion,string,,132747,100 %,132747,1,1.0.0
-KS,searchBoost,float,Gewichtung Relevanzranking,132747,100 %,132747,1,0.5
-KS,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,16905,13 %,30980,10751,['2012']
-KS,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,132747,100 %,132747,132747,KS00166830
-KS,searchEntityScore,int,Anzahl der Verweise auf den Normdatensatz,132747,100 %,132747,589,2
-KS,searchSuggestPayload,string,ID und Anzeigetitel für Suggester (Trennzeichen: ␝),132747,100 %,132747,132747,KS00084598␝Verein Deutscher Lebensversicherer
-KS,searchSuggestTerm_mv,strings,Suchbegriffe für Suggester,132747,100 %,358145,297675,"['Müller', 'Müller']"
+KS,relation_id_mv,strings,,42346,32 %,167954,80941,['KS00017343']
+KS,relation_text_mv,texts,,42843,32 %,168526,85471,['Berlin']
+KS,relation_type_mv,strings,,42857,32 %,168540,48,"['Sitz, Ort']"
+KS,schemaVersion,string,,132753,100 %,132753,1,1.0.0
+KS,searchBoost,float,Gewichtung Relevanzranking,132753,100 %,132753,1,0.5
+KS,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,16906,13 %,30982,10751,['2012']
+KS,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,132753,100 %,132753,132753,KS00103609
+KS,searchEntityScore,int,Anzahl der Verweise auf den Normdatensatz,132753,100 %,132753,590,2
+KS,searchSuggestPayload,string,ID und Anzeigetitel für Suggester (Trennzeichen: ␝),132753,100 %,132753,132753,KS00103851␝Katholisches Studentenheim <Berlin-Schmargendorf>
+KS,searchSuggestTerm_mv,strings,Suchbegriffe für Suggester,132753,100 %,358156,297682,"['Müller', 'Müller']"
 KS,seeAlso_display_mv,texts,aus KS display,90,0 %,121,91,['S. Fischer-Verlag']
 KS,seeAlso_id_mv,strings,,90,0 %,121,91,['KS00131373']
-KS,source,string,,132747,100 %,132747,1,KS
-KS,statusCataloging,string,,11914,9 %,11914,7,Andere Ansetzung
-KS,successor_display_mv,texts,aus KS display,4729,4 %,4872,4656,"['Deutsches Rotes Kreuz <Deutschland, Deutsches Reich>']"
-KS,successor_id_mv,strings,,4729,4 %,4872,4660,['KS00048067']
-KS,title,text,,132746,100 %,132746,127656,Müller
-KS,titleSuffix,text,,5370,4 %,5370,890,Veranstaltung
-KS,url,string,,132747,100 %,132747,132747,https://www.dla-marbach.de/find/opac/id/KS00069060
-KS,website_description_mv,texts,,8289,6 %,9595,5325,['Homepage']
-KS,website_url_mv,strings,,8849,7 %,10171,9892,['https://www.frauenrat.de/deutsch/verband/geschichte.html']
+KS,source,string,,132753,100 %,132753,1,KS
+KS,statusCataloging,string,,11915,9 %,11915,6,Andere Ansetzung
+KS,successor_display_mv,texts,aus KS display,4729,4 %,4872,4656,['Vereinte Dienstleistungsgewerkschaft (2001-)']
+KS,successor_id_mv,strings,,4729,4 %,4872,4660,['KS00045647']
+KS,title,text,,132752,100 %,132752,127661,Müller
+KS,titleSuffix,text,,5371,4 %,5371,891,Veranstaltung
+KS,url,string,,132753,100 %,132753,132753,https://www.dla-marbach.de/find/opac/id/KS00029629
+KS,website_description_mv,texts,,8290,6 %,9596,5326,['Homepage']
+KS,website_url_mv,strings,,8850,7 %,10172,9893,['https://www.frauenrat.de/deutsch/verband/geschichte.html']
 MM,accessLevel,string,,123676,84 %,123676,12,campus
-MM,category,text,,147432,100 %,147432,8,LNK
-MM,dateCataloged,daterange,,147431,100 %,147431,5421,2026-10-30
-MM,dateModified,daterange,,147432,100 %,147432,2224,2026-05-11
-MM,display,text_normalized,Hauptbezeichnung,147432,100 %,147432,139529,Elektronische Ressource: Zugang
+MM,category,text,,147433,100 %,147433,8,LNK
+MM,dateCataloged,daterange,,147432,100 %,147432,5422,2026-10-30
+MM,dateModified,daterange,,147433,100 %,147433,2225,2026-05-11
+MM,display,text_normalized,Hauptbezeichnung,147433,100 %,147433,139530,Elektronische Ressource: Zugang
 MM,fileExtension,string,Dateinamenserweiterung,117217,80 %,117217,11,jpg
-MM,filePath,string,,147432,100 %,147432,147385,https://digital.dla-marbach.de/files/dbst02/public/2020/20200930/20200930-0001.pdf?media_access=public
+MM,filePath,string,,147433,100 %,147433,147386,https://digital.dla-marbach.de/files/dbst02/public/2020/20200930/20200930-0001.pdf?media_access=public
 MM,hyperlink,string,Link zum Objekt,123632,84 %,123632,123598,https://digital.dla-marbach.de/files/dbst02/public/2020/20200930/20200930-0001.pdf?media_access=public
-MM,id,string,,147432,100 %,147432,147432,MM01529270
+MM,id,string,,147433,100 %,147433,147433,MM00037330
 MM,license,string,,3109,2 %,3109,3,CC0
 MM,licenseNote,text,,1201,1 %,1201,115,LiN - Rechte uneingeschränkt erteilt
-MM,schemaVersion,string,,147432,100 %,147432,1,1.0.0
-MM,searchBoost,float,Gewichtung Relevanzranking,147432,100 %,147432,1,0.1
-MM,source,string,,147432,100 %,147432,1,MM
-MM,storageArea,string,,23785,16 %,23785,16,DBST03
+MM,schemaVersion,string,,147433,100 %,147433,1,1.0.0
+MM,searchBoost,float,Gewichtung Relevanzranking,147433,100 %,147433,1,0.1
+MM,source,string,,147433,100 %,147433,1,MM
+MM,storageArea,string,,23786,16 %,23786,16,DBST03
 MM,thumbnail,string,Link zum Vorschaubild,120125,81 %,120125,120101,https://digital.dla-marbach.de/files/accesscopy/audio/public/tts-axd-00001-00100/tts-axd-00009-m01-s01-t01-v01-thumbnail.png
-MM,title,text,,147432,100 %,147432,139529,Elektronische Ressource: Zugang
-MM,url,string,,147432,100 %,147432,147432,https://www.dla-marbach.de/find/opac/id/MM00020632
-PE,categoryEntity_mv,texts,,161553,27 %,161607,16,['Person']
-PE,categoryIndex_mv,texts,,70527,12 %,82872,16,['Literarische/r Autor/in im Sinne der Bibliothek']
-PE,classificationNewspaper_comment_mv,texts,,15667,3 %,15667,35,"Autoren, Kritiker und Übersetzer"
-PE,classificationNewspaper_text_mv,texts,,15676,3 %,15676,42,xy
+MM,title,text,,147433,100 %,147433,139530,Elektronische Ressource: Zugang
+MM,url,string,,147433,100 %,147433,147433,https://www.dla-marbach.de/find/opac/id/MM00029781
+PE,categoryEntity_mv,texts,,161574,27 %,161628,16,['Person']
+PE,categoryIndex_mv,texts,,70532,12 %,82878,16,['Literarische/r Autor/in im Sinne der Bibliothek']
+PE,classificationNewspaper_comment_mv,texts,,15668,3 %,15668,35,"Autoren, Kritiker und Übersetzer"
+PE,classificationNewspaper_text_mv,texts,,15677,3 %,15677,42,xy
 PE,classificationOther_comment_mv,texts,,4,0 %,4,1,Geschichte der Literaturwissenschaft
 PE,classificationOther_text_mv,texts,,11,0 %,11,3,9.9.8
 PE,corporation_display_mv,texts,aus KS display,27,0 %,28,27,"['S.-Fischer-Verlag <Frankfurt, Main> (1950-)']"
 PE,corporation_id_mv,strings,,27,0 %,28,27,['KS00011786']
-PE,country_mv,texts,,167683,28 %,192472,265,['Deutschland']
+PE,country_mv,texts,,167708,28 %,192499,265,['Deutschland']
 PE,dateActivityEnd,daterange,,5888,1 %,5888,315,1920
-PE,dateActivityStart,daterange,,15164,3 %,15164,359,2009
-PE,dateCataloged,daterange,,587848,100 %,587848,7860,1997-06-17
-PE,dateLifespanComment_mv,texts,,12732,2 %,12745,9126,['20./21. Jh.']
-PE,dateLifespanEnd,daterange,,89217,15 %,89217,35829,1945
-PE,dateLifespanStart,daterange,,179005,30 %,179005,45164,1964
-PE,dateModified,daterange,,588646,100 %,588646,1,2026-12-13
-PE,dateRetention,text,,63965,11 %,63965,487,2015
-PE,display,text_normalized,Hauptbezeichnung,588646,100 %,588646,582694,"Fischer, ..."
-PE,displayAddition1,text,Dritte Zeile der Trefferliste,170250,29 %,170250,57321,Schriftsteller
-PE,displayAddition2,text,Vierte Zeile der Trefferliste,15357,3 %,15357,4008,Wirkungsdaten: 2009-
-PE,filterDatePoint_mv,datepoints,Facette Zeit (Zeitpunkte),193400,33 %,289052,65001,['1964-01-01T00:00:00Z']
-PE,filterDateRange_mv,dateranges,Facette Zeit (Zeiträume),193483,33 %,195994,85587,['1964']
-PE,filterLocation_mv,strings,Facette Ort,138558,24 %,242983,32995,['Berlin']
-PE,filterLocationType_mv,strings,Facette Ort mit Typ,138558,24 %,242983,42538,['Berlin␝Wirkungsort']
-PE,filterSource,string,Facette Datenbestand,588646,100 %,588646,1,Personen
-PE,filterType_mv,strings,Facette Medientyp,588646,100 %,588646,1,Normdaten
-PE,gender,string,,192362,33 %,192362,4,männlich
-PE,gnd_id_mv,strings,,202237,34 %,203325,203235,['121978281']
-PE,gnd_type_mv,strings,,202229,34 %,203317,5,['GND-Nr.']
-PE,id,string,,588646,100 %,588646,588646,PE00497511
-PE,linkCommonsImage_file_mv,strings,aus lobid-gnd depiction und Wikidata P18,44112,7 %,47831,46819,['Ferdinand%20Bruckner.jpg']
+PE,dateActivityStart,daterange,,15156,3 %,15156,359,2009
+PE,dateCataloged,daterange,,587897,100 %,587897,7861,1997-06-17
+PE,dateLifespanComment_mv,texts,,12721,2 %,12734,9119,['20./21. Jh.']
+PE,dateLifespanEnd,daterange,,89231,15 %,89231,35833,1945
+PE,dateLifespanStart,daterange,,179022,30 %,179022,45166,1964
+PE,dateModified,daterange,,588653,100 %,588653,1,2026-12-14
+PE,dateRetention,text,,63976,11 %,63976,487,2015
+PE,display,text_normalized,Hauptbezeichnung,588653,100 %,588653,582712,"Schmidt, Walter"
+PE,displayAddition1,text,Dritte Zeile der Trefferliste,170263,29 %,170263,57327,Schriftsteller
+PE,displayAddition2,text,Vierte Zeile der Trefferliste,15348,3 %,15348,4008,Wirkungsdaten: 2009-
+PE,filterDatePoint_mv,datepoints,Facette Zeit (Zeitpunkte),193408,33 %,289075,65007,['1964-01-01T00:00:00Z']
+PE,filterDateRange_mv,dateranges,Facette Zeit (Zeiträume),193491,33 %,196002,85596,['1964']
+PE,filterLocation_mv,strings,Facette Ort,138572,24 %,243009,32994,['Berlin']
+PE,filterLocationType_mv,strings,Facette Ort mit Typ,138572,24 %,243009,42537,['Berlin␝Wirkungsort']
+PE,filterSource,string,Facette Datenbestand,588653,100 %,588653,1,Personen
+PE,filterType_mv,strings,Facette Medientyp,588653,100 %,588653,1,Normdaten
+PE,gender,string,,192372,33 %,192372,4,männlich
+PE,gnd_id_mv,strings,,202256,34 %,203344,203253,['119380854']
+PE,gnd_type_mv,strings,,202248,34 %,203336,5,['GND-Nr.']
+PE,id,string,,588653,100 %,588653,588653,PE00428466
+PE,linkCommonsImage_file_mv,strings,aus lobid-gnd depiction und Wikidata P18,44112,7 %,47831,46819,['Joergschlicki.jpg']
 PE,linkCommonsImage_rights_mv,strings,aus Wikimedia Commons Artist/License,44112,7 %,47831,21205,['Wikimedia Commons | Public domain']
-PE,linkCommonsSignature_file_mv,strings,aus Wikidata P109,4727,1 %,4756,4749,['Die%20Gartenlaube%20%281867%29%20b%20629%202.jpg']
+PE,linkCommonsSignature_file_mv,strings,aus Wikidata P109,4727,1 %,4756,4749,['C-p-cavafy-signature.svg']
 PE,linkCommonsSignature_rights_mv,strings,generiert aus Wikimedia Commons Artist/License,4727,1 %,4756,3985,['Wikimedia Commons | Public domain']
-PE,linkDeutscheBiographie_mv,strings,aus lobid-gnd,12038,2 %,14871,14841,"['pnd118584162.html#adbcontent', 'pnd118584162.html#ndbcontent']"
-PE,linkFilmportal_mv,strings,aus lobid-gnd sameAs:filmportal und Wikidata P2639,14683,2 %,14891,14793,['e2a6969abccd40d78f15481f4b5c2b63']
-PE,linkWikidata,string,aus lobid-gnd,163843,28 %,163843,163751,Q1084894
-PE,linkWikidataWebsite_mv,strings,aus Wikidata P856,6462,1 %,6675,6664,['https://sholemaleichem.org']
-PE,linkWikipedia,string,aus lobid sameAs:dewiki,81818,14 %,81818,81756,Emmy_Hennings
-PE,nameAlternative_comment_mv,texts,,8091,1 %,64475,3352,['Geburtsname']
-PE,nameAlternative_name_mv,texts,,115769,20 %,337092,325165,"['Meinsam, G.']"
-PE,nameAlternative_suffix_mv,texts,,3144,1 %,39273,5754,['$cjun.']
-PE,nameAlternative_type_mv,strings,,65013,11 %,222249,50,['Verweisung']
-PE,noteExplanatory_text_mv,texts,,95350,16 %,132146,110196,['gnd1']
-PE,noteExplanatory_type_mv,strings,,76825,13 %,111549,42,['Geschichte des Werks']
-PE,noteRemark_text_mv,texts,,956,0 %,1034,929,['SWB']
-PE,noteRemark_type_mv,strings,,678,0 %,733,13,['Biografische Angaben']
-PE,occupation_mv,texts,,170114,29 %,335496,9080,['Schriftsteller']
-PE,place_mv,texts,,140282,24 %,247653,33509,['Berlin']
-PE,placeBirth,text,,107653,18 %,107653,23704,Berlin
-PE,placeDeath,text,,49013,8 %,49013,9469,Berlin
-PE,reference_text_mv,texts,,204418,35 %,404252,72986,['GND']
-PE,reference_type_mv,strings,,144253,25 %,300286,7,['positiv']
-PE,relation_comment_mv,texts,,36042,6 %,228111,15392,"['Ehemann', '␣']"
-PE,relation_id_mv,strings,,148930,25 %,634790,56274,['TH00001621']
-PE,relation_text_mv,texts,,190146,32 %,732774,105220,['Schriftsteller']
-PE,relation_type_mv,strings,,190157,32 %,732785,53,['Charakt. Beruf']
-PE,schemaVersion,string,,588646,100 %,588646,1,1.0.0
-PE,searchBoost,float,Gewichtung Relevanzranking,588646,100 %,588646,1,0.5
-PE,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,193400,33 %,410707,129954,['1964']
-PE,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,222938,38 %,222938,222938,PE00404521
-PE,searchEntityScore,int,Anzahl der Verweise auf diesen Normdatensatz,222938,38 %,222938,1178,2
-PE,searchSuggestPayload,string,ID und Anzeigetitel für Suggester (Trennzeichen: ␝),222938,38 %,222938,222938,"PE00018014␝Gros, Erwin (1865-1926)"
-PE,searchSuggestTerm_mv,strings,Suchbegriffe für Suggester,222938,38 %,539354,526380,"['Meyer, Wilhelm']"
-PE,seeAlso_display_mv,texts,aus PE display,164,0 %,164,164,"Georg, Manfred (1893-1965)"
-PE,seeAlso_id_mv,strings,,164,0 %,164,164,PE00012852
-PE,source,string,,588646,100 %,588646,1,PE
-PE,statusEditing,string,,588646,100 %,588646,3,nicht-individualisiert
-PE,title,text,,588646,100 %,588646,543728,"Müller, Ernst"
+PE,linkDeutscheBiographie_mv,strings,aus lobid-gnd,12038,2 %,14871,14841,['pnd118591029.html#ndbcontent']
+PE,linkFilmportal_mv,strings,aus lobid-gnd sameAs:filmportal und Wikidata P2639,14683,2 %,14891,14793,['6fd6c363144b49739ca6d67f3ba251da']
+PE,linkWikidata,string,aus lobid-gnd,163843,28 %,163843,163751,Q139170042
+PE,linkWikidataWebsite_mv,strings,aus Wikidata P856,6462,1 %,6675,6664,['http://www.brinx-koemmerling.de/seiten/bio_files/vita.pdf']
+PE,linkWikipedia,string,aus lobid sameAs:dewiki,81818,14 %,81818,81756,Lorenzo_Da_Ponte
+PE,nameAlternative_comment_mv,texts,,8089,1 %,64468,3351,['Geburtsname']
+PE,nameAlternative_name_mv,texts,,115776,20 %,337105,325183,"['Meinsam, G.']"
+PE,nameAlternative_suffix_mv,texts,,3143,1 %,39269,5753,['$d1952-']
+PE,nameAlternative_type_mv,strings,,65014,11 %,222253,50,['Verweisung']
+PE,noteExplanatory_text_mv,texts,,95354,16 %,132127,110199,['gnd1']
+PE,noteExplanatory_type_mv,strings,,76826,13 %,111527,42,['Geschichte des Werks']
+PE,noteRemark_text_mv,texts,,954,0 %,1032,927,['SWB']
+PE,noteRemark_type_mv,strings,,676,0 %,731,13,['Biografische Angaben']
+PE,occupation_mv,texts,,170141,29 %,335558,9080,['Schriftsteller']
+PE,place_mv,texts,,140295,24 %,247676,33509,['Berlin']
+PE,placeBirth,text,,107662,18 %,107662,23703,Berlin
+PE,placeDeath,text,,49020,8 %,49020,9469,Berlin
+PE,reference_text_mv,texts,,204424,35 %,404281,72991,['GND']
+PE,reference_type_mv,strings,,144272,25 %,300339,7,['positiv']
+PE,relation_comment_mv,texts,,36048,6 %,228142,15393,"['Ehemann', '␣']"
+PE,relation_id_mv,strings,,148951,25 %,634863,56278,['TH00001621']
+PE,relation_text_mv,texts,,190164,32 %,732842,105224,['Schriftsteller']
+PE,relation_type_mv,strings,,190175,32 %,732853,53,['Charakt. Beruf']
+PE,schemaVersion,string,,588653,100 %,588653,1,1.0.0
+PE,searchBoost,float,Gewichtung Relevanzranking,588653,100 %,588653,1,0.5
+PE,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,193408,33 %,410744,129966,['1964']
+PE,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,222948,38 %,222948,222948,PE00066159
+PE,searchEntityScore,int,Anzahl der Verweise auf diesen Normdatensatz,222948,38 %,222948,1177,2
+PE,searchSuggestPayload,string,ID und Anzeigetitel für Suggester (Trennzeichen: ␝),222948,38 %,222948,222948,"PE00669628␝Falaki, Kamiab (1953-)"
+PE,searchSuggestTerm_mv,strings,Suchbegriffe für Suggester,222948,38 %,539380,526413,"['Meyer, Wilhelm']"
+PE,seeAlso_display_mv,texts,aus PE display,164,0 %,164,164,"Rispeter, Walter (1899-)"
+PE,seeAlso_id_mv,strings,,164,0 %,164,164,PE00051093
+PE,source,string,,588653,100 %,588653,1,PE
+PE,statusEditing,string,,588653,100 %,588653,3,nicht-individualisiert
+PE,title,text,,588653,100 %,588653,543745,"Müller, Wilhelm"
 PE,titlePrefix,text,,8954,2 %,8954,981,Prof. Dr.
-PE,titleSuffix,text,,695,0 %,695,510,Familie
+PE,titleSuffix,text,,696,0 %,696,510,Familie
 PE,titleType,string,,3420,1 %,3420,15,pn
-PE,url,string,,588646,100 %,588646,588646,https://www.dla-marbach.de/find/opac/id/PE00428629
-PE,website_description_mv,texts,,41211,7 %,48817,17560,['Homepage']
-PE,website_url_mv,strings,,42014,7 %,49678,46945,['http://www.deutsche-biographie.de']
-SE,category,text,,234112,100 %,234112,3,Kette Bibliothek
-SE,classificationAuthor_display_mv,texts,aus SY display,148275,63 %,148275,327,A0. Sekundärliteratur (nicht weiter differenziert)
-SE,classificationAuthor_id_mv,strings,,148275,63 %,148275,327,SY00054891
-SE,classificationChain,string,,234327,100 %,234327,233950,PE00022566 TE00039059
+PE,url,string,,588653,100 %,588653,588653,https://www.dla-marbach.de/find/opac/id/PE00560960
+PE,website_description_mv,texts,,41215,7 %,48820,17563,['Homepage']
+PE,website_url_mv,strings,,42018,7 %,49681,46949,['http://www.deutsche-biographie.de']
+SE,category,text,,234118,100 %,234118,3,Kette Bibliothek
+SE,classificationAuthor_display_mv,texts,aus SY display,148280,63 %,148280,327,A0. Sekundärliteratur (nicht weiter differenziert)
+SE,classificationAuthor_id_mv,strings,,148280,63 %,148280,327,SY00054891
+SE,classificationChain,string,,234333,100 %,234333,233956,PE00022566 TE00039059
 SE,classificationForm_display_mv,texts,aus SY display,1626,1 %,1626,12,F7. Einzelne Länder und Orte
 SE,classificationForm_id_mv,strings,,1626,1 %,1626,12,SY00000115
 SE,classificationSubject_display_mv,texts,aus SY display,51534,22 %,51534,4563,S8.1.8.2. Einzelne Tagungen zur deutschen Literatur
 SE,classificationSubject_id_mv,strings,,51534,22 %,51534,4563,SY00004620
 SE,corporation_display_mv,texts,aus KS display,20024,9 %,20066,15309,"['Suhrkamp-Verlag <Frankfurt, Main> (1950-)']"
 SE,corporation_id_mv,strings,,20024,9 %,20066,15311,['KS00001261']
-SE,dateCataloged,daterange,,234340,100 %,234340,6988,2004-10-09
-SE,dateModified,daterange,,234340,100 %,234340,4019,2014-06-22
-SE,display,text_normalized,Hauptbezeichnung,234340,100 %,234340,233770,ohne Titel
-SE,displayAddition1,text,Dritte Zeile der Trefferliste,234112,100 %,234112,3,Kette Bibliothek
-SE,filterSource,string,Facette Datenbestand,234340,100 %,234340,1,Systematikketten
-SE,filterSubject_mv,strings,Facette Thema,160684,69 %,218049,88569,"['Goethe, Johann Wolfgang von (1749-1832)']"
-SE,filterType_mv,strings,Facette Medientyp,234340,100 %,234340,1,Normdaten
-SE,id,string,,234340,100 %,234340,234340,SE00247591
-SE,person_display_mv,texts,aus PE display,176039,75 %,185010,46844,"['Döblin, Alfred (1878-1957)']"
-SE,person_id_mv,strings,,176039,75 %,185010,46858,['PE00006675']
-SE,schemaVersion,string,,234340,100 %,234340,1,1.0.0
-SE,searchBoost,float,Gewichtung Relevanzranking,234340,100 %,234340,1,0.3
-SE,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,195290,83 %,253720,99635,['PE00001233']
-SE,sequence_mv,strings,,234327,100 %,604217,8,"['Person', 'Autorenschema']"
-SE,source,string,,234340,100 %,234340,1,SE
-SE,subject_display_mv,texts,aus TH display,88243,38 %,149048,23705,['Autogramm']
-SE,subject_id_mv,strings,,88243,38 %,149048,23740,['TH00039059']
-SE,title,text,,234327,100 %,234327,233769,"Kariger, Jean Jacques / Autogramm"
-SE,url,string,,234340,100 %,234340,234340,https://www.dla-marbach.de/find/opac/id/SE00244439
-SE,work_display_mv,texts,aus AK display,48565,21 %,48644,37340,"['Döblin, Alfred (1878-1957). Berlin Alexanderplatz (Roman : 1929)']"
-SE,work_id_mv,strings,,48565,21 %,48644,37466,['AK00041823']
+SE,dateCataloged,daterange,,234346,100 %,234346,6989,2004-10-09
+SE,dateModified,daterange,,234346,100 %,234346,4020,2014-06-22
+SE,display,text_normalized,Hauptbezeichnung,234346,100 %,234346,233776,ohne Titel
+SE,displayAddition1,text,Dritte Zeile der Trefferliste,234118,100 %,234118,3,Kette Bibliothek
+SE,filterSource,string,Facette Datenbestand,234346,100 %,234346,1,Systematikketten
+SE,filterSubject_mv,strings,Facette Thema,160689,69 %,218057,88572,"['Goethe, Johann Wolfgang von (1749-1832)']"
+SE,filterType_mv,strings,Facette Medientyp,234346,100 %,234346,1,Normdaten
+SE,id,string,,234346,100 %,234346,234346,SE00255195
+SE,person_display_mv,texts,aus PE display,176045,75 %,185016,46845,"['Döblin, Alfred (1878-1957)']"
+SE,person_id_mv,strings,,176045,75 %,185016,46859,['PE00006675']
+SE,schemaVersion,string,,234346,100 %,234346,1,1.0.0
+SE,searchBoost,float,Gewichtung Relevanzranking,234346,100 %,234346,1,0.3
+SE,searchEntity_id_mv,strings,IDs der Normdaten-Verweise,195296,83 %,253729,99639,['PE00001233']
+SE,sequence_mv,strings,,234333,100 %,604232,8,"['Person', 'Autorenschema']"
+SE,source,string,,234346,100 %,234346,1,SE
+SE,subject_display_mv,texts,aus TH display,88244,38 %,149049,23705,['Autogramm']
+SE,subject_id_mv,strings,,88244,38 %,149049,23740,['TH00039059']
+SE,title,text,,234333,100 %,234333,233775,"Kariger, Jean Jacques / Autogramm"
+SE,url,string,,234346,100 %,234346,234346,https://www.dla-marbach.de/find/opac/id/SE00152997
+SE,work_display_mv,texts,aus AK display,48568,21 %,48647,37343,"['Döblin, Alfred (1878-1957). Berlin Alexanderplatz (Roman : 1929)']"
+SE,work_id_mv,strings,,48568,21 %,48647,37469,['AK00041823']
 SY,category,text,,7585,100 %,7585,3,Basisnotation
-SY,child_display_mv,texts,aus SY display,1552,20 %,7573,7573,"['S8.2.7.1. Deutsche Literaturwissenschaft / Quellenkunde / Nachlässe / Allgemeines', 'S8.2.7.2. Deutsche Literaturwissenschaft / Quellenkunde / Nachlässe / Einzelne Probleme']"
-SY,child_id_mv,strings,,1552,20 %,7573,7573,"['SY00043084', 'SY00043085', 'SY00043086', 'SY00043087', 'SY00043088']"
+SY,child_display_mv,texts,aus SY display,1552,20 %,7573,7573,"['S10.8.3.4.11.1. 1920er Jahre / Literaturkritik / Hilfsmittel', 'S10.8.3.4.11.2. 1920er Jahre / Literaturkritik /  Textsammlungen', 'S10.8.3.4.11.3. 1920er Jahre / Literaturkritik / Allgemeine Darstellungen', 'S10.8.3.4.11.4. 1920er Jahre / Literaturkritik / Einzelne Probleme', 'S10.8.3.4.11.Vw. Literatur der 1920er Jahre / Einzelne Kritiker']"
+SY,child_id_mv,strings,,1552,20 %,7573,7573,"['SY00047912', 'SY00047913', 'SY00047914', 'SY00047915']"
 SY,dateCataloged,daterange,,7586,100 %,7586,212,2000-04-20
 SY,dateModified,daterange,,7587,100 %,7587,113,2010-03-05
-SY,display,text_normalized,Hauptbezeichnung,7587,100 %,7587,7584,S8.6.23. Religiöse Literatur
+SY,display,text_normalized,Hauptbezeichnung,7587,100 %,7587,7584,S8.6.22. Protestantische Literatur
 SY,displayAddition1,text,Dritte Zeile der Trefferliste,7585,100 %,7585,3,Basisnotation
 SY,filterSource,string,Facette Datenbestand,7587,100 %,7587,1,Fachsystematik
 SY,filterType_mv,strings,Facette Medientyp,7587,100 %,7587,1,Normdaten
-SY,id,string,,7587,100 %,7587,7587,SY00018968
+SY,id,string,,7587,100 %,7587,7587,SY00129368
 SY,notation,string,,7587,100 %,7587,7559,S8.6.Vw
 SY,parent_display_mv,texts,aus SY display,7573,100 %,7573,1552,S8.6. Deutsche Literatur / Aspekte
 SY,parent_id_mv,strings,,7573,100 %,7573,1552,SY00004531
@@ -936,19 +936,19 @@ SY,seeAlso_display_mv,texts,aus SY display,76,1 %,82,74,['S8.6.6. Geistliche Lit
 SY,seeAlso_id_mv,strings,,76,1 %,82,76,['SY00005895']
 SY,source,string,,7587,100 %,7587,1,SY
 SY,subjectOther_mv,texts,,2086,27 %,2086,955,"Textsammlung, Anthologie, Lesebuch, Lesebücher, Anthologien, Sammlung, Sammlungen"
-SY,title,text,,7587,100 %,7587,7531,"Deutsche Literaturwissenschaft / Einzelne Themen, Probleme"
+SY,title,text,,7587,100 %,7587,7531,Deutsche Literaturwissenschaft / Einzelne Themen bei einzelnen Autoren
 SY,titleShort,text,,7587,100 %,7587,1800,Allgemeines
-SY,url,string,,7587,100 %,7587,7587,https://www.dla-marbach.de/find/opac/id/SY00011512
+SY,url,string,,7587,100 %,7587,7587,https://www.dla-marbach.de/find/opac/id/SY00013474
 TH,category,text,,73843,100 %,73843,3,Deskriptor
 TH,categorySub,text,,73699,100 %,73699,6,geographisches/ethnisches Schlagwort
 TH,child_display_mv,texts,aus TH display,2583,3 %,7624,7019,['Modernisierung']
-TH,child_id_mv,strings,,2583,3 %,7624,7022,['TH00002721']
+TH,child_id_mv,strings,,2583,3 %,7624,7022,"['TH00056394', 'TH00055159']"
 TH,country_mv,texts,,23922,32 %,26807,294,['Deutschland Baden-Württemberg']
 TH,dateCataloged,daterange,,73843,100 %,73843,5498,2014-06-21
-TH,dateModified,daterange,,73843,100 %,73843,1,2026-12-13
+TH,dateModified,daterange,,73843,100 %,73843,1,2026-12-14
 TH,dateOriginEnd,daterange,,1467,2 %,1467,433,1945
 TH,dateOriginStart,daterange,,1782,2 %,1782,520,1945
-TH,display,text_normalized,Hauptbezeichnung,73843,100 %,73843,73272,Grisons
+TH,display,text_normalized,Hauptbezeichnung,73843,100 %,73843,73272,Ústí nad Labem
 TH,displayAddition1,text,Dritte Zeile der Trefferliste,73843,100 %,73843,14,Deskriptor. - geographisches/ethnisches Schlagwort
 TH,filterDatePoint_mv,datepoints,Facette Zeit (Zeitpunkte),2760,4 %,3207,714,['1945-01-01T00:00:00Z']
 TH,filterDateRange_mv,dateranges,Facette Zeit (Zeiträume),2760,4 %,2760,948,1945
@@ -958,26 +958,26 @@ TH,filterLocation_mv,strings,Facette Ort,1287,2 %,1451,725,['Deutschland']
 TH,filterLocationType_mv,strings,Facette Ort mit Typ,1287,2 %,1451,792,['Deutschland␝nicht bestimmt']
 TH,filterSource,string,Facette Datenbestand,73843,100 %,73843,1,Orte und Sachbegriffe
 TH,filterType_mv,strings,Facette Medientyp,73843,100 %,73843,1,Normdaten
-TH,gnd_id_mv,strings,,35073,47 %,35386,35379,['4212705-1']
-TH,id,string,,73843,100 %,73843,73843,TH00036403
+TH,gnd_id_mv,strings,,35073,47 %,35386,35379,['4198942-9']
+TH,id,string,,73843,100 %,73843,73843,TH00185672
 TH,language_mv,texts,,280,0 %,281,86,['Deutsch']
 TH,parent_display_mv,texts,aus TH display,7992,11 %,8784,2587,['Motiv']
 TH,parent_id_mv,strings,,7992,11 %,8784,2592,['TH00021502']
 TH,reference_text_mv,texts,,35232,48 %,146207,53535,['z']
 TH,reference_type_mv,strings,,35153,48 %,146125,13,"['Regelwerk', 'Quelle']"
-TH,relation_comment_mv,texts,,246,0 %,6378,72,"['Ort der Verleihung', '␣', '␣', '␣']"
-TH,relation_id_mv,strings,,31571,43 %,515835,187381,['TH00122554']
-TH,relation_text_mv,texts,,33102,45 %,517817,195321,['Fluss']
-TH,relation_type_mv,strings,,33102,45 %,517817,70,['Relation']
+TH,relation_comment_mv,texts,,246,0 %,6379,72,"['Ort der Verleihung', '␣', '␣', '␣']"
+TH,relation_id_mv,strings,,31570,43 %,515894,187404,['TH00122554']
+TH,relation_text_mv,texts,,33101,45 %,517876,195344,['Fluss']
+TH,relation_type_mv,strings,,33101,45 %,517876,70,['Relation']
 TH,schemaVersion,string,,73843,100 %,73843,1,1.0.0
 TH,searchBoost,float,Gewichtung Relevanzranking,73843,100 %,73843,1,0.4
 TH,searchDate_mv,strings,Suche nach Datumsangaben in der Form TT.MM.JJJJ,2760,4 %,4150,1191,['1945']
 TH,seeAlso_display_mv,texts,aus TH display,57,0 %,82,57,['Nummer']
 TH,seeAlso_id_mv,strings,,57,0 %,82,57,['TH00039104']
 TH,source,string,,73843,100 %,73843,1,TH
-TH,title,text,,73843,100 %,73843,73272,Grisons
-TH,url,string,,73843,100 %,73843,73843,https://www.dla-marbach.de/find/opac/id/TH00025783
+TH,title,text,,73843,100 %,73843,73272,Ústí nad Labem
+TH,url,string,,73843,100 %,73843,73843,https://www.dla-marbach.de/find/opac/id/TH00213345
 TH,useTerm_display_mv,texts,aus TH display,27389,37 %,27547,10124,['Sankt Petersburg']
 TH,useTerm_id_mv,strings,,27389,37 %,27547,10141,['TH00004292']
-TH,usedFor_display_mv,texts,aus TH display,10193,14 %,27307,26702,['Bühl-Bühlerhöhe']
-TH,usedFor_id_mv,strings,,10193,14 %,27307,26899,"['TH00061439', 'TH00061441']"
+TH,usedFor_display_mv,texts,aus TH display,10193,14 %,27307,26702,"['Karolinenthal', 'Karolinental']"
+TH,usedFor_id_mv,strings,,10193,14 %,27307,26899,['TH00101412']
